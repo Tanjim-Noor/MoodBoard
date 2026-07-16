@@ -52,7 +52,7 @@ npm run test:a11y
 npm run test:visual
 ```
 
-`npm test` runs the unit/component and full production-browser suites. The current verified baseline is 7 unit/component tests plus 15 Playwright tests, including axe scans on every route and offline reload coverage.
+`npm test` runs the unit/component and full production-browser suites. The current verified baseline is 9 unit/component tests plus 15 Playwright tests, including axe scans on every route, direct Sites navigation fallback, and offline reload coverage.
 
 See [Docs/PROTOTYPE_VALIDATION_REPORT.md](Docs/PROTOTYPE_VALIDATION_REPORT.md) for exact results, visual deviations, accessibility notes, bundle findings, and remaining manual checks.
 

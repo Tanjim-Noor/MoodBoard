@@ -13,7 +13,7 @@ The static-first MoodBoard prototype builds as an installable React PWA and a Si
 | Check | Result |
 | --- | --- |
 | Content validation | Pass: 36 stories, 9 topics, 36 sources, 1 edition, 0 corrections |
-| Unit/component tests | Pass: 7/7 |
+| Unit/component tests | Pass: 9/9 |
 | Playwright end-to-end | Pass: 15/15 |
 | Axe route scans | Pass: 8/8 routes, zero reported violations |
 | Responsive captures | Pass: 360 × 800, 390 × 844, 430 × 932 |
@@ -29,8 +29,8 @@ End-to-end coverage includes category switching, direct Reader entry, save/remov
 - Workbox emits a generated service worker with 61 same-origin precache entries totalling about 3.30 MiB.
 - The edition, original local illustrations, app icons, manifest, offline route, fonts, CSS, and JavaScript are available without a network after first load.
 - External publisher pages are deliberately excluded from the cache.
-- Production client JavaScript is about 448.12 kB raw / 133.47 kB gzip; CSS is about 30.02 kB raw / 6.60 kB gzip.
-- The Sites worker bundle is about 0.34 kB and implements SPA navigation fallback.
+- Production client JavaScript is about 449.86 kB raw / 134.07 kB gzip; CSS is about 30.58 kB raw / 6.72 kB gzip.
+- The Sites worker bundle is about 0.33 kB and implements URL-preserving SPA navigation fallback.
 - No Lighthouse run is claimed. Bundle inspection, narrow-width rendering, image derivatives, lazy loading, and offline behavior were verified instead.
 
 ## Visual comparison
@@ -84,3 +84,13 @@ Remaining manual checks:
 - Share behavior depends on the Web Share API or clipboard permission.
 - Publisher links still require connectivity and may later move or change.
 - The update-ready notification is implemented, but forcing a newer deployed service worker was not part of the local automated run; the offline-ready notification was verified in the production preview.
+
+## Sites acceptance
+
+Published at `https://moodboard-editorial-folio.noor-tanjim2000.chatgpt.site` with public access.
+
+- Anonymous root, Reader, Topics, Saved, Profile, source methodology, and offline routes return 200 and preserve their direct paths.
+- All seven routes render their expected headings at 390 × 844 with no horizontal overflow.
+- Manifest and service-worker files return 200 with appropriate content types.
+- The production service worker reaches ready state and controls the page.
+- Reader source links retain HTTPS URLs, `_blank`, and `noopener noreferrer`.
