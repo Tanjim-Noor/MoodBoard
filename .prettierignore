@@ -1,0 +1,10 @@
+node_modules
+dist
+coverage
+playwright-report
+test-results
+Docs/*.md
+Docs/*.png
+Inspiration Assets
+package-lock.json
+
