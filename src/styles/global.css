@@ -59,6 +59,10 @@ p {
   background: var(--cobalt-deep);
 }
 
+html[data-text-scale="large"] {
+  font-size: 112.5%;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -149,4 +153,17 @@ p {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+}
+
+html[data-reduce-motion="true"] {
+  scroll-behavior: auto;
+}
+
+html[data-reduce-motion="true"] *,
+html[data-reduce-motion="true"] *::before,
+html[data-reduce-motion="true"] *::after {
+  scroll-behavior: auto !important;
+  transition-duration: 0.01ms !important;
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
 }

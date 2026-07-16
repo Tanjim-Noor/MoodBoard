@@ -21,20 +21,8 @@ import {
   topicById,
 } from "../content/data";
 import type { NewsSource, Story } from "../content/schema";
+import { updatePreferences, usePreferences } from "../lib/preferences";
 import "../styles/reader.css";
-
-const SAVED_KEY = "moodboard:saved";
-
-function readSavedStories() {
-  try {
-    const saved = JSON.parse(localStorage.getItem(SAVED_KEY) ?? "[]") as unknown;
-    return Array.isArray(saved)
-      ? saved.filter((value): value is string => typeof value === "string")
-      : [];
-  } catch {
-    return [];
-  }
-}
 
 function sourceRoleLabel(source: NewsSource) {
   return source.sourceRole.replaceAll("-", " ");
@@ -113,7 +101,7 @@ export function ReaderPage() {
   const story = storyBySlug.get(slug);
   const navigate = useNavigate();
   const location = useLocation();
-  const [savedIds, setSavedIds] = useState<string[]>(readSavedStories);
+  const { savedStoryIds } = usePreferences();
   const [shareStatus, setShareStatus] = useState("");
 
   const sources = useMemo(
@@ -153,7 +141,7 @@ export function ReaderPage() {
     .filter((id) => id !== story.id)
     .map((id) => storyById.get(id))
     .find((candidate): candidate is Story => Boolean(candidate));
-  const saved = savedIds.includes(story.id);
+  const saved = savedStoryIds.includes(story.id);
   const fromMosaic = Boolean((location.state as { fromMosaic?: boolean } | null)?.fromMosaic);
 
   const goBack = () => {
@@ -162,13 +150,12 @@ export function ReaderPage() {
   };
 
   const toggleSaved = () => {
-    setSavedIds((current) => {
-      const next = current.includes(story.id)
-        ? current.filter((id) => id !== story.id)
-        : [...current, story.id];
-      localStorage.setItem(SAVED_KEY, JSON.stringify(next));
-      return next;
-    });
+    updatePreferences((current) => ({
+      ...current,
+      savedStoryIds: current.savedStoryIds.includes(story.id)
+        ? current.savedStoryIds.filter((id) => id !== story.id)
+        : [...current.savedStoryIds, story.id],
+    }));
   };
 
   const shareStory = async () => {

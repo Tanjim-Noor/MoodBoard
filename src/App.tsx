@@ -1,67 +1,26 @@
 import { Route, Routes } from "react-router-dom";
-import { AppShell } from "./components/AppShell";
+import { PreferencesEffect } from "./components/PreferencesEffect";
 import { MosaicPage } from "./pages/MosaicPage";
 import { ReaderPage } from "./pages/ReaderPage";
-
-type PlaceholderScreenProps = { eyebrow: string; title: string; description: string };
-
-function PlaceholderScreen({ eyebrow, title, description }: PlaceholderScreenProps) {
-  return (
-    <AppShell>
-      <main className="placeholder-screen page-section" id="main-content">
-        <p className="eyebrow">{eyebrow}</p>
-        <h1 className="display-title">{title}</h1>
-        <p>{description}</p>
-      </main>
-    </AppShell>
-  );
-}
+import { AboutSourcesPage } from "./pages/AboutSourcesPage";
+import { NotFoundPage } from "./pages/NotFoundPage";
+import { ProfilePage } from "./pages/ProfilePage";
+import { SavedPage } from "./pages/SavedPage";
+import { TopicsPage } from "./pages/TopicsPage";
 
 export function App() {
   return (
-    <Routes>
-      <Route path="/" element={<MosaicPage />} />
-      <Route path="/story/:slug" element={<ReaderPage />} />
-      <Route
-        path="/topics"
-        element={
-          <PlaceholderScreen
-            eyebrow="Topics"
-            title="Follow the questions, not the noise."
-            description="Nine curated clusters connect 36 verified story records in this prototype edition."
-          />
-        }
-      />
-      <Route
-        path="/saved"
-        element={
-          <PlaceholderScreen
-            eyebrow="Saved"
-            title="Your reading stack."
-            description="Bookmarked stories will live here on this device."
-          />
-        }
-      />
-      <Route
-        path="/profile"
-        element={
-          <PlaceholderScreen
-            eyebrow="Your profile"
-            title="Tune the edition around you."
-            description="Local preferences will control interests, reading size, and motion."
-          />
-        }
-      />
-      <Route
-        path="*"
-        element={
-          <PlaceholderScreen
-            eyebrow="Not found"
-            title="This page slipped from the folio."
-            description="Return to the current edition from the MoodBoard wordmark."
-          />
-        }
-      />
-    </Routes>
+    <>
+      <PreferencesEffect />
+      <Routes>
+        <Route path="/" element={<MosaicPage />} />
+        <Route path="/story/:slug" element={<ReaderPage />} />
+        <Route path="/topics" element={<TopicsPage />} />
+        <Route path="/saved" element={<SavedPage />} />
+        <Route path="/profile" element={<ProfilePage />} />
+        <Route path="/about-sources" element={<AboutSourcesPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Routes>
+    </>
   );
 }

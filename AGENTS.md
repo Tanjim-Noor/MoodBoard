@@ -24,6 +24,7 @@
 - Store only original MoodBoard synthesis, source metadata, and links; never copy full articles.
 - Never hotlink images. Retained third-party assets require verified licence metadata and attribution.
 - Production illustrations are project-owned SVGs in `assets/source/`; regenerate AVIF/WebP with `npm run build:images`.
+- Local prototype state is versioned under `moodboard:preferences:v1`; keep migrations backward-compatible.
 
 ## Working rules
 

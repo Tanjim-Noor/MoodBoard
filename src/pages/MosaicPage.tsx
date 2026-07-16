@@ -1,6 +1,6 @@
 import { format } from "date-fns";
 import { ArrowRight, ChevronDown, EyeOff, SlidersHorizontal } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { AppShell } from "../components/AppShell";
 import { EditorialImage } from "../components/EditorialImage";
@@ -12,6 +12,7 @@ import {
   topicById,
 } from "../content/data";
 import type { Story, Topic } from "../content/schema";
+import { getPreferences, updatePreferences, usePreferences } from "../lib/preferences";
 import "../styles/mosaic.css";
 
 const FOR_YOU = "For you";
@@ -25,7 +26,7 @@ function storyMeta(story: Story) {
 }
 
 function saveMosaicPosition() {
-  sessionStorage.setItem("moodboard:mosaic-scroll", String(window.scrollY));
+  updatePreferences({ mosaicScroll: window.scrollY });
 }
 
 function StoryModule({ story, index }: { story: Story; index: number }) {
@@ -97,8 +98,11 @@ function SupportingTopic({ topic, index }: { topic: Topic; index: number }) {
 
 export function MosaicPage() {
   const initialTopic = topicById.get(currentEdition.featuredTopicId)!;
-  const [selectedCategory, setSelectedCategory] = useState(FOR_YOU);
-  const [hiddenTopicIds, setHiddenTopicIds] = useState<string[]>([]);
+  const preferences = usePreferences();
+  const selectedCategory = categoryOptions.includes(preferences.selectedCategory)
+    ? preferences.selectedCategory
+    : FOR_YOU;
+  const hiddenTopicIds = preferences.hiddenTopicIds;
 
   const visibleTopics = useMemo(
     () => contentRepository.topics.filter(({ id }) => !hiddenTopicIds.includes(id)),
@@ -117,14 +121,17 @@ export function MosaicPage() {
   const heroAsset = assetByTopicId.get(selectedTopic.id)!;
 
   useEffect(() => {
-    const savedPosition = sessionStorage.getItem("moodboard:mosaic-scroll");
+    const savedPosition = getPreferences().mosaicScroll;
     if (!savedPosition) return;
-    requestAnimationFrame(() => window.scrollTo({ top: Number(savedPosition) }));
+    requestAnimationFrame(() => window.scrollTo({ top: savedPosition }));
   }, []);
 
   const hideCurrentTopic = () => {
-    setHiddenTopicIds((ids) => [...ids, selectedTopic.id]);
-    setSelectedCategory(FOR_YOU);
+    updatePreferences((current) => ({
+      ...current,
+      hiddenTopicIds: [...new Set([...current.hiddenTopicIds, selectedTopic.id])],
+      selectedCategory: FOR_YOU,
+    }));
   };
 
   return (
@@ -155,7 +162,7 @@ export function MosaicPage() {
                 key={category}
                 type="button"
                 aria-pressed={selectedCategory === category}
-                onClick={() => setSelectedCategory(category)}
+                onClick={() => updatePreferences({ selectedCategory: category })}
               >
                 {category}
               </button>
