@@ -1,0 +1,131 @@
+import { z } from "zod";
+
+const isoDateTime = z.string().datetime({ offset: true });
+
+export const sourceRoleSchema = z.enum([
+  "official",
+  "primary-document",
+  "independent-reporting",
+  "analysis",
+  "research",
+  "local-reporting",
+  "expert-commentary",
+]);
+
+export const newsSourceSchema = z.object({
+  id: z.string().min(1),
+  publisher: z.string().min(1),
+  title: z.string().min(1),
+  url: z.string().url(),
+  sourceRole: sourceRoleSchema,
+  publishedAt: isoDateTime.optional(),
+  updatedAt: isoDateTime.optional(),
+  accessedAt: isoDateTime,
+});
+
+export const storySchema = z.object({
+  id: z.string().min(1),
+  slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+  status: z.enum(["published", "developing", "updated", "corrected"]),
+  contentType: z.enum([
+    "quick-update",
+    "brief",
+    "explainer",
+    "developing-story",
+    "context",
+    "comparison",
+    "trend-analysis",
+    "conversation-topic",
+    "deep-dive",
+  ]),
+  category: z.string().min(1),
+  topicIds: z.array(z.string().min(1)).min(1),
+  headline: z.string().min(10),
+  standfirst: z.string().min(20),
+  scanSummary: z.string().min(20),
+  body: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        type: z.enum(["paragraph", "subheading"]),
+        text: z.string().min(1),
+      }),
+    )
+    .min(1),
+  pullQuote: z
+    .object({
+      text: z.string().min(1),
+      attribution: z.string().min(1),
+      sourceId: z.string().min(1),
+    })
+    .optional(),
+  keyFact: z
+    .object({
+      text: z.string().min(1),
+      sourceIds: z.array(z.string().min(1)).min(1),
+    })
+    .optional(),
+  whatsNext: z.array(z.string().min(1)).min(1),
+  uncertainties: z.array(z.string().min(1)).min(1),
+  publishedAt: isoDateTime,
+  updatedAt: isoDateTime.optional(),
+  readingMinutes: z.number().int().positive(),
+  recommendationReasons: z.array(z.string().min(1)).min(1),
+  sourceIds: z.array(z.string().min(1)).min(1),
+  imageId: z.string().min(1).optional(),
+  sensitiveContent: z
+    .object({
+      hasWarning: z.boolean(),
+      warningText: z.string().min(1).optional(),
+    })
+    .optional(),
+  correctionNote: z.string().min(1).optional(),
+  readerReady: z.boolean(),
+});
+
+export const topicSchema = z.object({
+  id: z.string().min(1),
+  slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+  title: z.string().min(1),
+  framingHeadline: z.string().min(1),
+  description: z.string().min(1),
+  category: z.string().min(1),
+  storyIds: z.array(z.string().min(1)).min(4),
+  featuredStoryIds: z.array(z.string().min(1)).min(1),
+  keyDisagreement: z.object({
+    label: z.string().min(1),
+    positions: z.array(z.string().min(1)).min(2),
+    sourceIds: z.array(z.string().min(1)).min(2),
+  }),
+  recommendationReason: z.string().min(1),
+  heroImageId: z.string().min(1).optional(),
+});
+
+export const editionSchema = z.object({
+  id: z.string().min(1),
+  editionNumber: z.number().int().positive(),
+  section: z.string().min(1),
+  date: z.string().date(),
+  featuredTopicId: z.string().min(1),
+  supportingStoryIds: z.array(z.string().min(1)),
+  storyCount: z.number().int().positive(),
+  updatedAt: isoDateTime,
+  colophon: z.string().min(1),
+});
+
+export const correctionSchema = z.object({
+  id: z.string().min(1),
+  storyId: z.string().min(1),
+  correctedAt: isoDateTime,
+  note: z.string().min(1),
+});
+
+export const currentSnapshotSchema = z.object({
+  snapshotId: z.string().date(),
+  editionId: z.string().min(1),
+});
+
+export type Story = z.infer<typeof storySchema>;
+export type NewsSource = z.infer<typeof newsSourceSchema>;
+export type Topic = z.infer<typeof topicSchema>;
+export type Edition = z.infer<typeof editionSchema>;

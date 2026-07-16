@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.vite/
+.wrangler/
+.cache/
+.env
+.env.*
+!.env.example
+*.log
+*.tgz
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

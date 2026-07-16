@@ -1,0 +1,75 @@
+import { ArrowRight, BookmarkX } from "lucide-react";
+import { Link } from "react-router-dom";
+import { AppShell } from "../components/AppShell";
+import { EditorialImage } from "../components/EditorialImage";
+import { assetByTopicId, storyById, topicById } from "../content/data";
+import type { Story } from "../content/schema";
+import { updatePreferences, usePreferences } from "../lib/preferences";
+import "../styles/secondary.css";
+
+export function SavedPage() {
+  const { savedStoryIds } = usePreferences();
+  const stories = savedStoryIds
+    .map((id) => storyById.get(id))
+    .filter((story): story is Story => Boolean(story));
+
+  const removeSaved = (storyId: string) => {
+    updatePreferences((current) => ({
+      ...current,
+      savedStoryIds: current.savedStoryIds.filter((id) => id !== storyId),
+    }));
+  };
+
+  return (
+    <AppShell>
+      <main id="main-content" className="secondary-page page-section">
+        <header className="secondary-hero">
+          <p className="eyebrow">
+            Saved on this device · {stories.length.toString().padStart(2, "0")}
+          </p>
+          <h1 className="display-title">Your reading stack.</h1>
+          <p>
+            Stories stay here until you remove them. The local synthesis remains useful even when an
+            external source is unavailable.
+          </p>
+        </header>
+
+        {stories.length ? (
+          <div className="saved-grid">
+            {stories.map((story) => {
+              const topic = topicById.get(story.topicIds[0] ?? "")!;
+              const asset = assetByTopicId.get(topic.id)!;
+              return (
+                <article className="saved-card" key={story.id}>
+                  <EditorialImage asset={asset} className="saved-card__image" />
+                  <div className="saved-card__copy">
+                    <p className="eyebrow">
+                      {story.category} · {story.readingMinutes} min
+                    </p>
+                    <h2 className="display-title">{story.headline}</h2>
+                    <p>{story.scanSummary}</p>
+                    <div>
+                      <Link to={`/story/${story.slug}`}>
+                        Read story <ArrowRight aria-hidden="true" size={16} />
+                      </Link>
+                      <button type="button" onClick={() => removeSaved(story.id)}>
+                        <BookmarkX aria-hidden="true" size={16} /> Remove
+                      </button>
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        ) : (
+          <section className="empty-state">
+            <BookmarkX aria-hidden="true" size={42} strokeWidth={1.4} />
+            <h2 className="display-title">Nothing clipped yet.</h2>
+            <p>Open a story and use the bookmark control to build a finite reading stack.</p>
+            <Link to="/">Return to the current edition</Link>
+          </section>
+        )}
+      </main>
+    </AppShell>
+  );
+}

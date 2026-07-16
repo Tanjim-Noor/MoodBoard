@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "generatedAt": "2026-07-16T09:00:00+08:00",
+  "assets": [
+    {
+      "id": "plate-ai-everyday",
+      "topicId": "topic-ai-everyday",
+      "storyId": "story-gpt56",
+      "sourceFile": "assets/source/ai-everyday.svg",
+      "sourceType": "original-code-native",
+      "creator": "MoodBoard prototype team",
+      "ownership": "Created in this repository",
+      "license": "Prototype-owned asset; reuse requires project-owner permission",
+      "attribution": "MoodBoard illustration",
+      "alt": "Abstract cobalt orbital diagram with coral nodes and a cream centre",
+      "derivatives": {
+        "webp640": "/assets/editorial/plate-ai-everyday-640.webp",
+        "webp1280": "/assets/editorial/plate-ai-everyday-1280.webp",
+        "avif640": "/assets/editorial/plate-ai-everyday-640.avif",
+        "avif1280": "/assets/editorial/plate-ai-everyday-1280.avif"
+      }
+    },
+    {
+      "id": "plate-career-signals",
+      "topicId": "topic-career-signals",
+      "storyId": "story-oecd-jobs",
+      "sourceFile": "assets/source/career-signals.svg",
+      "sourceType": "original-code-native",
+      "creator": "MoodBoard prototype team",
+      "ownership": "Created in this repository",
+      "license": "Prototype-owned asset; reuse requires project-owner permission",
+      "attribution": "MoodBoard illustration",
+      "alt": "Lavender data card with a rising coral path on a dark violet field",
+      "derivatives": {
+        "webp640": "/assets/editorial/plate-career-signals-640.webp",
+        "webp1280": "/assets/editorial/plate-career-signals-1280.webp",
+        "avif640": "/assets/editorial/plate-career-signals-640.avif",
+        "avif1280": "/assets/editorial/plate-career-signals-1280.avif"
+      }
+    },
+    {
+      "id": "plate-learning-systems",
+      "topicId": "topic-learning-systems",
+      "storyId": "story-australia-students",
+      "sourceFile": "assets/source/learning-systems.svg",
+      "sourceType": "original-code-native",
+      "creator": "MoodBoard prototype team",
+      "ownership": "Created in this repository",
+      "license": "Prototype-owned asset; reuse requires project-owner permission",
+      "attribution": "MoodBoard illustration",
+      "alt": "Green institutional steps connected by a cream roofline and yellow circles",
+      "derivatives": {
+        "webp640": "/assets/editorial/plate-learning-systems-640.webp",
+        "webp1280": "/assets/editorial/plate-learning-systems-1280.webp",
+        "avif640": "/assets/editorial/plate-learning-systems-640.avif",
+        "avif1280": "/assets/editorial/plate-learning-systems-1280.avif"
+      }
+    },
+    {
+      "id": "plate-world-fractures",
+      "topicId": "topic-world-fractures",
+      "storyId": "story-women-aid",
+      "sourceFile": "assets/source/world-fractures.svg",
+      "sourceType": "original-code-native",
+      "creator": "MoodBoard prototype team",
+      "ownership": "Created in this repository",
+      "license": "Prototype-owned asset; reuse requires project-owner permission",
+      "attribution": "MoodBoard illustration",
+      "alt": "Dark blue globe crossed by coral lines and broken cream routes",
+      "derivatives": {
+        "webp640": "/assets/editorial/plate-world-fractures-640.webp",
+        "webp1280": "/assets/editorial/plate-world-fractures-1280.webp",
+        "avif640": "/assets/editorial/plate-world-fractures-640.avif",
+        "avif1280": "/assets/editorial/plate-world-fractures-1280.avif"
+      }
+    },
+    {
+      "id": "plate-economy-enterprise",
+      "topicId": "topic-economy-enterprise",
+      "storyId": "story-imf-outlook",
+      "sourceFile": "assets/source/economy-enterprise.svg",
+      "sourceType": "original-code-native",
+      "creator": "MoodBoard prototype team",
+      "ownership": "Created in this repository",
+      "license": "Prototype-owned asset; reuse requires project-owner permission",
+      "attribution": "MoodBoard illustration",
+      "alt": "Folded cobalt market field with coral bars and a yellow sun",
+      "derivatives": {
+        "webp640": "/assets/editorial/plate-economy-enterprise-640.webp",
+        "webp1280": "/assets/editorial/plate-economy-enterprise-1280.webp",
+        "avif640": "/assets/editorial/plate-economy-enterprise-640.avif",
+        "avif1280": "/assets/editorial/plate-economy-enterprise-1280.avif"
+      }
+    },
+    {
+      "id": "plate-science-watch",
+      "topicId": "topic-science-watch",
+      "storyId": "story-euclid-quasars",
+      "sourceFile": "assets/source/science-watch.svg",
+      "sourceType": "original-code-native",
+      "creator": "MoodBoard prototype team",
+      "ownership": "Created in this repository",
+      "license": "Prototype-owned asset; reuse requires project-owner permission",
+      "attribution": "MoodBoard illustration",
+      "alt": "Golden star with cyan and coral orbital paths on a deep space field",
+      "derivatives": {
+        "webp640": "/assets/editorial/plate-science-watch-640.webp",
+        "webp1280": "/assets/editorial/plate-science-watch-1280.webp",
+        "avif640": "/assets/editorial/plate-science-watch-640.avif",
+        "avif1280": "/assets/editorial/plate-science-watch-1280.avif"
+      }
+    },
+    {
+      "id": "plate-climate-signals",
+      "topicId": "topic-climate-signals",
+      "storyId": "story-el-nino",
+      "sourceFile": "assets/source/climate-signals.svg",
+      "sourceType": "original-code-native",
+      "creator": "MoodBoard prototype team",
+      "ownership": "Created in this repository",
+      "license": "Prototype-owned asset; reuse requires project-owner permission",
+      "attribution": "MoodBoard illustration",
+      "alt": "Teal waves beneath a coral sun with yellow rays",
+      "derivatives": {
+        "webp640": "/assets/editorial/plate-climate-signals-640.webp",
+        "webp1280": "/assets/editorial/plate-climate-signals-1280.webp",
+        "avif640": "/assets/editorial/plate-climate-signals-640.avif",
+        "avif1280": "/assets/editorial/plate-climate-signals-1280.avif"
+      }
+    },
+    {
+      "id": "plate-culture-design",
+      "topicId": "topic-culture-design",
+      "storyId": "story-triennale",
+      "sourceFile": "assets/source/culture-design.svg",
+      "sourceType": "original-code-native",
+      "creator": "MoodBoard prototype team",
+      "ownership": "Created in this repository",
+      "license": "Prototype-owned asset; reuse requires project-owner permission",
+      "attribution": "MoodBoard illustration",
+      "alt": "Coral rectangle, cobalt circle and yellow triangle arranged as an exhibition poster",
+      "derivatives": {
+        "webp640": "/assets/editorial/plate-culture-design-640.webp",
+        "webp1280": "/assets/editorial/plate-culture-design-1280.webp",
+        "avif640": "/assets/editorial/plate-culture-design-640.avif",
+        "avif1280": "/assets/editorial/plate-culture-design-1280.avif"
+      }
+    },
+    {
+      "id": "plate-health-actions",
+      "topicId": "topic-health-actions",
+      "storyId": "story-dementia-risk",
+      "sourceFile": "assets/source/health-actions.svg",
+      "sourceType": "original-code-native",
+      "creator": "MoodBoard prototype team",
+      "ownership": "Created in this repository",
+      "license": "Prototype-owned asset; reuse requires project-owner permission",
+      "attribution": "MoodBoard illustration",
+      "alt": "Coral flower forms surrounding a cream medical cross on pale green",
+      "derivatives": {
+        "webp640": "/assets/editorial/plate-health-actions-640.webp",
+        "webp1280": "/assets/editorial/plate-health-actions-1280.webp",
+        "avif640": "/assets/editorial/plate-health-actions-640.avif",
+        "avif1280": "/assets/editorial/plate-health-actions-1280.avif"
+      }
+    }
+  ]
+}

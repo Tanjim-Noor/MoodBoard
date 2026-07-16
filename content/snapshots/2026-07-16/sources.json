@@ -1,0 +1,328 @@
+[
+  {
+    "id": "src-openai-gpt56",
+    "publisher": "OpenAI",
+    "title": "Introducing GPT-5.6",
+    "url": "https://openai.com/index/gpt-5-6/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-09T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-openai-chip",
+    "publisher": "OpenAI",
+    "title": "OpenAI and Broadcom introduce Jalapeno inference chip",
+    "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-24T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-meta-facebook-ai",
+    "publisher": "Meta",
+    "title": "New AI tools to help you make things happen on Facebook",
+    "url": "https://about.fb.com/news/2026/06/new-ai-tools-to-help-you-make-things-happen-on-facebook/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-15T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-google-ai-june",
+    "publisher": "Google",
+    "title": "Google AI updates from June 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-01T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-oecd-employment",
+    "publisher": "OECD",
+    "title": "OECD Employment Outlook 2026",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/oecd-employment-outlook-2026_a41e8b9f/7e710f54-en.pdf",
+    "sourceRole": "primary-document",
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-bls-jobs",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "title": "The Employment Situation — June 2026",
+    "url": "https://www.bls.gov/news.release/archives/empsit_07022026.pdf",
+    "sourceRole": "primary-document",
+    "publishedAt": "2026-07-02T00:00:00-04:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-tr-legal-ai",
+    "publisher": "Thomson Reuters Institute",
+    "title": "AI moves from curiosity to capacity-builder in government legal departments",
+    "url": "https://www.thomsonreuters.com/en-us/posts/government/government-legal-department-report-2026/",
+    "sourceRole": "analysis",
+    "publishedAt": "2026-07-15T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-meta-workforce",
+    "publisher": "Meta",
+    "title": "America's Workforce Academy: The Future Is for Everyone",
+    "url": "https://about.fb.com/news/2026/06/americas-workforce-academy-free-skilled-trade-training/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-08T00:00:00Z",
+    "updatedAt": "2026-06-10T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-australia-students",
+    "publisher": "Australian Department of Education",
+    "title": "International student monthly summary",
+    "url": "https://www.education.gov.au/international-education-data-and-research/resources/international-student-monthly-summary",
+    "sourceRole": "primary-document",
+    "updatedAt": "2026-07-03T00:00:00+10:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-educause-students",
+    "publisher": "EDUCAUSE",
+    "title": "2026 Students and Technology Report",
+    "url": "https://www.educause.edu/content/2026/students-and-technology-report",
+    "sourceRole": "research",
+    "publishedAt": "2026-06-30T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-malaysia-he-blueprint",
+    "publisher": "Ministry of Higher Education Malaysia",
+    "title": "Malaysia Higher Education Blueprint 2026–2035",
+    "url": "https://mohe.gov.my/en/download/publications-journals-and-reports/malaysia-higher-education-blueprint/1806-malaysia-higher-education-blueprint-2026-2035/file",
+    "sourceRole": "primary-document",
+    "publishedAt": "2026-01-01T00:00:00+08:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-uuk-loans",
+    "publisher": "Universities UK",
+    "title": "Universities UK responds to the Treasury Select Committee's report on student loans",
+    "url": "https://www.universitiesuk.ac.uk/latest/news/universities-uk-responds-treasury-select",
+    "sourceRole": "expert-commentary",
+    "publishedAt": "2026-07-07T00:00:00+01:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-ap-women-aid",
+    "publisher": "Associated Press",
+    "title": "Funding cuts put women's humanitarian aid at risk",
+    "url": "https://apnews.com/article/6125b7f05614ef455967704edfbeb711",
+    "sourceRole": "independent-reporting",
+    "publishedAt": "2026-07-10T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-un-gaza",
+    "publisher": "United Nations in Palestine",
+    "title": "Aid restrictions in Gaza are senseless as infant deaths rise",
+    "url": "https://palestine.un.org/en/318779-occupied-palestinian-territory-aid-restrictions-gaza-%E2%80%98senseless%E2%80%99-infant-deaths-west-bank",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-07T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-un-briefing",
+    "publisher": "United Nations",
+    "title": "Daily press briefing by the Office of the Spokesperson",
+    "url": "https://www.un.org/sg/en/content/highlight/2026-07-07.html",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-07T00:00:00-04:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-ap-russia-asean",
+    "publisher": "Associated Press",
+    "title": "Russia and Southeast Asian leaders meet amid shifting ties",
+    "url": "https://apnews.com/article/591ec0a864ccbae794a619369b8477a3",
+    "sourceRole": "independent-reporting",
+    "publishedAt": "2026-06-29T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-imf-weo",
+    "publisher": "International Monetary Fund",
+    "title": "World Economic Outlook Update, July 2026",
+    "url": "https://www.imf.org/-/media/files/publications/weo/2026/update/july/english/text.pdf",
+    "sourceRole": "primary-document",
+    "publishedAt": "2026-07-14T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-apec-abac",
+    "publisher": "APEC",
+    "title": "Business leaders call for openness, AI readiness and energy security",
+    "url": "https://www.apec.org/press/news-releases/2026/20260710_ABAC3",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-10T00:00:00+08:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-malaysia-thailand",
+    "publisher": "Ministry of Foreign Affairs Malaysia",
+    "title": "Joint statement by the prime ministers of Malaysia and Thailand",
+    "url": "https://www.kln.gov.my/web/guest/-/joint-statement-by-the-prime-minister-of-malaysia-and-the-prime-minister-of-the-kingdom-of-thailand-on-the-occasion-of-the-official-visit-of-prime-min",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-10T00:00:00+08:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-mida-q1",
+    "publisher": "Malaysian Investment Development Authority",
+    "title": "Malaysia investment performance for the first quarter of 2026",
+    "url": "https://www.mida.gov.my/wp-content/uploads/2026/06/FINAL-08062026-Q12026_Investment-Performance_-Media-Release-2.pdf",
+    "sourceRole": "primary-document",
+    "publishedAt": "2026-06-08T00:00:00+08:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-nasa-euclid",
+    "publisher": "NASA Science",
+    "title": "ESA's Euclid Space Telescope finds the universe's most ancient quasars",
+    "url": "https://science.nasa.gov/blogs/science-news/2026/07/06/esas-euclid-space-telescope-finds-universes-most-ancient-quasars/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-06T13:29:00-04:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-nasa-solar",
+    "publisher": "NASA Science",
+    "title": "NASA's COFFIES Science Center makes breakthrough on solar enigma",
+    "url": "https://science.nasa.gov/blogs/science-news/2026/07/07/nasas-coffies-science-center-makes-breakthrough-on-solar-enigma/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-07T11:23:00-04:00",
+    "updatedAt": "2026-07-10T00:00:00-04:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-nasa-webb",
+    "publisher": "NASA Science",
+    "title": "NASA's Webb discovers hidden planet in famous star system",
+    "url": "https://science.nasa.gov/mission/webb/latestnews/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-15T00:00:00-04:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-nasa-air-quality",
+    "publisher": "NASA Science",
+    "title": "NASA data helps CDC track air quality during World Cup 2026",
+    "url": "https://science.nasa.gov/blogs/science-news/2026/07/01/nasa-cdc-air-quality-world-cup-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-01T11:40:00-04:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-wmo-el-nino",
+    "publisher": "World Meteorological Organization",
+    "title": "El Niño is forecast to intensify, increasing likelihood of extreme weather",
+    "url": "https://wmo.int/media/news/el-nino-forecast-intensify-increasing-likelihood-of-extreme-weather",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-03T00:00:00+02:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-nasa-rusty-rivers",
+    "publisher": "NASA Earth Observatory",
+    "title": "Wild, scenic, and increasingly rusty",
+    "url": "https://science.nasa.gov/earth/earth-observatory/wild-scenic-and-increasingly-rusty/",
+    "sourceRole": "research",
+    "publishedAt": "2026-07-13T00:00:00-04:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-nasa-clarreo",
+    "publisher": "NASA Science",
+    "title": "NASA calibration instrument records first measurements in space",
+    "url": "https://science.nasa.gov/blogs/clarreo-pathfinder/2026/07/10/nasa-calibration-instrument-records-first-measurements-in-space/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-10T15:19:00-04:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-who-air-pollution",
+    "publisher": "World Health Organization",
+    "title": "Western Pacific countries launch road map on air pollution and health",
+    "url": "https://www.who.int/westernpacific/news/item/01-07-2026-11-western-pacific-countries-join-who-to-launch-regional-road-map-and-community-of-practice-on-air-pollution-and-health",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-01T00:00:00+08:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-wallpaper-triennale",
+    "publisher": "Wallpaper*",
+    "title": "Triennale Milano announces the 2026 International Exhibition programme",
+    "url": "https://www.wallpaper.com/design-interiors/triennale-2026-president-vincenzo-trione-announcement",
+    "sourceRole": "independent-reporting",
+    "publishedAt": "2026-07-14T00:00:00+01:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-designmuseum-esdevlin",
+    "publisher": "Design Museum",
+    "title": "Es Devlin to unveil her first European retrospective",
+    "url": "https://designmuseum.org/press-office",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-02T00:00:00+01:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-unesco-sudan-museum",
+    "publisher": "UNESCO",
+    "title": "Renewing commitment to Sudan's National Museum",
+    "url": "https://www.unesco.org/en/culture/news-stories",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-06T00:00:00Z",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-vanda-programme",
+    "publisher": "Victoria and Albert Museum",
+    "title": "V&A announces 2027 exhibition programme",
+    "url": "https://www.vam.ac.uk/info/press",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-01T00:00:00+01:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-who-dementia",
+    "publisher": "World Health Organization",
+    "title": "New WHO guidelines: up to 45% of dementia risk could be prevented or delayed",
+    "url": "https://www.who.int/news/item/15-07-2026-new-who-guidelines--up-to-45--of-dementia-risk-could-be-prevented-or-delayed",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-15T00:00:00+02:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-who-immunisation",
+    "publisher": "World Health Organization and UNICEF",
+    "title": "Global childhood immunization coverage inches forward",
+    "url": "https://www.who.int/news/item/15-07-2026-global-childhood-immunization-coverage-inches-forward-despite-conflict-and-hesitancy---unicef--who",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-15T00:00:00+02:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-who-trachoma",
+    "publisher": "World Health Organization",
+    "title": "El Salvador validated as having eliminated trachoma as a public health problem",
+    "url": "https://www.who.int/news/item/13-07-2026-el-salvador-validated-by-who-as-having-eliminated-trachoma-as-a-public-health-problem",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-13T00:00:00+02:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  },
+  {
+    "id": "src-who-migration",
+    "publisher": "World Health Organization",
+    "title": "WHO launches climate, health and migration research roadmap for the Western Pacific Region",
+    "url": "https://www.who.int/japan/news/detail-global/14-07-2026-who-launches-climate--health-and-migration-research-roadmap-for-the-western-pacific-region",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-14T00:00:00+09:00",
+    "accessedAt": "2026-07-16T09:00:00+08:00"
+  }
+]
