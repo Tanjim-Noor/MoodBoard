@@ -1,0 +1,4 @@
+interface:
+  display_name: "News to MoodBoard Folio"
+  short_description: "Turn sourced news into verified editorial folios"
+  default_prompt: "Use $news-to-moodboard-folio to transform supplied news text and images into validated MoodBoard topics, stories, and UI placement."

@@ -6,9 +6,9 @@ Status: local implementation complete; public release remains blocked pending vi
 
 ## Decision summary
 
-Edition 022 is a finite Campus folio built from the complete public APSpace university-news dataset. It is isolated at `/campus` and `/campus/story/:slug`; the production pointer and existing root Edition 021 remain unchanged. No deployment was performed. All copied source bodies and unselected APU originals remain outside Git, while the tracked edition contains original MoodBoard synthesis, safe metadata, hashes, facts, links, and the six approved showcase images.
+Edition 022 is the lead of 12 finite Campus folios built from the complete public APSpace university-news dataset. The collection is isolated at `/campus`, `/campus/:topicSlug`, and `/campus/story/:slug`; the production pointer and existing root Edition 021 remain unchanged. No deployment was performed. Copied source bodies remain outside Git, while the tracked collection contains original MoodBoard synthesis, safe metadata, hashes, facts, links, and approved original announcement images.
 
-The repository owner explicitly authorized the six selected public university announcement images for this Campus edition. Those local originals generate seven image roles because the APU-JET signing photograph also supplies the topic cover. The remaining 64 extracted originals stay in the ignored private review export.
+The repository owner explicitly authorized all 70 public university announcement images for this attributed Campus collection. The 70 local originals supply 70 story roles and 12 topic-cover roles. This authorization is limited to this project and does not create a general reuse licence.
 
 ## Repository and API discoveries
 
@@ -19,7 +19,7 @@ The repository owner explicitly authorized the six selected public university an
 - 36 featured-media IDs match the media endpoint directly; 34 use each post's public `wp:featuredmedia` link as the metadata fallback.
 - Ten posts were modified after initial publication.
 - The dataset spans 22 December 2020 through 16 July 2026.
-- All supplied media alt fields are blank. Source alt remains `null`; factual editorial alt was written only for the six visually inspected showcase originals.
+- All supplied media alt fields are blank. Source alt remains `null`; factual editorial alt is maintained separately, with detailed reviewed descriptions for the six showcase originals and conservative title-derived descriptions for the remaining review-pending records.
 
 ## Extraction result
 
@@ -52,10 +52,10 @@ content/university-news/               # safe tracked projection
   extraction-report.json
   rights-review.json
 
-assets/source/university-v2-2/         # six approved showcase originals
+assets/source/university-v2-2/         # 70 approved Campus originals
 
 content/snapshots/2026-07-16-university-v2-2/
-  folio/                               # six-story Edition 022 package
+  folio/                               # 12 finite folios and 70 Readers
   stories.json, topics.json, sources.json, editions.json
   snapshot-manifest.json
 ```
@@ -77,9 +77,9 @@ The edition uses original MoodBoard prose and preserves exact announced facts. U
 
 ## Image and rights decision
 
-The six selected source-image records are `approved` for this edition following the repository owner's explicit authorization. The other 64 records remain `permission-required`; public accessibility alone is not treated as blanket republication permission.
+All 70 source-image records are `approved` for this attributed collection following the repository owner's explicit authorization. Public accessibility alone is not treated as permission; the approval is recorded independently and is not a blanket republication licence.
 
-Edition 022 uses these locally promoted originals:
+Edition 022 retains these named showcase originals:
 
 - topic cover and partnership story: `assets/source/university-v2-2/apu-jet-partnership.png`;
 - Prompt to Pipeline: `assets/source/university-v2-2/prompt-to-pipeline.jpg`;
@@ -88,11 +88,11 @@ Edition 022 uses these locally promoted originals:
 - MUBA: `assets/source/university-v2-2/muba-hackathon.png`;
 - TEDx: `assets/source/university-v2-2/tedx-room-to-breathe.png`.
 
-No production image hotlinks APSpace. Factual editorial alt text, creator/source attribution, original source links, local files, checksums, and generated AVIF/WebP derivatives are recorded. Poster derivatives preserve the full source composition; the topic-cover role uses an attention crop from the APU-JET signing photograph.
+The remaining 64 source files are promoted with stable source-ID filenames. No production image hotlinks APSpace. Editorial alt text, creator/source attribution, original source links, local files, checksums, and generated AVIF/WebP derivatives are recorded. Poster derivatives preserve the full source composition; suitable topic-cover photographs use intentional crops.
 
 ## Implementation surface
 
-The implementation touches the extraction/build scripts and schemas; the additive university snapshot and safe index; route/repository selection; independent local scroll state; the responsive image pipeline; tests; documentation; six local source images; and generated AVIF/WebP derivatives. The key production routes are `/campus` and `/campus/story/:slug`.
+The implementation touches the extraction/build scripts and schemas; the additive university snapshot and safe index; topic-aware route/repository selection; independent local scroll state; the responsive image pipeline; tests; documentation; 70 local source images; and generated AVIF/WebP derivatives. The key collection routes are `/campus`, `/campus/:topicSlug`, and `/campus/story/:slug`.
 
 Protected `content/reference-v2-1/`, the base snapshots, root `content/snapshots/2026-07-16-v2-1`, protected V2.1 routes, and accepted `artifacts/v2-1-parity/final/` captures were not edited or overwritten.
 
@@ -105,7 +105,7 @@ Automated visual QA confirms zero horizontal overflow. Human acceptance of these
 ## Release concerns and gates
 
 - **Copyright and content:** full APSpace bodies stay private; public output remains original synthesis with links.
-- **Image rights:** authorization applies only to the six selected public announcement images; the other 64 remain private and unresolved.
+- **Image rights:** repository-owner authorization applies to all 70 images only for this attributed Campus collection; it does not imply general reuse rights.
 - **Portraits:** selected photographs remain in their original announcement context with factual captions and alt text.
 - **Trademark:** APU, ACCA, Google Cloud, TEDx, MUBA, and partner marks must not imply endorsement of MoodBoard.
 - **Event drift:** availability, speakers, price, venue, and registration can change after extraction; official links remain authoritative.

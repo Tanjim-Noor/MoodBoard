@@ -2,9 +2,9 @@
 
 MoodBoard V2.2 is a mobile-first, installable visual-news prototype. It turns a finite dated snapshot into two primary experiences: a context-led Mosaic and a focused Reader with retained sources, event facts, uncertainty, next steps, and correction history.
 
-The active root snapshot remains **2026-07-16-v2-1**, with its original 42-story corpus and Edition 021 experience unchanged. A separate immutable university snapshot, **2026-07-16-university-v2-2**, powers a six-story Campus selection backed by a complete 70-record APSpace extraction. It is a prototype, not a live publisher or automated news feed.
+The active root snapshot remains **2026-07-16-v2-1**, with its original 42-story corpus and Edition 021 experience unchanged. A separate immutable university snapshot, **2026-07-16-university-v2-2**, powers 12 finite Campus folios covering all 70 extracted APSpace announcements. It is a prototype, not a live publisher or automated news feed.
 
-Edition 021 remains at `/` and `/story/:slug`. Campus Edition 022 is additive at `/campus` and `/campus/story/:slug`. The protected `/reference/v2-1` routes remain stable comparison aliases, and legacy story URLs continue to resolve through the compatibility Reader. Public deployment remains gated by visual acceptance and explicit publication approval.
+Edition 021 remains at `/` and `/story/:slug`, with an additive Campus navigation link. Campus Edition 022 starts at `/campus`, additional finite topics use `/campus/:topicSlug`, and all 70 Readers use `/campus/story/:slug`. The protected `/reference/v2-1` routes remain stable comparison aliases, and legacy story URLs continue to resolve through the compatibility Reader. Public deployment remains gated by visual acceptance and explicit publication approval.
 
 ## Product shape
 
@@ -77,13 +77,15 @@ npm run news:build-edition
 
 `news:sync` fetches the two public APSpace endpoints, validates exactly 70 posts, parses full records, unwraps Microsoft SafeLinks, enriches media metadata, downloads 70 source images, and computes deterministic hashes. Copied source bodies and originals are written only to ignored `private-exports/university-news/`. Safe metadata, classification, hashes, source URLs, media status, completeness evidence, and rights review are tracked in `content/university-news/`.
 
-`news:build-edition` produces the immutable six-story package in `content/snapshots/2026-07-16-university-v2-2/` without changing `content/current.json`. Classification suggestions are deterministic, but editorial category, synthesis, facts, uncertainty, and selection require review. See [Docs/UNIVERSITY_NEWS_APPROVAL_BRIEF.md](Docs/UNIVERSITY_NEWS_APPROVAL_BRIEF.md).
+`news:build-edition` produces 12 immutable four-primary-plus-two-support Campus folios, 70 canonical Readers, and 82 local image roles in `content/snapshots/2026-07-16-university-v2-2/` without changing `content/current.json`. The six lead Edition 022 stories retain manual fact review; 64 generated archive briefs remain visibly `needs-review`. See [Docs/UNIVERSITY_NEWS_APPROVAL_BRIEF.md](Docs/UNIVERSITY_NEWS_APPROVAL_BRIEF.md).
+
+The reusable repo-local workflow is documented as `$news-to-moodboard-folio` in `.agents/skills/news-to-moodboard-folio/`.
 
 The source presentation package remains in `content/reference-v2-1/`. Its promoted content is copied into `content/snapshots/2026-07-16-v2-1/`; the base `2026-07-16` snapshot remains byte-unchanged.
 
 ## Image workflow
 
-Production artwork is local and permission-documented in `assets/source/`. `npm run build:images` creates responsive AVIF/WebP derivatives, PWA icons, and the public asset manifest. Campus Edition 022 uses the six selected original APU announcement images in `assets/source/university-v2-2/`; posters are contained without cropping, while the real APU-JET signing photograph supplies the editorial topic-cover crop. The other 64 downloaded originals remain private with `permission-required` status.
+Production artwork is local and permission-documented in `assets/source/`. `npm run build:images` creates responsive AVIF/WebP derivatives, PWA icons, and the public asset manifest. The Campus collection uses all 70 repository-owner-approved original APU announcement images in `assets/source/university-v2-2/`, plus 12 intentional topic-cover roles. Information-dense posters use contained derivatives; suitable photographs may use an editorial cover crop.
 
 The protected V2.1 edition retains its documented licensed/project-owned image set. Attribution and processing details are in [Docs/V2_1_IMAGE_SOURCING_LOG.md](Docs/V2_1_IMAGE_SOURCING_LOG.md) and [Docs/ASSET_ATTRIBUTIONS.md](Docs/ASSET_ATTRIBUTIONS.md).
 
@@ -105,6 +107,6 @@ Git remains the source of truth. Hosting-only fixes must be made here and commit
 - Browser-local preferences do not sync across devices.
 - The content snapshot does not refresh itself.
 - APSpace extraction is an explicit editorial command, not a runtime API dependency.
-- The repository owner authorized the six selected public university announcement images for the Campus edition; the other 64 extracted originals remain private.
+- The repository owner authorized all 70 public university announcement images for this attributed Campus collection; that approval does not create a general licence.
 - External sources require connectivity and may later move.
 - Physical-device screen-reader, install-prompt, forced-colour, and cross-browser 200% zoom checks remain manual release gates.
