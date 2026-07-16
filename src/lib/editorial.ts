@@ -21,5 +21,5 @@ export function isArchivedSnapshot(snapshotId: string, today = new Date()) {
   const localDate = [today.getFullYear(), today.getMonth() + 1, today.getDate()]
     .map((part, index) => (index === 0 ? String(part) : String(part).padStart(2, "0")))
     .join("-");
-  return snapshotId < localDate;
+  return snapshotId.slice(0, 10) < localDate;
 }

@@ -18,6 +18,6 @@ Reviewed against `Docs/Reader View V2.1.png` using the canonical Technology stor
 
 - Original verified synthesis and exact canonical headline produce different line breaks from the illustrative reference.
 - The source count is two because only directly retained primary records are shown; no filler publishers were added to imitate the mockup.
-- Automated Chromium checks pass. Physical VoiceOver/TalkBack, forced-colour mode, Safari/Firefox native 200% zoom, and real mobile install prompts remain manual production-promotion gates.
+- Automated Chromium checks pass. Physical VoiceOver/TalkBack, forced-colour mode, Safari/Firefox native 200% zoom, and real mobile install prompts remain documented environment-dependent checks; the user approved production promotion with these limits understood.
 
 No unexplained major deviation remains in opening hierarchy, continuous prose, interruption count, source hierarchy, or correction hierarchy.

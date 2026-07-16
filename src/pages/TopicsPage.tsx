@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { AppShell } from "../components/AppShell";
 import { EditorialImage } from "../components/EditorialImage";
 import { assetByTopicId, contentRepository, storyById } from "../content/data";
+import { referenceImageById } from "../content/reference-data";
 import { updatePreferences, usePreferences } from "../lib/preferences";
 import "../styles/secondary.css";
 
@@ -63,13 +64,15 @@ export function TopicsPage() {
 
         <div className="topic-index" aria-live="polite">
           {topics.map((topic, index) => {
-            const asset = assetByTopicId.get(topic.id)!;
+            const asset = topic.heroImageId?.startsWith("ref-image-")
+              ? referenceImageById.get(topic.heroImageId)
+              : assetByTopicId.get(topic.id);
             const leadStory = storyById.get(topic.featuredStoryIds[0] ?? "")!;
             const followed = followedTopicIds.includes(topic.id);
             const hidden = hiddenTopicIds.includes(topic.id);
             return (
               <article className="topic-index-card" key={topic.id}>
-                <EditorialImage asset={asset} className="topic-index-card__image" />
+                {asset && <EditorialImage asset={asset} className="topic-index-card__image" />}
                 <div className="topic-index-card__copy">
                   <p className="eyebrow">
                     Folio {(index + 1).toString().padStart(2, "0")} · {topic.category}

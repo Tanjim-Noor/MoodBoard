@@ -121,7 +121,7 @@ export const correctionSchema = z.object({
 });
 
 export const currentSnapshotSchema = z.object({
-  snapshotId: z.string().date(),
+  snapshotId: z.string().regex(/^\d{4}-\d{2}-\d{2}(?:-[a-z0-9]+(?:-[a-z0-9]+)*)?$/),
   editionId: z.string().min(1),
 });
 

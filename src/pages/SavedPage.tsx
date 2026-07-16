@@ -12,7 +12,7 @@ import "../styles/secondary.css";
 export function SavedPage() {
   const { savedStoryIds } = usePreferences();
   const stories = savedStoryIds
-    .map((id) => storyById.get(id) ?? referenceStoryById.get(id))
+    .map((id) => referenceStoryById.get(id) ?? storyById.get(id))
     .filter((story): story is Story | ReferenceStory => Boolean(story));
 
   const removeSaved = (storyId: string) => {
@@ -44,9 +44,7 @@ export function SavedPage() {
               const asset = isReference
                 ? referenceImageById.get(story.presentation.storyCardAssetId)!
                 : assetByTopicId.get(topic!.id)!;
-              const storyUrl = isReference
-                ? `/reference/v2-1/story/${story.slug}`
-                : `/story/${story.slug}`;
+              const storyUrl = `/story/${story.slug}`;
               return (
                 <article className="saved-card" key={story.id}>
                   <EditorialImage asset={asset} className="saved-card__image" />

@@ -2,13 +2,13 @@
 
 MoodBoard V2.1 is a mobile-first, installable visual-news prototype. It turns a finite dated snapshot into two primary experiences: a context-led Mosaic and a focused Reader with retained sources, uncertainty, next steps, and correction history.
 
-The active validation edition is dated **2026-07-16** and contains 36 original story syntheses, 9 topic clusters, and 36 source records. It is a prototype, not a live publisher or automated news feed.
+The active immutable snapshot is **2026-07-16-v2-1**. It retains the 36-story legacy corpus and adds the approved six-story V2.1 edition, for 42 original story syntheses, 10 topic records, and 47 source records. It is a prototype, not a live publisher or automated news feed.
 
-A protected V2.1 visual-parity edition is available at `/reference/v2-1`, with direct Reader routes under `/reference/v2-1/story/:slug`. It contains six verified stories and seven local, provenance-tracked visual assets. Production `/` and `/story/:slug` routes remain unchanged pending visual approval.
+The approved V2.1 Mosaic and Reader are now the production experience at `/` and `/story/:slug`. The protected `/reference/v2-1` routes remain as stable comparison aliases. Legacy story URLs continue to resolve through the compatibility Reader.
 
 ## Product shape
 
-- **Mosaic:** one expanded topic, four numbered stories, recommendation controls, and supporting questions.
+- **Mosaic:** one expanded topic, four numbered primary stories, a disagreement spread, two supporting stories, and a definitive edition colophon.
 - **Reader:** direct story access, local save/share controls, long-form synthesis, source transparency, and correction history.
 - **Supporting routes:** Topics, Saved, Profile, source methodology, offline, and not found.
 - **Local-first preferences:** follows, saves, category, reading scale, motion preference, and Mosaic scroll restoration remain in the browser.
@@ -54,27 +54,27 @@ npm run test:a11y
 npm run test:visual
 ```
 
-`npm test` runs the unit/component and full production-browser suites. The current branch verifies 11 unit/component tests plus 28 Playwright tests, including production regressions, protected-route flows, axe scans, seven responsive sizes, direct navigation, saved-state persistence, visual evidence, and offline reload coverage.
+`npm test` runs the unit/component and full production-browser suites. Coverage includes production and comparison routes, legacy URL compatibility, axe scans, seven responsive sizes, direct navigation, saved-state persistence, visual evidence, and offline reload coverage.
 
 See [Docs/PROTOTYPE_VALIDATION_REPORT.md](Docs/PROTOTYPE_VALIDATION_REPORT.md) for exact results, visual deviations, accessibility notes, bundle findings, and remaining manual checks.
 
 ## Content workflow
 
 - `content/current.json` points to the active immutable snapshot.
-- Dated content lives in `content/snapshots/YYYY-MM-DD/`.
-- Create a new dated folder for an editorial refresh; do not mutate a published snapshot.
+- Dated content lives in `content/snapshots/YYYY-MM-DD/`; same-day promoted revisions may use a descriptive suffix.
+- Create a new dated or revision folder for an editorial refresh; do not mutate a published snapshot.
 - Store original MoodBoard synthesis and source metadata only. Never mirror full articles.
 - Run `npm run validate:content` before activating or committing a snapshot.
 
-The retained research decisions for this edition are recorded in `content/snapshots/2026-07-16/research-log.md`.
+The retained research decisions for this edition are recorded in `content/snapshots/2026-07-16-v2-1/research-log.md`.
 
-The protected V2.1 edition is kept separately in `content/reference-v2-1/`. Promotion requires a new dated snapshot; the frozen `2026-07-16` folder must not be edited.
+The source presentation package remains in `content/reference-v2-1/`. Its promoted content is copied into `content/snapshots/2026-07-16-v2-1/`; the base `2026-07-16` snapshot remains byte-unchanged.
 
 ## Image workflow
 
 Production artwork is project-owned code-native SVG in `assets/source/`. `npm run build:images` creates responsive AVIF/WebP derivatives, PWA icons, and the public asset manifest. Third-party inspiration screenshots are not shipped because reusable rights were not established.
 
-The protected V2.1 edition adds three locally retained licensed/public-domain photographs and four project-owned editorial plates. Attribution and processing details are in [Docs/V2_1_IMAGE_SOURCING_LOG.md](Docs/V2_1_IMAGE_SOURCING_LOG.md) and [Docs/ASSET_ATTRIBUTIONS.md](Docs/ASSET_ATTRIBUTIONS.md).
+The V2.1 edition uses three locally retained licensed/public-domain photographs and four project-owned editorial plates. Attribution and processing details are in [Docs/V2_1_IMAGE_SOURCING_LOG.md](Docs/V2_1_IMAGE_SOURCING_LOG.md) and [Docs/ASSET_ATTRIBUTIONS.md](Docs/ASSET_ATTRIBUTIONS.md).
 
 ## Sites deployment
 

@@ -2,12 +2,13 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import path from "node:path";
 
-const storySlug = "gpt-5-6-shifts-ai-toward-finished-work";
-const storyHeadline = "GPT-5.6 shifts the AI contest toward finished work";
-const storyUrl = `/story/${storySlug}`;
+const legacyStorySlug = "gpt-5-6-shifts-ai-toward-finished-work";
+const legacyStoryHeadline = "GPT-5.6 shifts the AI contest toward finished work";
+const legacyStoryUrl = `/story/${legacyStorySlug}`;
 const referenceStorySlug = "microsoft-small-model-agents-everyday-tasks";
 const referenceStoryHeadline = "Microsoft builds small AI agents for everyday computer tasks";
 const referenceStoryUrl = `/reference/v2-1/story/${referenceStorySlug}`;
+const productionStoryUrl = `/story/${referenceStorySlug}`;
 
 async function settleLocalImages(page: Page) {
   for (const image of await page.locator("img").all()) {
@@ -48,16 +49,12 @@ test("V2.1 protected Mosaic and Reader preserve finite navigation and saved stat
   await expect(page.getByRole("heading", { name: referenceStoryHeadline })).toBeVisible();
 });
 
-test("Mosaic category and finite story structure", async ({ page }) => {
+test("Production Mosaic is the finite V2.1 edition", async ({ page }) => {
   await page.goto("/");
-  await expect(
-    page.getByRole("heading", { name: "Your finite view of what matters now." }),
-  ).toBeVisible();
-  await expect(page.getByRole("link", { name: /^Read story/ })).toHaveCount(4);
-
-  await page.getByRole("button", { name: "World" }).click();
-  await expect(page.getByRole("button", { name: "World" })).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByRole("heading", { name: "World fractures" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "AI & The Future of Work" })).toBeVisible();
+  await expect(page.locator(".v21-primary-grid article")).toHaveCount(4);
+  await expect(page.locator(".v21-support-grid article")).toHaveCount(2);
+  await expect(page.getByRole("heading", { name: "End of today’s edition" })).toBeVisible();
 });
 
 test("Reader, source, save, share, scroll restoration, persistence, and offline flow", async ({
@@ -65,7 +62,7 @@ test("Reader, source, save, share, scroll restoration, persistence, and offline 
   page,
 }) => {
   await page.goto("/");
-  const firstStory = page.getByRole("link", { name: /^Read story 1:/ });
+  const firstStory = page.getByRole("link", { name: referenceStoryHeadline });
   await firstStory.scrollIntoViewIfNeeded();
 
   await firstStory.click();
@@ -73,9 +70,9 @@ test("Reader, source, save, share, scroll restoration, persistence, and offline 
     () =>
       JSON.parse(localStorage.getItem("moodboard:preferences:v1") ?? "{}").mosaicScroll as number,
   );
-  await expect(page).toHaveURL(new RegExp(`${storySlug}$`));
-  await expect(page.getByRole("heading", { name: storyHeadline })).toBeVisible();
-  await expect(page.locator(".bottom-nav")).toHaveCount(0);
+  await expect(page).toHaveURL(new RegExp(`${referenceStorySlug}$`));
+  await expect(page.getByRole("heading", { name: referenceStoryHeadline })).toBeVisible();
+  await expect(page.locator(".v21-bottom-nav")).toHaveCount(0);
 
   await page.getByRole("button", { name: "Save story" }).click();
   await expect(page.getByRole("button", { name: "Remove story from saved" })).toBeVisible();
@@ -83,31 +80,29 @@ test("Reader, source, save, share, scroll restoration, persistence, and offline 
   await page.getByRole("button", { name: "Share story" }).click();
   await expect(page.getByText(/Story (link copied|shared)|Sharing is unavailable/)).toBeAttached();
 
-  await page.getByRole("link", { name: /MoodBoard synthesis based/ }).click();
+  await page.locator(".v21-reader-sources").scrollIntoViewIfNeeded();
   await expect(page.getByRole("heading", { name: "Read the record yourself." })).toBeVisible();
   const source = page.getByRole("link", { name: /^Open source:/ }).first();
   await expect(source).toHaveAttribute("href", /^https:\/\//);
   await expect(source).toHaveAttribute("target", "_blank");
   await expect(source).toHaveAttribute("rel", /noopener/);
-  await expect(page.getByText(/External sources need a connection/)).toBeVisible();
-
   await page.getByRole("button", { name: "Back to Mosaic" }).click();
   await expect(page).toHaveURL(/\/$/);
   await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(clickPosition);
 
   await page.goto("/saved");
-  await expect(page.getByRole("heading", { name: storyHeadline })).toBeVisible();
+  await expect(page.getByRole("heading", { name: referenceStoryHeadline })).toBeVisible();
   await page.reload();
-  await expect(page.getByRole("heading", { name: storyHeadline })).toBeVisible();
+  await expect(page.getByRole("heading", { name: referenceStoryHeadline })).toBeVisible();
 
-  await page.goto(storyUrl);
+  await page.goto(productionStoryUrl);
   await page.waitForLoadState("networkidle");
   await context.setOffline(true);
   try {
     await page.reload();
-    await expect(page.getByRole("heading", { name: storyHeadline })).toBeVisible();
+    await expect(page.getByRole("heading", { name: referenceStoryHeadline })).toBeVisible();
     await page.goto("/saved");
-    await expect(page.getByRole("heading", { name: storyHeadline })).toBeVisible();
+    await expect(page.getByRole("heading", { name: referenceStoryHeadline })).toBeVisible();
   } finally {
     await context.setOffline(false);
   }
@@ -129,7 +124,13 @@ test("Topics and local profile settings", async ({ page }) => {
   await expect(page.locator("html")).toHaveAttribute("data-reduce-motion", "true");
 
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "World fractures" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "AI & The Future of Work" })).toBeVisible();
+});
+
+test("Legacy direct story URLs remain readable", async ({ page }) => {
+  await page.goto(legacyStoryUrl);
+  await expect(page.getByRole("heading", { name: legacyStoryHeadline })).toBeVisible();
+  await expect(page.locator(".bottom-nav")).toHaveCount(0);
 });
 
 test("keyboard focus, large text, and narrow reflow", async ({ page }) => {
@@ -150,7 +151,8 @@ test("keyboard focus, large text, and narrow reflow", async ({ page }) => {
 
 const axeRoutes = [
   "/",
-  storyUrl,
+  productionStoryUrl,
+  legacyStoryUrl,
   "/topics",
   "/saved",
   "/profile",
@@ -240,6 +242,7 @@ for (const viewport of [
 for (const route of axeRoutes) {
   test(`@a11y axe has no violations on ${route}`, async ({ page }) => {
     await page.goto(route);
+    await expect(page.locator("h1").first()).toBeVisible();
     const results = await new AxeBuilder({ page }).analyze();
     expect(results.violations, JSON.stringify(results.violations, null, 2)).toEqual([]);
   });
@@ -263,12 +266,12 @@ for (const viewport of [
       style: cleanFullPageCapture,
     });
 
-    await page.goto(storyUrl);
+    await page.goto(productionStoryUrl);
     await settleLocalImages(page);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
       viewport.width,
     );
-    await expect(page.locator(".bottom-nav")).toHaveCount(0);
+    await expect(page.locator(".v21-bottom-nav")).toHaveCount(0);
     await page.screenshot({
       fullPage: true,
       path: path.join("artifacts", "visual", `reader-${viewport.width}x${viewport.height}.png`),
