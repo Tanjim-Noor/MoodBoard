@@ -25,19 +25,31 @@ import type { ReferenceStory } from "../content/reference-schema";
 import { getPreferences, updatePreferences } from "../lib/preferences";
 import "../styles/reference-v2-1.css";
 
-const categoryLinks = [
-  { label: "For You", to: "/reference/v2-1" },
+const secondaryCategoryLinks = [
   { label: "Tech", to: "/topics" },
   { label: "World", to: "/topics" },
   { label: "Culture", to: "/topics" },
   { label: "Business", to: "/topics" },
 ];
 
-function saveReferencePosition() {
-  updatePreferences({ referenceMosaicScroll: window.scrollY });
+const storyPath = (routeBase: string, slug: string) =>
+  routeBase ? `${routeBase}/story/${slug}` : `/story/${slug}`;
+
+function saveMosaicPosition(routeBase: string) {
+  updatePreferences(
+    routeBase ? { referenceMosaicScroll: window.scrollY } : { mosaicScroll: window.scrollY },
+  );
 }
 
-function ReferenceStoryCard({ story, index }: { story: ReferenceStory; index: number }) {
+function ReferenceStoryCard({
+  story,
+  index,
+  routeBase,
+}: {
+  story: ReferenceStory;
+  index: number;
+  routeBase: string;
+}) {
   const asset = referenceImageById.get(story.presentation.storyCardAssetId)!;
   const variant = story.presentation.mosaicVariant;
 
@@ -49,9 +61,9 @@ function ReferenceStoryCard({ story, index }: { story: ReferenceStory; index: nu
           <CategoryLabel>{story.category}</CategoryLabel>
         </div>
         <Link
-          to={`/reference/v2-1/story/${story.slug}`}
-          state={{ fromReferenceMosaic: true }}
-          onClick={saveReferencePosition}
+          to={storyPath(routeBase, story.slug)}
+          state={{ fromV21Mosaic: true }}
+          onClick={() => saveMosaicPosition(routeBase)}
           className="v21-story-card__title-link"
         >
           <h2>{story.headline}</h2>
@@ -106,7 +118,7 @@ function KeyDisagreementSpread() {
   );
 }
 
-function SupportingStory({ story }: { story: ReferenceStory }) {
+function SupportingStory({ story, routeBase }: { story: ReferenceStory; routeBase: string }) {
   const asset = referenceImageById.get(story.presentation.storyCardAssetId)!;
   const isCulture = story.presentation.mosaicVariant === "culture-support";
   return (
@@ -122,9 +134,9 @@ function SupportingStory({ story }: { story: ReferenceStory }) {
         <CategoryLabel>{story.category}</CategoryLabel>
         <h2>
           <Link
-            to={`/reference/v2-1/story/${story.slug}`}
-            state={{ fromReferenceMosaic: true }}
-            onClick={saveReferencePosition}
+            to={storyPath(routeBase, story.slug)}
+            state={{ fromV21Mosaic: true }}
+            onClick={() => saveMosaicPosition(routeBase)}
           >
             {story.headline}
           </Link>
@@ -137,28 +149,34 @@ function SupportingStory({ story }: { story: ReferenceStory }) {
   );
 }
 
-export function ReferenceMosaicPage() {
+export function ReferenceMosaicPage({ routeBase = "/reference/v2-1" }: { routeBase?: string }) {
   const edition = referenceRepository.edition;
   const topic = referenceTopicById.get(edition.featuredTopicId)!;
   const primaryStories = edition.primaryStoryIds.map((id) => referenceStoryById.get(id)!);
   const supportingStories = edition.supportingStoryIds.map((id) => referenceStoryById.get(id)!);
   const cover = referenceImageById.get(topic.heroImageId!)!;
+  const homePath = routeBase || "/";
+  const categoryLinks = [{ label: "For You", to: homePath }, ...secondaryCategoryLinks];
+  const isProduction = routeBase === "";
 
   useEffect(() => {
-    document.title = "MoodBoard V2.1 Reference Edition";
-    const saved = getPreferences().referenceMosaicScroll;
+    document.title = isProduction
+      ? "MoodBoard Editorial Folio"
+      : "MoodBoard V2.1 Reference Edition";
+    const preferences = getPreferences();
+    const saved = isProduction ? preferences.mosaicScroll : preferences.referenceMosaicScroll;
     if (saved) requestAnimationFrame(() => window.scrollTo({ top: saved }));
     return () => {
       document.title = "MoodBoard";
     };
-  }, []);
+  }, [isProduction]);
 
   return (
     <div className="v21-shell">
       <a className="skip-link" href="#main-content">
         Skip to main content
       </a>
-      <ReferenceHeader />
+      <ReferenceHeader homePath={homePath} />
       <main id="main-content" className="v21-mosaic">
         <nav className="v21-category-rail" aria-label="Edition categories">
           {categoryLinks.map(({ label, to }, index) => (
@@ -212,7 +230,7 @@ export function ReferenceMosaicPage() {
 
         <section className="v21-primary-grid" aria-label="Four primary stories">
           {primaryStories.map((story, index) => (
-            <ReferenceStoryCard key={story.id} story={story} index={index} />
+            <ReferenceStoryCard key={story.id} story={story} index={index} routeBase={routeBase} />
           ))}
         </section>
 
@@ -220,7 +238,7 @@ export function ReferenceMosaicPage() {
 
         <section className="v21-support-grid" aria-label="Supporting stories">
           {supportingStories.map((story) => (
-            <SupportingStory key={story.id} story={story} />
+            <SupportingStory key={story.id} story={story} routeBase={routeBase} />
           ))}
         </section>
 
@@ -238,7 +256,7 @@ export function ReferenceMosaicPage() {
           <GridFragment />
         </footer>
       </main>
-      <ReferenceBottomNav />
+      <ReferenceBottomNav homePath={homePath} />
     </div>
   );
 }

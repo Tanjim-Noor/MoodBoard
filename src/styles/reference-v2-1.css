@@ -1012,6 +1012,21 @@
     serif;
 }
 
+.v21-route-loading {
+  display: grid;
+  min-height: 50vh;
+  place-items: center;
+  padding: 2rem;
+  color: var(--v21-muted);
+  background: var(--v21-paper);
+  font:
+    700 0.7rem/1.4 Inter,
+    system-ui,
+    sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 @media (max-width: 35rem) {
   .v21-topic-cover {
     min-height: 18.5rem;

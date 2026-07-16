@@ -15,12 +15,12 @@ import { formatAbsoluteDate, formatRelativeDate, formatSourceRole } from "../lib
 import { updatePreferences, usePreferences } from "../lib/preferences";
 import "../styles/reference-v2-1.css";
 
-function ReferenceReaderNotFound() {
+function ReferenceReaderNotFound({ homePath }: { homePath: string }) {
   return (
     <main className="v21-reader-not-found" id="main-content">
       <CategoryLabel>Story not found</CategoryLabel>
       <h1>This clipping is not in the V2.1 reference edition.</h1>
-      <Link to="/reference/v2-1">Return to the reference edition</Link>
+      <Link to={homePath}>Return to the current edition</Link>
     </main>
   );
 }
@@ -32,6 +32,8 @@ type HeaderProps = {
   onBack: () => void;
   onSave: () => void;
   onShare: () => void;
+  homePath: string;
+  backLabel: string;
 };
 
 function ReferenceReaderHeader({
@@ -41,14 +43,16 @@ function ReferenceReaderHeader({
   onBack,
   onSave,
   onShare,
+  homePath,
+  backLabel,
 }: HeaderProps) {
   return (
     <header className="v21-reader-header">
       <div className="v21-reader-header__inner">
-        <button type="button" onClick={onBack} aria-label="Back to V2.1 Mosaic">
+        <button type="button" onClick={onBack} aria-label={backLabel}>
           <ArrowLeft aria-hidden="true" size={20} />
         </button>
-        <Link to="/reference/v2-1" className="v21-reader-wordmark">
+        <Link to={homePath} className="v21-reader-wordmark">
           MoodBoard
         </Link>
         <div className="v21-reader-header__actions">
@@ -89,7 +93,7 @@ function ReferenceReaderHeader({
   );
 }
 
-export function ReferenceReaderPage() {
+export function ReferenceReaderPage({ routeBase = "/reference/v2-1" }: { routeBase?: string }) {
   const { slug = "" } = useParams();
   const story = referenceStoryBySlug.get(slug);
   const navigate = useNavigate();
@@ -125,17 +129,22 @@ export function ReferenceReaderPage() {
     return () => window.removeEventListener("scroll", updateProgress);
   }, []);
 
-  if (!story) return <ReferenceReaderNotFound />;
+  const homePath = routeBase || "/";
+  const isProduction = routeBase === "";
+
+  if (!story) return <ReferenceReaderNotFound homePath={homePath} />;
 
   const topic = referenceTopicById.get(story.topicIds[0] ?? "");
   const imageId = story.presentation.readerAssetId ?? story.presentation.storyCardAssetId;
   const asset = referenceImageById.get(imageId)!;
   const saved = savedStoryIds.includes(story.id);
   const fromMosaic = Boolean(
+    (location.state as { fromV21Mosaic?: boolean; fromReferenceMosaic?: boolean } | null)
+      ?.fromV21Mosaic ||
     (location.state as { fromReferenceMosaic?: boolean } | null)?.fromReferenceMosaic,
   );
 
-  const goBack = () => (fromMosaic ? navigate(-1) : navigate("/reference/v2-1"));
+  const goBack = () => (fromMosaic ? navigate(-1) : navigate(homePath));
   const toggleSaved = () =>
     updatePreferences((current) => ({
       ...current,
@@ -167,6 +176,8 @@ export function ReferenceReaderPage() {
         onBack={goBack}
         onSave={toggleSaved}
         onShare={shareStory}
+        homePath={homePath}
+        backLabel={isProduction ? "Back to Mosaic" : "Back to V2.1 Mosaic"}
       />
       <main id="main-content" className="v21-reader">
         <article>

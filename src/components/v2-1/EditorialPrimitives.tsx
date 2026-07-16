@@ -96,14 +96,15 @@ export function BookmarkButton({
   );
 }
 
-export function ReferenceHeader() {
+export function ReferenceHeader({ homePath = "/reference/v2-1" }: { homePath?: string }) {
+  const isProduction = homePath === "/";
   return (
     <header className="v21-site-header">
       <div className="v21-site-header__inner">
         <Link
-          to="/reference/v2-1"
+          to={homePath}
           className="v21-wordmark"
-          aria-label="MoodBoard V2.1 reference home"
+          aria-label={isProduction ? "MoodBoard home" : "MoodBoard V2.1 reference home"}
         >
           MoodBoard <span aria-hidden="true">◆</span>
         </Link>
@@ -120,17 +121,17 @@ export function ReferenceHeader() {
   );
 }
 
-const referenceNav = [
-  { to: "/reference/v2-1", label: "Home", icon: Home, end: true },
-  { to: "/topics", label: "Topics", icon: Grid2X2 },
-  { to: "/saved", label: "Saved", icon: Bookmark },
-  { to: "/profile", label: "Profile", icon: UserRound },
+const secondaryNav = [
+  { to: "/topics", label: "Topics", icon: Grid2X2, end: false },
+  { to: "/saved", label: "Saved", icon: Bookmark, end: false },
+  { to: "/profile", label: "Profile", icon: UserRound, end: false },
 ];
 
-export function ReferenceBottomNav() {
+export function ReferenceBottomNav({ homePath = "/reference/v2-1" }: { homePath?: string }) {
+  const navigation = [{ to: homePath, label: "Home", icon: Home, end: true }, ...secondaryNav];
   return (
     <nav className="v21-bottom-nav" aria-label="Primary navigation">
-      {referenceNav.map(({ to, label, icon: Icon, end }) => (
+      {navigation.map(({ to, label, icon: Icon, end }) => (
         <NavLink key={to} to={to} end={end ?? false}>
           <Icon aria-hidden="true" size={20} strokeWidth={1.9} />
           <span>{label}</span>

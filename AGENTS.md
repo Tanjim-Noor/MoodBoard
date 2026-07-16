@@ -18,8 +18,8 @@
 
 ## Content and assets
 
-- Active snapshot: `content/snapshots/2026-07-16`; pointer: `content/current.json`.
-- Frozen snapshots are immutable; create a new dated folder for later editorial changes.
+- Active snapshot: `content/snapshots/2026-07-16-v2-1`; pointer: `content/current.json`.
+- The base `content/snapshots/2026-07-16` and all published snapshots are immutable; create a new dated or revision folder for later editorial changes.
 - Every content change must pass `npm run validate:content`.
 - Store only original MoodBoard synthesis, source metadata, and links; never copy full articles.
 - Never hotlink images. Retained third-party assets require verified licence metadata and attribution.
@@ -30,7 +30,8 @@
 
 ## Working rules
 
-- Work on `prototype/moodboard-v2-1-pwa`; never force-push or discard user work.
+- Production `/` and `/story/:slug` use the V2.1 Mosaic and Reader; `/reference/v2-1` aliases remain available for comparison.
+- Use `codex/` branches for changes; never force-push or discard user work.
 - Keep `Docs/` casing and `Reader View V2.1.png` filename.
 - Keep this file concise; update only durable architecture, commands, snapshot, or release rules.
 - Run the scoped checks before each phase commit and the full validation suite before release.
