@@ -12,6 +12,7 @@ import {
   topicById,
 } from "../content/data";
 import type { Story, Topic } from "../content/schema";
+import { isArchivedSnapshot } from "../lib/editorial";
 import { getPreferences, updatePreferences, usePreferences } from "../lib/preferences";
 import "../styles/mosaic.css";
 
@@ -119,6 +120,7 @@ export function MosaicPage() {
     .filter((story): story is Story => Boolean(story))
     .slice(0, 4);
   const heroAsset = assetByTopicId.get(selectedTopic.id)!;
+  const archived = isArchivedSnapshot(contentRepository.current.snapshotId);
 
   useEffect(() => {
     const savedPosition = getPreferences().mosaicScroll;
@@ -140,7 +142,10 @@ export function MosaicPage() {
         <section className="mosaic-intro page-section" aria-labelledby="edition-heading">
           <div className="folio-rule">
             <span>Edition {currentEdition.editionNumber.toString().padStart(2, "0")}</span>
-            <span>{currentEdition.section}</span>
+            <span>
+              {currentEdition.section}
+              {archived ? " · Archived" : ""}
+            </span>
             <span>{currentEdition.storyCount} stories</span>
           </div>
           <div className="mosaic-intro__headline">

@@ -128,6 +128,31 @@ html[data-text-scale="large"] {
   height: 100%;
   object-fit: cover;
 }
+
+.editorial-image__fallback {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-height: 12rem;
+  place-content: center;
+  gap: 0.4rem;
+  padding: var(--space-5);
+  color: var(--cobalt-deep);
+  text-align: center;
+  background:
+    linear-gradient(135deg, transparent 49%, rgb(21 58 166 / 18%) 50%, transparent 51%),
+    var(--blue-pale);
+}
+
+.editorial-image__fallback span {
+  font: 700 0.7rem/1 var(--font-sans);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.editorial-image__fallback strong {
+  font: 400 1.5rem/1.05 var(--font-display);
+}
 .editorial-image__credit {
   position: absolute;
   right: 0;

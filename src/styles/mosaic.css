@@ -277,6 +277,11 @@
 .story-module--2 .story-module__number {
   color: #55448c;
 }
+
+.story-module--2 .story-module__summary,
+.story-module--2 .story-module__meta {
+  color: var(--ink);
+}
 .story-module--3 {
   background: var(--sage);
 }

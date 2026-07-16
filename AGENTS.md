@@ -33,3 +33,4 @@
 - Keep `Docs/` casing and `Reader View V2.1.png` filename.
 - Keep this file concise; update only durable architecture, commands, snapshot, or release rules.
 - Run the scoped checks before each phase commit and the full validation suite before release.
+- Test commands: `npm run test:unit`, `npm run test:e2e`, `npm run test:a11y`, and `npm run test:visual`.

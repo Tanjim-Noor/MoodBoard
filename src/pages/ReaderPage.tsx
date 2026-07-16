@@ -1,4 +1,3 @@
-import { format } from "date-fns";
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -21,12 +20,14 @@ import {
   topicById,
 } from "../content/data";
 import type { NewsSource, Story } from "../content/schema";
+import {
+  formatAbsoluteDate,
+  formatRelativeDate,
+  formatSourceRole,
+  storyStatusLabel,
+} from "../lib/editorial";
 import { updatePreferences, usePreferences } from "../lib/preferences";
 import "../styles/reader.css";
-
-function sourceRoleLabel(source: NewsSource) {
-  return source.sourceRole.replaceAll("-", " ");
-}
 
 function ReaderNotFound() {
   return (
@@ -198,9 +199,12 @@ export function ReaderPage() {
             <div className="reader-kicker">
               <p className="eyebrow">{story.category}</p>
               <span>{topic.title}</span>
-              <time dateTime={story.publishedAt}>
-                {format(new Date(story.publishedAt), "d MMMM yyyy")}
+              <time dateTime={story.publishedAt} title={formatRelativeDate(story.publishedAt)}>
+                {formatAbsoluteDate(story.publishedAt)}
               </time>
+              {story.status !== "published" && (
+                <span className="reader-status">{storyStatusLabel(story.status)}</span>
+              )}
             </div>
             {story.sensitiveContent?.hasWarning && (
               <aside className="content-warning" aria-label="Content note">
@@ -304,8 +308,8 @@ export function ReaderPage() {
                     className="source-row"
                     href={source.url}
                     target="_blank"
-                    rel="noreferrer"
-                    aria-label={`Open source: ${source.publisher}, ${sourceRoleLabel(source)}`}
+                    rel="noopener noreferrer"
+                    aria-label={`Open source: ${source.publisher}, ${formatSourceRole(source.sourceRole)}`}
                   >
                     <span className="source-row__number">
                       {(index + 1).toString().padStart(2, "0")}
@@ -314,10 +318,8 @@ export function ReaderPage() {
                       <strong>{source.publisher}</strong>
                       <span>{source.title}</span>
                       <small>
-                        {sourceRoleLabel(source)}
-                        {source.publishedAt
-                          ? ` · ${format(new Date(source.publishedAt), "d MMM yyyy")}`
-                          : ""}
+                        {formatSourceRole(source.sourceRole)}
+                        {source.publishedAt ? ` · ${formatAbsoluteDate(source.publishedAt)}` : ""}
                       </small>
                     </span>
                     <ArrowUpRight aria-hidden="true" size={21} />
@@ -344,7 +346,7 @@ export function ReaderPage() {
               corrections.map((correction) => (
                 <p key={correction.id}>
                   <time dateTime={correction.correctedAt}>
-                    {format(new Date(correction.correctedAt), "d MMM yyyy")}
+                    {formatAbsoluteDate(correction.correctedAt)}
                   </time>{" "}
                   — {correction.note}
                 </p>
