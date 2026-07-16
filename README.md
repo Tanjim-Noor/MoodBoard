@@ -1,15 +1,15 @@
 # MoodBoard Editorial Folio
 
-MoodBoard V2.1 is a mobile-first, installable visual-news prototype. It turns a finite dated snapshot into two primary experiences: a context-led Mosaic and a focused Reader with retained sources, uncertainty, next steps, and correction history.
+MoodBoard V2.2 is a mobile-first, installable visual-news prototype. It turns a finite dated snapshot into two primary experiences: a context-led Mosaic and a focused Reader with retained sources, event facts, uncertainty, next steps, and correction history.
 
-The active immutable snapshot is **2026-07-16-v2-1**. It retains the 36-story legacy corpus and adds the approved six-story V2.1 edition, for 42 original story syntheses, 10 topic records, and 47 source records. It is a prototype, not a live publisher or automated news feed.
+The active root snapshot remains **2026-07-16-v2-1**, with its original 42-story corpus and Edition 021 experience unchanged. A separate immutable university snapshot, **2026-07-16-university-v2-2**, powers 12 finite Campus folios covering all 70 extracted APSpace announcements. It is a prototype, not a live publisher or automated news feed.
 
-The approved V2.1 Mosaic and Reader are now the production experience at `/` and `/story/:slug`. The protected `/reference/v2-1` routes remain as stable comparison aliases. Legacy story URLs continue to resolve through the compatibility Reader.
+Edition 021 remains at `/` and `/story/:slug`, with an additive Campus navigation link. Campus Edition 022 starts at `/campus`, additional finite topics use `/campus/:topicSlug`, and all 70 Readers use `/campus/story/:slug`. The protected `/reference/v2-1` routes remain stable comparison aliases, and legacy story URLs continue to resolve through the compatibility Reader. Public deployment remains gated by visual acceptance and explicit publication approval.
 
 ## Product shape
 
-- **Mosaic:** one expanded topic, four numbered primary stories, a disagreement spread, two supporting stories, and a definitive edition colophon.
-- **Reader:** direct story access, local save/share controls, long-form synthesis, source transparency, and correction history.
+- **Mosaic:** one expanded topic, four numbered primary stories, a factual context spread, two supporting stories, and a definitive edition colophon.
+- **Reader:** direct story access, local save/share controls, original synthesis, structured event details, source transparency, and correction history.
 - **Supporting routes:** Topics, Saved, Profile, source methodology, offline, and not found.
 - **Local-first preferences:** follows, saves, category, reading scale, motion preference, and Mosaic scroll restoration remain in the browser.
 - **PWA:** same-origin app shell, edition data, fonts, icons, and image derivatives are precached; external publisher pages are never cached.
@@ -66,15 +66,28 @@ See [Docs/PROTOTYPE_VALIDATION_REPORT.md](Docs/PROTOTYPE_VALIDATION_REPORT.md) f
 - Store original MoodBoard synthesis and source metadata only. Never mirror full articles.
 - Run `npm run validate:content` before activating or committing a snapshot.
 
-The retained research decisions for this edition are recorded in `content/snapshots/2026-07-16-v2-1/research-log.md`.
+### University news extraction
+
+```bash
+npm run news:inspect
+npm run news:sync
+npm run news:validate
+npm run news:build-edition
+```
+
+`news:sync` fetches the two public APSpace endpoints, validates exactly 70 posts, parses full records, unwraps Microsoft SafeLinks, enriches media metadata, downloads 70 source images, and computes deterministic hashes. Copied source bodies and originals are written only to ignored `private-exports/university-news/`. Safe metadata, classification, hashes, source URLs, media status, completeness evidence, and rights review are tracked in `content/university-news/`.
+
+`news:build-edition` produces 12 immutable four-primary-plus-two-support Campus folios, 70 canonical Readers, and 82 local image roles in `content/snapshots/2026-07-16-university-v2-2/` without changing `content/current.json`. The six lead Edition 022 stories retain manual fact review; 64 generated archive briefs remain visibly `needs-review`. See [Docs/UNIVERSITY_NEWS_APPROVAL_BRIEF.md](Docs/UNIVERSITY_NEWS_APPROVAL_BRIEF.md).
+
+The reusable repo-local workflow is documented as `$news-to-moodboard-folio` in `.agents/skills/news-to-moodboard-folio/`.
 
 The source presentation package remains in `content/reference-v2-1/`. Its promoted content is copied into `content/snapshots/2026-07-16-v2-1/`; the base `2026-07-16` snapshot remains byte-unchanged.
 
 ## Image workflow
 
-Production artwork is project-owned code-native SVG in `assets/source/`. `npm run build:images` creates responsive AVIF/WebP derivatives, PWA icons, and the public asset manifest. Third-party inspiration screenshots are not shipped because reusable rights were not established.
+Production artwork is local and permission-documented in `assets/source/`. `npm run build:images` creates responsive AVIF/WebP derivatives, PWA icons, and the public asset manifest. The Campus collection uses all 70 repository-owner-approved original APU announcement images in `assets/source/university-v2-2/`, plus 12 intentional topic-cover roles. Information-dense posters use contained derivatives; suitable photographs may use an editorial cover crop.
 
-The V2.1 edition uses three locally retained licensed/public-domain photographs and four project-owned editorial plates. Attribution and processing details are in [Docs/V2_1_IMAGE_SOURCING_LOG.md](Docs/V2_1_IMAGE_SOURCING_LOG.md) and [Docs/ASSET_ATTRIBUTIONS.md](Docs/ASSET_ATTRIBUTIONS.md).
+The protected V2.1 edition retains its documented licensed/project-owned image set. Attribution and processing details are in [Docs/V2_1_IMAGE_SOURCING_LOG.md](Docs/V2_1_IMAGE_SOURCING_LOG.md) and [Docs/ASSET_ATTRIBUTIONS.md](Docs/ASSET_ATTRIBUTIONS.md).
 
 ## Sites deployment
 
@@ -93,5 +106,7 @@ Git remains the source of truth. Hosting-only fixes must be made here and commit
 - No account, database, CMS, live API, social metrics, or infinite feed.
 - Browser-local preferences do not sync across devices.
 - The content snapshot does not refresh itself.
+- APSpace extraction is an explicit editorial command, not a runtime API dependency.
+- The repository owner authorized all 70 public university announcement images for this attributed Campus collection; that approval does not create a general licence.
 - External sources require connectivity and may later move.
 - Physical-device screen-reader, install-prompt, forced-colour, and cross-browser 200% zoom checks remain manual release gates.

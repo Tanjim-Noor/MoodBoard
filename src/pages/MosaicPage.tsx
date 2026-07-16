@@ -213,9 +213,15 @@ export function MosaicPage() {
             <EditorialImage asset={heroAsset} className="topic-opener__image" eager />
           </div>
           <div className="disagreement-strip">
-            <p className="eyebrow">{selectedTopic.keyDisagreement.label}</p>
+            <p className="eyebrow">
+              {selectedTopic.keyDisagreement?.label ?? selectedTopic.keyContext?.label}
+            </p>
             <div>
-              {selectedTopic.keyDisagreement.positions.map((position) => (
+              {(
+                selectedTopic.keyDisagreement?.positions ??
+                selectedTopic.keyContext?.points ??
+                []
+              ).map((position) => (
                 <p key={position}>{position}</p>
               ))}
             </div>

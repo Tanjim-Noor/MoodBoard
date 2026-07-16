@@ -3,23 +3,24 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import { EditorialImage } from "../components/EditorialImage";
 import { BlueEditorialStroke, CategoryLabel } from "../components/v2-1/EditorialPrimitives";
-import {
-  referenceImageById,
-  referenceRepository,
-  referenceSourceById,
-  referenceStoryBySlug,
-  referenceTopicById,
-} from "../content/reference-data";
+import { createFolioMaps, type FolioRepository } from "../content/folio-repository";
+import { referenceRepository } from "../content/reference-data";
 import type { ReferenceStory } from "../content/reference-schema";
 import { formatAbsoluteDate, formatRelativeDate, formatSourceRole } from "../lib/editorial";
 import { updatePreferences, usePreferences } from "../lib/preferences";
 import "../styles/reference-v2-1.css";
 
-function ReferenceReaderNotFound({ homePath }: { homePath: string }) {
+function ReferenceReaderNotFound({
+  homePath,
+  isProduction,
+}: {
+  homePath: string;
+  isProduction: boolean;
+}) {
   return (
     <main className="v21-reader-not-found" id="main-content">
       <CategoryLabel>Story not found</CategoryLabel>
-      <h1>This clipping is not in the V2.1 reference edition.</h1>
+      <h1>This clipping is not in the {isProduction ? "current" : "V2.1 reference"} edition.</h1>
       <Link to={homePath}>Return to the current edition</Link>
     </main>
   );
@@ -93,9 +94,18 @@ function ReferenceReaderHeader({
   );
 }
 
-export function ReferenceReaderPage({ routeBase = "/reference/v2-1" }: { routeBase?: string }) {
+export function ReferenceReaderPage({
+  routeBase = "/reference/v2-1",
+  repository = referenceRepository,
+  homePathOverride,
+}: {
+  routeBase?: string;
+  repository?: FolioRepository;
+  homePathOverride?: string;
+}) {
   const { slug = "" } = useParams();
-  const story = referenceStoryBySlug.get(slug);
+  const maps = useMemo(() => createFolioMaps(repository), [repository]);
+  const story = maps.storyBySlug.get(slug);
   const navigate = useNavigate();
   const location = useLocation();
   const { savedStoryIds } = usePreferences();
@@ -104,14 +114,14 @@ export function ReferenceReaderPage({ routeBase = "/reference/v2-1" }: { routeBa
   const sources = useMemo(
     () =>
       story?.sourceIds
-        .map((id) => referenceSourceById.get(id))
+        .map((id) => maps.sourceById.get(id))
         .filter((source) => source !== undefined) ?? [],
-    [story],
+    [maps.sourceById, story],
   );
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
-    if (story) document.title = `${story.headline} · MoodBoard V2.1`;
+    if (story) document.title = `${story.headline} · MoodBoard`;
     return () => {
       document.title = "MoodBoard";
     };
@@ -129,14 +139,14 @@ export function ReferenceReaderPage({ routeBase = "/reference/v2-1" }: { routeBa
     return () => window.removeEventListener("scroll", updateProgress);
   }, []);
 
-  const homePath = routeBase || "/";
-  const isProduction = routeBase === "";
+  const homePath = homePathOverride ?? (routeBase || "/");
+  const isProduction = routeBase === "" || routeBase === "/campus";
 
-  if (!story) return <ReferenceReaderNotFound homePath={homePath} />;
+  if (!story) return <ReferenceReaderNotFound homePath={homePath} isProduction={isProduction} />;
 
-  const topic = referenceTopicById.get(story.topicIds[0] ?? "");
+  const topic = maps.topicById.get(story.topicIds[0] ?? "");
   const imageId = story.presentation.readerAssetId ?? story.presentation.storyCardAssetId;
-  const asset = referenceImageById.get(imageId)!;
+  const asset = maps.imageById.get(imageId)!;
   const saved = savedStoryIds.includes(story.id);
   const fromMosaic = Boolean(
     (location.state as { fromV21Mosaic?: boolean; fromReferenceMosaic?: boolean } | null)
@@ -183,11 +193,9 @@ export function ReferenceReaderPage({ routeBase = "/reference/v2-1" }: { routeBa
         <article>
           <header className="v21-reader-opening">
             <div className="v21-reader-folio">
-              <span>
-                Edition {String(referenceRepository.edition.editionNumber).padStart(3, "0")}
-              </span>
+              <span>Edition {String(repository.edition.editionNumber).padStart(3, "0")}</span>
               <span>/</span>
-              <span>{referenceRepository.edition.section}</span>
+              <span>{repository.edition.section}</span>
               <span>/</span>
               <span>{story.readingMinutes} min</span>
             </div>
@@ -249,6 +257,43 @@ export function ReferenceReaderPage({ routeBase = "/reference/v2-1" }: { routeBa
             ))}
           </div>
 
+          {story.event && (
+            <section className="v21-reader-event" aria-labelledby="v21-event-heading">
+              <CategoryLabel>Event details</CategoryLabel>
+              <h2 id="v21-event-heading">Plan your next step</h2>
+              <dl>
+                {[
+                  ["Date", story.event.date],
+                  ["Time", story.event.time],
+                  ["Venue", story.event.venue],
+                  ["Organiser", story.event.organiser],
+                  [
+                    "Speakers",
+                    story.event.speakers.length ? story.event.speakers.join("; ") : null,
+                  ],
+                  ["Price", story.event.price],
+                  ["Eligibility", story.event.eligibility],
+                  ["Deadline", story.event.deadline],
+                ].map(([label, value]) => (
+                  <div key={label}>
+                    <dt>{label}</dt>
+                    <dd>{value ?? "Not provided in the announcement"}</dd>
+                  </div>
+                ))}
+              </dl>
+              {story.event.registrationUrl && (
+                <a
+                  className="v21-event-link"
+                  href={story.event.registrationUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open registration <ArrowUpRight aria-hidden="true" size={18} />
+                </a>
+              )}
+            </section>
+          )}
+
           <section
             className="v21-reader-outlook"
             aria-label="What comes next and what remains uncertain"
@@ -282,35 +327,44 @@ export function ReferenceReaderPage({ routeBase = "/reference/v2-1" }: { routeBa
               <span>{String(sources.length).padStart(2, "0")}</span>
             </header>
             <div>
-              {sources.map((source, index) => (
-                <a
-                  key={source.id}
-                  href={source.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`Open source: ${source.publisher}, ${formatSourceRole(source.sourceRole)}`}
-                >
-                  <span>{String(index + 1).padStart(2, "0")}</span>
-                  <span>
-                    <strong>{source.publisher}</strong>
-                    <b>{source.title}</b>
-                    <small>
-                      {formatSourceRole(source.sourceRole)}
-                      {source.publishedAt ? ` · ${formatAbsoluteDate(source.publishedAt)}` : ""}
-                    </small>
-                  </span>
-                  <ArrowUpRight aria-hidden="true" size={20} />
-                </a>
-              ))}
+              {sources.map((source, index) => {
+                const contents = (
+                  <>
+                    <span>{String(index + 1).padStart(2, "0")}</span>
+                    <span>
+                      <strong>{source.publisher}</strong>
+                      <b>{source.title}</b>
+                      <small>
+                        {formatSourceRole(source.sourceRole)}
+                        {source.publishedAt ? ` · ${formatAbsoluteDate(source.publishedAt)}` : ""}
+                      </small>
+                    </span>
+                    {source.url && <ArrowUpRight aria-hidden="true" size={20} />}
+                  </>
+                );
+                return source.url ? (
+                  <a
+                    key={source.id}
+                    href={source.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Open source: ${source.publisher}, ${formatSourceRole(source.sourceRole)}`}
+                  >
+                    {contents}
+                  </a>
+                ) : (
+                  <div key={source.id} className="v21-source-row v21-source-row--unlinked">
+                    {contents}
+                  </div>
+                );
+              })}
             </div>
           </section>
 
           <section className="v21-reader-corrections" id="v21-corrections">
             <details>
               <summary>Corrections and accountability</summary>
-              <p>
-                No corrections recorded for this story as of {referenceRepository.edition.date}.
-              </p>
+              <p>No corrections recorded for this story as of {repository.edition.date}.</p>
               <Link to="/about-sources">Read the editorial and correction method</Link>
             </details>
           </section>

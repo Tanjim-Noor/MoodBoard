@@ -44,6 +44,9 @@ export default defineConfig({
         navigateFallbackAllowlist: [
           /^\/$/,
           /^\/story\//,
+          /^\/campus$/,
+          /^\/campus\/[a-z0-9]+(?:-[a-z0-9]+)*$/,
+          /^\/campus\/story\//,
           /^\/reference\/v2-1$/,
           /^\/reference\/v2-1\/story\//,
           /^\/topics$/,
@@ -58,6 +61,7 @@ export default defineConfig({
   ],
   build: {
     outDir: "dist/client",
+    emptyOutDir: false,
     target: "es2022",
     sourcemap: true,
   },

@@ -47,7 +47,8 @@ export function TopicsPage() {
           </p>
           <h1 className="display-title">Follow the questions, not the noise.</h1>
           <p>
-            Each cluster gathers four related stories and makes the central disagreement visible.
+            Each cluster gathers related stories and makes its central context or disagreement
+            visible.
           </p>
         </header>
 

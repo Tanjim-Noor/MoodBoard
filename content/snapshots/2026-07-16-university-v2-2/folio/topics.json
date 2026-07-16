@@ -1,0 +1,386 @@
+[
+  {
+    "id": "apu-topic-opportunities-innovation",
+    "slug": "opportunities-innovation",
+    "title": "APU Opportunities & Innovation",
+    "framingHeadline": "From workshops and competitions to recognition and industry partnerships",
+    "description": "Six verified APU announcements connect practical learning, professional pathways, student achievement, industry collaboration, competition, and campus culture.",
+    "category": "Campus",
+    "storyIds": [
+      "apu-story-prompt-to-pipeline",
+      "apu-story-acca-accelerate",
+      "apu-story-national-ai-champions",
+      "apu-story-jet-partnership",
+      "apu-story-muba-hackathon",
+      "apu-story-tedx-room-to-breathe"
+    ],
+    "featuredStoryIds": [
+      "apu-story-prompt-to-pipeline",
+      "apu-story-acca-accelerate",
+      "apu-story-national-ai-champions",
+      "apu-story-jet-partnership"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11759", "apu-source-11750"]
+    },
+    "recommendationReason": "Curated from verified APU announcements",
+    "heroImageId": "apu-image-topic-cover"
+  },
+  {
+    "id": "apu-topic-ai-digital-futures",
+    "slug": "ai-digital-futures",
+    "title": "AI & Digital Futures",
+    "framingHeadline": "Students build with AI, blockchain, cloud platforms, robotics and design tools",
+    "description": "This folio follows the university's practical digital work, from skills programmes and education partnerships to student-built systems and robotics results.",
+    "category": "Technology",
+    "storyIds": [
+      "apu-story-11744",
+      "apu-story-11677",
+      "apu-story-11460",
+      "apu-story-11210",
+      "apu-story-11227",
+      "apu-story-11162"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11744",
+      "apu-story-11677",
+      "apu-story-11460",
+      "apu-story-11210"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11744", "apu-source-11677"]
+    },
+    "recommendationReason": "For readers following applied AI and digital learning at APU",
+    "heroImageId": "apu-topic-cover-ai-digital-futures"
+  },
+  {
+    "id": "apu-topic-cybersecurity-technical-excellence",
+    "slug": "cybersecurity-technical-excellence",
+    "title": "Cybersecurity & Technical Excellence",
+    "framingHeadline": "Training, capture-the-flag contests and forensic challenges turn skills into evidence",
+    "description": "Six announcements show how APU students practise defensive thinking, competitive problem-solving and technical investigation across regional cyber events.",
+    "category": "Cybersecurity",
+    "storyIds": [
+      "apu-story-11680",
+      "apu-story-11628",
+      "apu-story-11605",
+      "apu-story-11510",
+      "apu-story-11147",
+      "apu-story-11126"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11680",
+      "apu-story-11628",
+      "apu-story-11605",
+      "apu-story-11510"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11680", "apu-source-11628"]
+    },
+    "recommendationReason": "For readers tracking cybersecurity practice and competition",
+    "heroImageId": "apu-topic-cover-cybersecurity-technical-excellence"
+  },
+  {
+    "id": "apu-topic-competitions-creative-challenges",
+    "slug": "competitions-creative-challenges",
+    "title": "Competitions & Creative Challenges",
+    "framingHeadline": "Case work, autonomous systems, audit analytics, games, furniture and mathematics",
+    "description": "This selection groups competitions where business reasoning, technology and design are tested through briefs, judging and public results.",
+    "category": "Competitions",
+    "storyIds": [
+      "apu-story-11747",
+      "apu-story-11674",
+      "apu-story-11608",
+      "apu-story-11337",
+      "apu-story-11298",
+      "apu-story-11443"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11747",
+      "apu-story-11674",
+      "apu-story-11608",
+      "apu-story-11337"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11747", "apu-source-11674"]
+    },
+    "recommendationReason": "For readers looking for how APU teams perform under a brief",
+    "heroImageId": "apu-topic-cover-competitions-creative-challenges"
+  },
+  {
+    "id": "apu-topic-engineering-applied-innovation",
+    "slug": "engineering-applied-innovation",
+    "title": "Engineering & Applied Innovation",
+    "framingHeadline": "Projects move from classrooms and competitions toward systems with practical purpose",
+    "description": "The stories connect engineering education with farming, smart identity, international showcases and the professional habits developed through competition.",
+    "category": "Engineering",
+    "storyIds": [
+      "apu-story-11529",
+      "apu-story-11500",
+      "apu-story-11523",
+      "apu-story-11207",
+      "apu-story-11097",
+      "apu-story-11184"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11529",
+      "apu-story-11500",
+      "apu-story-11523",
+      "apu-story-11207"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11529", "apu-source-11500"]
+    },
+    "recommendationReason": "For readers following project-based engineering and innovation",
+    "heroImageId": "apu-topic-cover-engineering-applied-innovation"
+  },
+  {
+    "id": "apu-topic-careers-credentials-global-skills",
+    "slug": "careers-credentials-global-skills",
+    "title": "Careers, Credentials & Global Skills",
+    "framingHeadline": "Language, certification and industry exposure widen routes beyond the classroom",
+    "description": "This folio brings together career exploration, professional credentials, global language learning, alumni connections and regional industry immersion.",
+    "category": "Careers",
+    "storyIds": [
+      "apu-story-11703",
+      "apu-story-11631",
+      "apu-story-11463",
+      "apu-story-11457",
+      "apu-story-11256",
+      "apu-story-11199"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11703",
+      "apu-story-11631",
+      "apu-story-11463",
+      "apu-story-11457"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11703", "apu-source-11631"]
+    },
+    "recommendationReason": "For readers planning professional and international pathways",
+    "heroImageId": "apu-topic-cover-careers-credentials-global-skills"
+  },
+  {
+    "id": "apu-topic-research-academic-leadership",
+    "slug": "research-academic-leadership",
+    "title": "Research & Academic Leadership",
+    "framingHeadline": "Recognition, policy work and research networks extend APU's academic footprint",
+    "description": "The six records cover academic recognition, working groups, sustainable agriculture, higher-education policy, robotics research and access to scholarly resources.",
+    "category": "Academic",
+    "storyIds": [
+      "apu-story-11718",
+      "apu-story-11595",
+      "apu-story-11572",
+      "apu-story-11372",
+      "apu-story-11369",
+      "apu-story-11107"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11718",
+      "apu-story-11595",
+      "apu-story-11572",
+      "apu-story-11372"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11718", "apu-source-11595"]
+    },
+    "recommendationReason": "For readers following research, scholarship and academic leadership",
+    "heroImageId": "apu-topic-cover-research-academic-leadership"
+  },
+  {
+    "id": "apu-topic-partnerships-global-pathways",
+    "slug": "partnerships-global-pathways",
+    "title": "Partnerships & Global Pathways",
+    "framingHeadline": "Alliances connect students with industry, sport, sustainability and international study",
+    "description": "This folio examines the university's partnership announcements as starting points for placements, projects, professional networks and mobility.",
+    "category": "Partnerships",
+    "storyIds": [
+      "apu-story-11651",
+      "apu-story-11598",
+      "apu-story-11531",
+      "apu-story-11301",
+      "apu-story-11210",
+      "apu-story-11233"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11651",
+      "apu-story-11598",
+      "apu-story-11531",
+      "apu-story-11301"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11651", "apu-source-11598"]
+    },
+    "recommendationReason": "For readers tracking APU's external collaborations",
+    "heroImageId": "apu-topic-cover-partnerships-global-pathways"
+  },
+  {
+    "id": "apu-topic-sustainability-community",
+    "slug": "sustainability-community",
+    "title": "Sustainability & Community",
+    "framingHeadline": "Student projects link environmental responsibility with practical community care",
+    "description": "Food rescue, volunteering, sustainability challenges and compassionate innovation show how campus activity reaches beyond academic assessment.",
+    "category": "Community",
+    "storyIds": [
+      "apu-story-11648",
+      "apu-story-11643",
+      "apu-story-11615",
+      "apu-story-11472",
+      "apu-story-11150",
+      "apu-story-259"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11648",
+      "apu-story-11643",
+      "apu-story-11615",
+      "apu-story-11472"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11648", "apu-source-11643"]
+    },
+    "recommendationReason": "For readers following sustainability and social impact",
+    "heroImageId": "apu-topic-cover-sustainability-community"
+  },
+  {
+    "id": "apu-topic-culture-sport-campus-life",
+    "slug": "culture-sport-campus-life",
+    "title": "Culture, Sport & Campus Life",
+    "framingHeadline": "Performance, heritage, ideas and competition shape life around the university",
+    "description": "This selection moves across dance, orchestra, Malaysian heritage, public ideas and student athletes without flattening them into one generic events feed.",
+    "category": "Culture",
+    "storyIds": [
+      "apu-story-11706",
+      "apu-story-11699",
+      "apu-story-11636",
+      "apu-story-11561",
+      "apu-story-11520",
+      "apu-story-11437"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11706",
+      "apu-story-11699",
+      "apu-story-11636",
+      "apu-story-11561"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11706", "apu-source-11699"]
+    },
+    "recommendationReason": "For readers exploring campus culture, sport and shared experiences",
+    "heroImageId": "apu-topic-cover-culture-sport-campus-life"
+  },
+  {
+    "id": "apu-topic-business-accounting-success",
+    "slug": "business-accounting-success",
+    "title": "Business, Accounting & Professional Success",
+    "framingHeadline": "Teams translate accounting, sales and operational disciplines into recognised results",
+    "description": "National competitions and professional certifications show how business-facing programmes are tested through analysis, teamwork and external standards.",
+    "category": "Business",
+    "storyIds": [
+      "apu-story-11612",
+      "apu-story-11592",
+      "apu-story-11589",
+      "apu-story-11134",
+      "apu-story-11129",
+      "apu-story-11747"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11612",
+      "apu-story-11592",
+      "apu-story-11589",
+      "apu-story-11134"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11612", "apu-source-11592"]
+    },
+    "recommendationReason": "For readers following accounting and professional achievement",
+    "heroImageId": "apu-topic-cover-business-accounting-success"
+  },
+  {
+    "id": "apu-topic-university-student-recognition",
+    "slug": "university-student-recognition",
+    "title": "University & Student Recognition",
+    "framingHeadline": "Awards recognise students, educators and institutional contributions across disciplines",
+    "description": "This folio keeps recognition stories in context: each result is presented as APU reported it, with the original record available for verification.",
+    "category": "Recognition",
+    "storyIds": [
+      "apu-story-11526",
+      "apu-story-11454",
+      "apu-story-11440",
+      "apu-story-11427",
+      "apu-story-11401",
+      "apu-story-11671"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11526",
+      "apu-story-11454",
+      "apu-story-11440",
+      "apu-story-11427"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11526", "apu-source-11454"]
+    },
+    "recommendationReason": "For readers following notable people and institutional milestones",
+    "heroImageId": "apu-topic-cover-university-student-recognition"
+  }
+]

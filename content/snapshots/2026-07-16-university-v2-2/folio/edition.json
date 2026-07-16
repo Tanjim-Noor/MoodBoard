@@ -1,0 +1,39 @@
+{
+  "id": "apu-edition-022",
+  "editionNumber": 22,
+  "section": "Campus",
+  "date": "2026-07-16",
+  "updatedAt": "2026-07-16T16:00:00Z",
+  "featuredTopicId": "apu-topic-opportunities-innovation",
+  "title": "APU Opportunities & Innovation",
+  "framingHeadline": "From workshops and competitions to recognition and industry partnerships",
+  "primaryStoryIds": [
+    "apu-story-prompt-to-pipeline",
+    "apu-story-acca-accelerate",
+    "apu-story-national-ai-champions",
+    "apu-story-jet-partnership"
+  ],
+  "supportingStoryIds": ["apu-story-muba-hackathon", "apu-story-tedx-room-to-breathe"],
+  "interlude": {
+    "type": "key-context",
+    "label": "Key context",
+    "points": [
+      {
+        "statement": "Read announcements in their source context.",
+        "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+        "sourceId": "apu-source-11759"
+      },
+      {
+        "statement": "Time-sensitive details may change.",
+        "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+        "sourceId": "apu-source-11750"
+      }
+    ]
+  },
+  "colophon": {
+    "heading": "End of campus folio 022",
+    "storyCount": 6,
+    "updateLabel": "Verified 16 July 2026",
+    "refreshNote": "This finite folio changes only after source and editorial review."
+  }
+}

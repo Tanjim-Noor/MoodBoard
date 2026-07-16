@@ -4,6 +4,7 @@ import { AppShell } from "../components/AppShell";
 import { EditorialImage } from "../components/EditorialImage";
 import { assetByTopicId, storyById, topicById } from "../content/data";
 import { referenceImageById, referenceStoryById } from "../content/reference-data";
+import { universityMaps } from "../content/university-data";
 import type { ReferenceStory } from "../content/reference-schema";
 import type { Story } from "../content/schema";
 import { updatePreferences, usePreferences } from "../lib/preferences";
@@ -12,7 +13,9 @@ import "../styles/secondary.css";
 export function SavedPage() {
   const { savedStoryIds } = usePreferences();
   const stories = savedStoryIds
-    .map((id) => referenceStoryById.get(id) ?? storyById.get(id))
+    .map(
+      (id) => universityMaps.storyById.get(id) ?? referenceStoryById.get(id) ?? storyById.get(id),
+    )
     .filter((story): story is Story | ReferenceStory => Boolean(story));
 
   const removeSaved = (storyId: string) => {
@@ -42,9 +45,12 @@ export function SavedPage() {
               const isReference = "presentation" in story;
               const topic = isReference ? undefined : topicById.get(story.topicIds[0] ?? "");
               const asset = isReference
-                ? referenceImageById.get(story.presentation.storyCardAssetId)!
+                ? (universityMaps.imageById.get(story.presentation.storyCardAssetId) ??
+                  referenceImageById.get(story.presentation.storyCardAssetId)!)
                 : assetByTopicId.get(topic!.id)!;
-              const storyUrl = `/story/${story.slug}`;
+              const storyUrl = universityMaps.storyById.has(story.id)
+                ? `/campus/story/${story.slug}`
+                : `/story/${story.slug}`;
               return (
                 <article className="saved-card" key={story.id}>
                   <EditorialImage asset={asset} className="saved-card__image" />

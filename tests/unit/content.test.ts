@@ -3,6 +3,11 @@ import { contentRepository, currentEdition } from "../../src/content/data";
 import { currentSnapshotSchema, storySchema } from "../../src/content/schema";
 import { referenceRepository } from "../../src/content/reference-data";
 import {
+  universityEditionLinks,
+  universityRepository,
+  universityRepositoryForTopicSlug,
+} from "../../src/content/university-data";
+import {
   formatAbsoluteDate,
   formatRelativeDate,
   formatSourceRole,
@@ -55,5 +60,40 @@ describe("editorial content model", () => {
     expect(
       referenceRepository.images.filter(({ roles }) => roles.includes("reader-hero")),
     ).toHaveLength(1);
+  });
+
+  it("parses all finite Campus folios with local publisher-provided media", () => {
+    expect(universityRepository.edition.editionNumber).toBe(22);
+    expect(universityEditionLinks).toHaveLength(12);
+    expect(universityRepository.stories).toHaveLength(70);
+    expect(universityRepository.topics).toHaveLength(12);
+    expect(universityRepository.sources).toHaveLength(70);
+    expect(universityRepository.images).toHaveLength(82);
+    expect(
+      universityRepository.images.filter(({ roles }) => roles.includes("topic-cover")),
+    ).toHaveLength(12);
+    expect(
+      universityRepository.images.every(
+        ({ sourceType, sourceFile }) =>
+          sourceType === "publisher-provided-media" &&
+          sourceFile.startsWith("assets/source/university-v2-2/"),
+      ),
+    ).toBe(true);
+    expect(
+      universityRepository.stories.filter(
+        (story) => story.sourceContext?.verificationStatus === "fact-checked",
+      ),
+    ).toHaveLength(6);
+    expect(
+      universityRepository.stories.filter(
+        (story) => story.sourceContext?.verificationStatus === "needs-review",
+      ),
+    ).toHaveLength(64);
+    for (const edition of universityEditionLinks) {
+      const repository = universityRepositoryForTopicSlug(edition.slug);
+      expect(repository).toBeDefined();
+      expect(repository!.edition.primaryStoryIds).toHaveLength(4);
+      expect(repository!.edition.supportingStoryIds).toHaveLength(2);
+    }
   });
 });

@@ -1,0 +1,415 @@
+[
+  {
+    "id": "apu-edition-022",
+    "editionNumber": 22,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-opportunities-innovation",
+    "title": "APU Opportunities & Innovation",
+    "framingHeadline": "From workshops and competitions to recognition and industry partnerships",
+    "primaryStoryIds": [
+      "apu-story-prompt-to-pipeline",
+      "apu-story-acca-accelerate",
+      "apu-story-national-ai-champions",
+      "apu-story-jet-partnership"
+    ],
+    "supportingStoryIds": ["apu-story-muba-hackathon", "apu-story-tedx-room-to-breathe"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11759"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11750"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 022",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  },
+  {
+    "id": "apu-edition-023",
+    "editionNumber": 23,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-ai-digital-futures",
+    "title": "AI & Digital Futures",
+    "framingHeadline": "Students build with AI, blockchain, cloud platforms, robotics and design tools",
+    "primaryStoryIds": ["apu-story-11744", "apu-story-11677", "apu-story-11460", "apu-story-11210"],
+    "supportingStoryIds": ["apu-story-11227", "apu-story-11162"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11744"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11677"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 023",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  },
+  {
+    "id": "apu-edition-024",
+    "editionNumber": 24,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-cybersecurity-technical-excellence",
+    "title": "Cybersecurity & Technical Excellence",
+    "framingHeadline": "Training, capture-the-flag contests and forensic challenges turn skills into evidence",
+    "primaryStoryIds": ["apu-story-11680", "apu-story-11628", "apu-story-11605", "apu-story-11510"],
+    "supportingStoryIds": ["apu-story-11147", "apu-story-11126"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11680"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11628"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 024",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  },
+  {
+    "id": "apu-edition-025",
+    "editionNumber": 25,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-competitions-creative-challenges",
+    "title": "Competitions & Creative Challenges",
+    "framingHeadline": "Case work, autonomous systems, audit analytics, games, furniture and mathematics",
+    "primaryStoryIds": ["apu-story-11747", "apu-story-11674", "apu-story-11608", "apu-story-11337"],
+    "supportingStoryIds": ["apu-story-11298", "apu-story-11443"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11747"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11674"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 025",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  },
+  {
+    "id": "apu-edition-026",
+    "editionNumber": 26,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-engineering-applied-innovation",
+    "title": "Engineering & Applied Innovation",
+    "framingHeadline": "Projects move from classrooms and competitions toward systems with practical purpose",
+    "primaryStoryIds": ["apu-story-11529", "apu-story-11500", "apu-story-11523", "apu-story-11207"],
+    "supportingStoryIds": ["apu-story-11097", "apu-story-11184"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11529"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11500"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 026",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  },
+  {
+    "id": "apu-edition-027",
+    "editionNumber": 27,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-careers-credentials-global-skills",
+    "title": "Careers, Credentials & Global Skills",
+    "framingHeadline": "Language, certification and industry exposure widen routes beyond the classroom",
+    "primaryStoryIds": ["apu-story-11703", "apu-story-11631", "apu-story-11463", "apu-story-11457"],
+    "supportingStoryIds": ["apu-story-11256", "apu-story-11199"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11703"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11631"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 027",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  },
+  {
+    "id": "apu-edition-028",
+    "editionNumber": 28,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-research-academic-leadership",
+    "title": "Research & Academic Leadership",
+    "framingHeadline": "Recognition, policy work and research networks extend APU's academic footprint",
+    "primaryStoryIds": ["apu-story-11718", "apu-story-11595", "apu-story-11572", "apu-story-11372"],
+    "supportingStoryIds": ["apu-story-11369", "apu-story-11107"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11718"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11595"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 028",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  },
+  {
+    "id": "apu-edition-029",
+    "editionNumber": 29,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-partnerships-global-pathways",
+    "title": "Partnerships & Global Pathways",
+    "framingHeadline": "Alliances connect students with industry, sport, sustainability and international study",
+    "primaryStoryIds": ["apu-story-11651", "apu-story-11598", "apu-story-11531", "apu-story-11301"],
+    "supportingStoryIds": ["apu-story-11210", "apu-story-11233"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11651"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11598"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 029",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  },
+  {
+    "id": "apu-edition-030",
+    "editionNumber": 30,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-sustainability-community",
+    "title": "Sustainability & Community",
+    "framingHeadline": "Student projects link environmental responsibility with practical community care",
+    "primaryStoryIds": ["apu-story-11648", "apu-story-11643", "apu-story-11615", "apu-story-11472"],
+    "supportingStoryIds": ["apu-story-11150", "apu-story-259"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11648"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11643"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 030",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  },
+  {
+    "id": "apu-edition-031",
+    "editionNumber": 31,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-culture-sport-campus-life",
+    "title": "Culture, Sport & Campus Life",
+    "framingHeadline": "Performance, heritage, ideas and competition shape life around the university",
+    "primaryStoryIds": ["apu-story-11706", "apu-story-11699", "apu-story-11636", "apu-story-11561"],
+    "supportingStoryIds": ["apu-story-11520", "apu-story-11437"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11706"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11699"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 031",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  },
+  {
+    "id": "apu-edition-032",
+    "editionNumber": 32,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-business-accounting-success",
+    "title": "Business, Accounting & Professional Success",
+    "framingHeadline": "Teams translate accounting, sales and operational disciplines into recognised results",
+    "primaryStoryIds": ["apu-story-11612", "apu-story-11592", "apu-story-11589", "apu-story-11134"],
+    "supportingStoryIds": ["apu-story-11129", "apu-story-11747"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11612"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11592"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 032",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  },
+  {
+    "id": "apu-edition-033",
+    "editionNumber": 33,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "featuredTopicId": "apu-topic-university-student-recognition",
+    "title": "University & Student Recognition",
+    "framingHeadline": "Awards recognise students, educators and institutional contributions across disciplines",
+    "primaryStoryIds": ["apu-story-11526", "apu-story-11454", "apu-story-11440", "apu-story-11427"],
+    "supportingStoryIds": ["apu-story-11401", "apu-story-11671"],
+    "interlude": {
+      "type": "key-context",
+      "label": "Key context",
+      "points": [
+        {
+          "statement": "Read announcements in their source context.",
+          "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+          "sourceId": "apu-source-11526"
+        },
+        {
+          "statement": "Time-sensitive details may change.",
+          "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+          "sourceId": "apu-source-11454"
+        }
+      ]
+    },
+    "colophon": {
+      "heading": "End of campus folio 033",
+      "storyCount": 6,
+      "updateLabel": "Verified 16 July 2026",
+      "refreshNote": "This finite folio changes only after source and editorial review."
+    }
+  }
+]

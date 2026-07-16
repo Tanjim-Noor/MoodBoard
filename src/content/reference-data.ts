@@ -4,6 +4,7 @@ import sourcesJson from "../../content/reference-v2-1/sources.json";
 import storiesJson from "../../content/reference-v2-1/stories.json";
 import topicsJson from "../../content/reference-v2-1/topics.json";
 import { newsSourceSchema, type Story } from "./schema";
+import { createFolioMaps, type FolioRepository } from "./folio-repository";
 import {
   mosaicVariantSchema,
   referenceEditionSchema,
@@ -19,12 +20,13 @@ const topics = referenceTopicSchema.array().parse(topicsJson);
 const sources = newsSourceSchema.array().parse(sourcesJson);
 const images = referenceImageSchema.array().parse(imagesJson);
 
-export const referenceRepository = { edition, stories, topics, sources, images };
-export const referenceStoryById = new Map(stories.map((story) => [story.id, story]));
-export const referenceStoryBySlug = new Map(stories.map((story) => [story.slug, story]));
-export const referenceTopicById = new Map(topics.map((topic) => [topic.id, topic]));
-export const referenceSourceById = new Map(sources.map((source) => [source.id, source]));
-export const referenceImageById = new Map(images.map((image) => [image.id, image]));
+export const referenceRepository: FolioRepository = { edition, stories, topics, sources, images };
+const referenceMaps = createFolioMaps(referenceRepository);
+export const referenceStoryById = referenceMaps.storyById;
+export const referenceStoryBySlug = referenceMaps.storyBySlug;
+export const referenceTopicById = referenceMaps.topicById;
+export const referenceSourceById = referenceMaps.sourceById;
+export const referenceImageById = referenceMaps.imageById;
 
 export type LegacyPresentationContext = {
   imageOrientation?: "portrait" | "landscape" | "square";

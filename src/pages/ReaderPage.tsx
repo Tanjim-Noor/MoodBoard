@@ -306,7 +306,7 @@ export function ReaderPage() {
                   <a
                     key={source.id}
                     className="source-row"
-                    href={source.url}
+                    href={source.url ?? undefined}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Open source: ${source.publisher}, ${formatSourceRole(source.sourceRole)}`}

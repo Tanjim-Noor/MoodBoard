@@ -14,13 +14,8 @@ import {
   StoryNumber,
   TapeMark,
 } from "../components/v2-1/EditorialPrimitives";
-import {
-  referenceImageById,
-  referenceRepository,
-  referenceSourceById,
-  referenceStoryById,
-  referenceTopicById,
-} from "../content/reference-data";
+import { createFolioMaps, type FolioRepository } from "../content/folio-repository";
+import { referenceRepository } from "../content/reference-data";
 import type { ReferenceStory } from "../content/reference-schema";
 import { getPreferences, updatePreferences } from "../lib/preferences";
 import "../styles/reference-v2-1.css";
@@ -36,21 +31,23 @@ const storyPath = (routeBase: string, slug: string) =>
   routeBase ? `${routeBase}/story/${slug}` : `/story/${slug}`;
 
 function saveMosaicPosition(routeBase: string) {
-  updatePreferences(
-    routeBase ? { referenceMosaicScroll: window.scrollY } : { mosaicScroll: window.scrollY },
-  );
+  if (routeBase === "/campus") updatePreferences({ campusMosaicScroll: window.scrollY });
+  else if (routeBase) updatePreferences({ referenceMosaicScroll: window.scrollY });
+  else updatePreferences({ mosaicScroll: window.scrollY });
 }
 
 function ReferenceStoryCard({
   story,
   index,
   routeBase,
+  imageById,
 }: {
   story: ReferenceStory;
   index: number;
   routeBase: string;
+  imageById: ReturnType<typeof createFolioMaps>["imageById"];
 }) {
-  const asset = referenceImageById.get(story.presentation.storyCardAssetId)!;
+  const asset = imageById.get(story.presentation.storyCardAssetId)!;
   const variant = story.presentation.mosaicVariant;
 
   return (
@@ -82,18 +79,24 @@ function ReferenceStoryCard({
   );
 }
 
-function KeyDisagreementSpread() {
-  const { disagreement } = referenceRepository.edition;
+function EditionInterlude({ repository }: { repository: FolioRepository }) {
+  const { interlude } = repository.edition;
+  const sourceById = createFolioMaps(repository).sourceById;
+  const positions = interlude.type === "disagreement" ? interlude.positions : interlude.points;
   return (
     <section className="v21-disagreement" aria-labelledby="v21-disagreement-heading">
       <span className="v21-disagreement__paint" aria-hidden="true" />
       <div className="v21-disagreement__heading">
-        <h2 id="v21-disagreement-heading">{disagreement.label}</h2>
-        <p>Two credible interpretations</p>
+        <h2 id="v21-disagreement-heading">{interlude.label}</h2>
+        <p>
+          {interlude.type === "disagreement"
+            ? "Two credible interpretations"
+            : "Two practical notes"}
+        </p>
       </div>
       <div className="v21-disagreement__positions">
-        {disagreement.positions.map((position, index) => {
-          const source = referenceSourceById.get(position.sourceId);
+        {positions.map((position, index) => {
+          const source = sourceById.get(position.sourceId);
           return (
             <article key={position.sourceId}>
               <span className="v21-quote-mark" aria-hidden="true">
@@ -118,11 +121,22 @@ function KeyDisagreementSpread() {
   );
 }
 
-function SupportingStory({ story, routeBase }: { story: ReferenceStory; routeBase: string }) {
-  const asset = referenceImageById.get(story.presentation.storyCardAssetId)!;
+function SupportingStory({
+  story,
+  routeBase,
+  imageById,
+}: {
+  story: ReferenceStory;
+  routeBase: string;
+  imageById: ReturnType<typeof createFolioMaps>["imageById"];
+}) {
+  const asset = imageById.get(story.presentation.storyCardAssetId)!;
   const isCulture = story.presentation.mosaicVariant === "culture-support";
+  const isOpportunity = story.presentation.mosaicVariant === "opportunity-support";
   return (
-    <article className={`v21-support-story v21-support-story--${isCulture ? "culture" : "world"}`}>
+    <article
+      className={`v21-support-story v21-support-story--${isCulture ? "culture" : isOpportunity ? "opportunity" : "world"}`}
+    >
       <EditorialImage
         asset={asset}
         className="v21-support-story__image"
@@ -144,32 +158,59 @@ function SupportingStory({ story, routeBase }: { story: ReferenceStory; routeBas
         <time dateTime={story.publishedAt}>{format(new Date(story.publishedAt), "d MMM")}</time>
         <ArrowRight aria-hidden="true" size={21} strokeWidth={1.4} />
       </div>
-      {!isCulture && <span className="v21-archive-label">Archive image, 2014</span>}
+      {story.presentation.statusLabel && (
+        <span className="v21-archive-label">{story.presentation.statusLabel}</span>
+      )}
     </article>
   );
 }
 
-export function ReferenceMosaicPage({ routeBase = "/reference/v2-1" }: { routeBase?: string }) {
-  const edition = referenceRepository.edition;
-  const topic = referenceTopicById.get(edition.featuredTopicId)!;
-  const primaryStories = edition.primaryStoryIds.map((id) => referenceStoryById.get(id)!);
-  const supportingStories = edition.supportingStoryIds.map((id) => referenceStoryById.get(id)!);
-  const cover = referenceImageById.get(topic.heroImageId!)!;
-  const homePath = routeBase || "/";
-  const categoryLinks = [{ label: "For You", to: homePath }, ...secondaryCategoryLinks];
-  const isProduction = routeBase === "";
+export function ReferenceMosaicPage({
+  routeBase = "/reference/v2-1",
+  repository = referenceRepository,
+  homePathOverride,
+  editionLinks = [],
+  activeEditionSlug,
+}: {
+  routeBase?: string;
+  repository?: FolioRepository;
+  homePathOverride?: string;
+  editionLinks?: Array<{ editionNumber: number; slug: string; title: string; path: string }>;
+  activeEditionSlug?: string;
+}) {
+  const edition = repository.edition;
+  const maps = createFolioMaps(repository);
+  const topic = maps.topicById.get(edition.featuredTopicId)!;
+  const primaryStories = edition.primaryStoryIds.map((id) => maps.storyById.get(id)!);
+  const supportingStories = edition.supportingStoryIds.map((id) => maps.storyById.get(id)!);
+  const cover = maps.imageById.get(topic.heroImageId!)!;
+  const homePath = homePathOverride ?? (routeBase || "/");
+  const categoryLinks = [
+    { label: edition.section, to: homePath },
+    ...(routeBase === "/campus" ? [{ label: "For You", to: "/" }] : []),
+    ...(routeBase === "" ? [{ label: "Campus", to: "/campus" }] : []),
+    ...secondaryCategoryLinks,
+  ];
+  const isCampus = routeBase === "/campus";
+  const isProduction = routeBase === "" || isCampus;
 
   useEffect(() => {
-    document.title = isProduction
-      ? "MoodBoard Editorial Folio"
-      : "MoodBoard V2.1 Reference Edition";
+    document.title = isCampus
+      ? "Campus · MoodBoard"
+      : isProduction
+        ? "MoodBoard Editorial Folio"
+        : "MoodBoard V2.1 Reference Edition";
     const preferences = getPreferences();
-    const saved = isProduction ? preferences.mosaicScroll : preferences.referenceMosaicScroll;
+    const saved = isCampus
+      ? preferences.campusMosaicScroll
+      : isProduction
+        ? preferences.mosaicScroll
+        : preferences.referenceMosaicScroll;
     if (saved) requestAnimationFrame(() => window.scrollTo({ top: saved }));
     return () => {
       document.title = "MoodBoard";
     };
-  }, [isProduction]);
+  }, [isCampus, isProduction, edition.title]);
 
   return (
     <div className="v21-shell">
@@ -186,19 +227,34 @@ export function ReferenceMosaicPage({ routeBase = "/reference/v2-1" }: { routeBa
           ))}
         </nav>
 
+        {isCampus && editionLinks.length > 0 && (
+          <nav className="v21-campus-topic-nav" aria-label="Campus topics">
+            {editionLinks.map((link) => (
+              <Link
+                key={link.slug}
+                to={link.path}
+                aria-current={link.slug === activeEditionSlug ? "page" : undefined}
+              >
+                <span>{String(link.editionNumber).padStart(3, "0")}</span>
+                {link.title}
+              </Link>
+            ))}
+          </nav>
+        )}
+
         <section className="v21-recommendation" aria-label="Recommendation reason">
           <Sparkles aria-hidden="true" size={18} />
           <p>
-            Because you follow <strong>AI</strong>
+            <strong>{topic.recommendationReason}</strong>
           </p>
         </section>
 
         <FolioMetadata className="v21-edition-line">
-          <span>For You</span>
+          <span>{edition.section}</span>
           <span>/</span>
           <span>Edition {String(edition.editionNumber).padStart(3, "0")}</span>
           <span>/</span>
-          <span>4 stories</span>
+          <span>{edition.primaryStoryIds.length} stories</span>
           <time dateTime={edition.date}>
             {format(new Date(`${edition.date}T12:00:00`), "MMMM d, yyyy")}
           </time>
@@ -210,7 +266,7 @@ export function ReferenceMosaicPage({ routeBase = "/reference/v2-1" }: { routeBa
             <h1 id="v21-topic-title">{edition.title}</h1>
             <BlueEditorialStroke />
             <h2>{edition.framingHeadline}</h2>
-            <p>From new tools to new rules, here’s what’s happening.</p>
+            <p>{topic.description}</p>
           </div>
           <div className="v21-topic-cover__portrait">
             <GridFragment />
@@ -230,15 +286,26 @@ export function ReferenceMosaicPage({ routeBase = "/reference/v2-1" }: { routeBa
 
         <section className="v21-primary-grid" aria-label="Four primary stories">
           {primaryStories.map((story, index) => (
-            <ReferenceStoryCard key={story.id} story={story} index={index} routeBase={routeBase} />
+            <ReferenceStoryCard
+              key={story.id}
+              story={story}
+              index={index}
+              routeBase={routeBase}
+              imageById={maps.imageById}
+            />
           ))}
         </section>
 
-        <KeyDisagreementSpread />
+        <EditionInterlude repository={repository} />
 
         <section className="v21-support-grid" aria-label="Supporting stories">
           {supportingStories.map((story) => (
-            <SupportingStory key={story.id} story={story} routeBase={routeBase} />
+            <SupportingStory
+              key={story.id}
+              story={story}
+              routeBase={routeBase}
+              imageById={maps.imageById}
+            />
           ))}
         </section>
 

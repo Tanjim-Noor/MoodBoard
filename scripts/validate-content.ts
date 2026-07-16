@@ -15,6 +15,7 @@ import {
   referenceStorySchema,
   referenceTopicSchema,
 } from "../src/content/reference-schema.js";
+import { universityNewsIndexItemSchema } from "../src/content/university-news-schema.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const readJson = async (relativePath: string) =>
@@ -76,7 +77,12 @@ for (const story of stories) {
 for (const topic of topics) {
   assertRefs(topic.storyIds, storyIds, `${topic.id} story references`);
   assertRefs(topic.featuredStoryIds, storyIds, `${topic.id} featured stories`);
-  assertRefs(topic.keyDisagreement.sourceIds, sourceIds, `${topic.id} disagreement`);
+  if (topic.keyDisagreement) {
+    assertRefs(topic.keyDisagreement.sourceIds, sourceIds, `${topic.id} disagreement`);
+  }
+  if (topic.keyContext) {
+    assertRefs(topic.keyContext.sourceIds, sourceIds, `${topic.id} key context`);
+  }
 }
 
 for (const edition of editions) {
@@ -185,9 +191,12 @@ assertRefs(
   "reference edition featured topic",
 );
 assertRefs(
-  referenceEdition.disagreement.positions.map(({ sourceId }) => sourceId),
+  (referenceEdition.interlude.type === "disagreement"
+    ? referenceEdition.interlude.positions
+    : referenceEdition.interlude.points
+  ).map(({ sourceId }) => sourceId),
   referenceSourceIds,
-  "reference disagreement sources",
+  "reference interlude sources",
 );
 
 const allReferenceEditionStories = [
@@ -218,6 +227,151 @@ if (!topicCover || !readerHero)
 if (topicCover.id === readerHero.id)
   throw new Error("Topic cover may not be reused as the canonical reader hero");
 
+const universityIndex = universityNewsIndexItemSchema
+  .array()
+  .parse(await readJson("content/university-news/index.json"));
+if (universityIndex.length !== 70) {
+  throw new Error(
+    `University news index must contain exactly 70 records, found ${universityIndex.length}`,
+  );
+}
+
+const universityBase = "content/snapshots/2026-07-16-university-v2-2/folio";
+const universityEdition = referenceEditionSchema.parse(
+  await readJson(`${universityBase}/edition.json`),
+);
+const universityEditions = referenceEditionSchema
+  .array()
+  .parse(await readJson(`${universityBase}/editions.json`));
+const universityStories = referenceStorySchema
+  .array()
+  .parse(await readJson(`${universityBase}/stories.json`));
+const universityTopics = referenceTopicSchema
+  .array()
+  .parse(await readJson(`${universityBase}/topics.json`));
+const universitySources = newsSourceSchema
+  .array()
+  .parse(await readJson(`${universityBase}/sources.json`));
+const universityImages = referenceImageSchema
+  .array()
+  .parse(await readJson(`${universityBase}/images.json`));
+if (universityEdition.editionNumber !== 22) {
+  throw new Error("The default Campus route must remain Edition 022");
+}
+if (
+  universityEditions.length !== 12 ||
+  universityStories.length !== 70 ||
+  universityTopics.length !== 12 ||
+  universitySources.length !== 70 ||
+  universityImages.length !== 82
+) {
+  throw new Error(
+    "Campus must contain 12 finite folios, 70 stories, 12 topics, 70 sources and 82 local image roles",
+  );
+}
+unique(
+  universityStories.map(({ id }) => id),
+  "university stories",
+);
+unique(
+  universityStories.map(({ slug }) => slug),
+  "university story slugs",
+);
+unique(
+  universityTopics.map(({ id }) => id),
+  "university topics",
+);
+unique(
+  universitySources.map(({ id }) => id),
+  "university sources",
+);
+unique(
+  universityImages.map(({ id }) => id),
+  "university images",
+);
+const universityStoryIds = new Set(universityStories.map(({ id }) => id));
+const universitySourceIds = new Set(universitySources.map(({ id }) => id));
+const universityTopicIds = new Set(universityTopics.map(({ id }) => id));
+const universityImageIds = new Set(universityImages.map(({ id }) => id));
+const universityIndexById = new Map(universityIndex.map((item) => [item.sourceId, item]));
+const universityEditionStoryIds: string[] = [];
+for (const edition of universityEditions) {
+  const editionStories = [...edition.primaryStoryIds, ...edition.supportingStoryIds];
+  if (
+    edition.primaryStoryIds.length !== 4 ||
+    edition.supportingStoryIds.length !== 2 ||
+    new Set(editionStories).size !== 6
+  ) {
+    throw new Error(`${edition.id} must contain four primary and two unique supporting stories`);
+  }
+  assertRefs(editionStories, universityStoryIds, `${edition.id} university stories`);
+  assertRefs([edition.featuredTopicId], universityTopicIds, `${edition.id} university topic`);
+  assertRefs(
+    (edition.interlude.type === "disagreement"
+      ? edition.interlude.positions
+      : edition.interlude.points
+    ).map(({ sourceId }) => sourceId),
+    universitySourceIds,
+    `${edition.id} university interlude sources`,
+  );
+  universityEditionStoryIds.push(...editionStories);
+}
+if (universityEditionStoryIds.length !== 72 || new Set(universityEditionStoryIds).size !== 70) {
+  throw new Error(
+    "Campus folios must cover all 70 stories with exactly two cross-topic placements",
+  );
+}
+
+for (const topic of universityTopics) {
+  assertRefs(topic.storyIds, universityStoryIds, `${topic.id} university stories`);
+  assertRefs(topic.featuredStoryIds, universityStoryIds, `${topic.id} university featured stories`);
+  if (!topic.heroImageId) throw new Error(`${topic.id} is missing a topic-cover image`);
+  assertRefs([topic.heroImageId], universityImageIds, `${topic.id} university topic cover`);
+}
+
+for (const story of universityStories) {
+  assertRefs(story.sourceIds, universitySourceIds, `${story.id} university sources`);
+  assertRefs(
+    [story.presentation.storyCardAssetId],
+    universityImageIds,
+    `${story.id} university image`,
+  );
+  if (!story.sourceContext) throw new Error(`${story.id} is missing university source context`);
+  const indexedSource = universityIndexById.get(story.sourceContext.sourceId);
+  if (!indexedSource || indexedSource.contentHash !== story.sourceContext.contentHash) {
+    throw new Error(`${story.id} source hash no longer matches the 70-record university index`);
+  }
+}
+const sourceContextIds = universityStories.map((story) => story.sourceContext!.sourceId);
+if (new Set(sourceContextIds).size !== 70) {
+  throw new Error("Every indexed APU source must map to one unique Campus Reader");
+}
+if (
+  universityStories.filter((story) => story.sourceContext?.verificationStatus === "fact-checked")
+    .length !== 6 ||
+  universityStories.filter((story) => story.sourceContext?.verificationStatus === "needs-review")
+    .length !== 64
+) {
+  throw new Error("Campus review ledger must retain six fact-checked and 64 review-pending briefs");
+}
+for (const image of universityImages) {
+  if (/^https?:\/\//i.test(image.sourceFile))
+    throw new Error(`${image.id} hotlinks its production image`);
+  await access(path.join(root, image.sourceFile));
+  for (const derivative of Object.values(image.derivatives)) {
+    await access(path.join(root, "public", derivative.replace(/^\//, "")));
+  }
+}
+if (
+  universityImages.filter(({ roles }) => roles.includes("topic-cover")).length !== 12 ||
+  universityImages.filter(({ roles }) => roles.includes("reader-hero")).length !== 70
+) {
+  throw new Error("Campus image ledger must contain 12 topic covers and 70 Reader heroes");
+}
+if (universityIndex.some((item) => item.media.rightsStatus !== "approved")) {
+  throw new Error("All 70 Campus originals must record repository-owner approval");
+}
+
 console.log(
-  `Validated ${stories.length} production stories and the V2.1 reference edition with ${referenceStories.length} stories and ${referenceImages.length} local images.`,
+  `Validated ${stories.length} root stories, ${universityIndex.length} Campus Readers across ${universityEditions.length} finite folios, and the protected V2.1 reference edition.`,
 );

@@ -1,0 +1,284 @@
+[
+  {
+    "id": "edition-2026-07-16-001",
+    "editionNumber": 1,
+    "section": "Your Personal Edition",
+    "date": "2026-07-16",
+    "featuredTopicId": "topic-ai-everyday",
+    "supportingStoryIds": [
+      "story-gpt56",
+      "story-inference-chip",
+      "story-facebook-ai",
+      "story-google-ai",
+      "story-oecd-jobs",
+      "story-us-jobs",
+      "story-legal-ai",
+      "story-workforce-academy",
+      "story-australia-students",
+      "story-student-tech",
+      "story-malaysia-blueprint",
+      "story-uk-student-loans",
+      "story-women-aid",
+      "story-gaza-aid",
+      "story-yemen",
+      "story-russia-asean",
+      "story-imf-outlook",
+      "story-apec-business",
+      "story-malaysia-thailand",
+      "story-malaysia-investment",
+      "story-euclid-quasars",
+      "story-solar-tachocline",
+      "story-webb-planet",
+      "story-world-cup-air",
+      "story-el-nino",
+      "story-rusty-rivers",
+      "story-clarreo",
+      "story-western-pacific-air",
+      "story-triennale",
+      "story-es-devlin",
+      "story-sudan-museum",
+      "story-vanda-programme",
+      "story-dementia-risk",
+      "story-immunisation",
+      "story-trachoma",
+      "story-climate-migration-health"
+    ],
+    "storyCount": 36,
+    "updatedAt": "2026-07-16T09:00:00+08:00",
+    "colophon": "A finite, dated MoodBoard prototype edition. Original synthesis from linked sources; no live feed."
+  },
+  {
+    "id": "edition-2026-07-16-v2-1-001",
+    "editionNumber": 21,
+    "section": "For You",
+    "date": "2026-07-16",
+    "featuredTopicId": "ref-topic-ai-future-work",
+    "supportingStoryIds": [
+      "ref-story-magenticlite",
+      "ref-story-four-day-week",
+      "ref-story-students-ai",
+      "ref-story-ai-jobs",
+      "ref-story-gaza-talks",
+      "ref-story-y2k-culture"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:30:00+08:00",
+    "colophon": "End of today’s edition. This finite folio refreshes only when verified context changes."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-022",
+    "editionNumber": 22,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-opportunities-innovation",
+    "supportingStoryIds": [
+      "apu-story-prompt-to-pipeline",
+      "apu-story-acca-accelerate",
+      "apu-story-national-ai-champions",
+      "apu-story-jet-partnership",
+      "apu-story-muba-hackathon",
+      "apu-story-tedx-room-to-breathe"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-023",
+    "editionNumber": 23,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-ai-digital-futures",
+    "supportingStoryIds": [
+      "apu-story-11744",
+      "apu-story-11677",
+      "apu-story-11460",
+      "apu-story-11210",
+      "apu-story-11227",
+      "apu-story-11162"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-024",
+    "editionNumber": 24,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-cybersecurity-technical-excellence",
+    "supportingStoryIds": [
+      "apu-story-11680",
+      "apu-story-11628",
+      "apu-story-11605",
+      "apu-story-11510",
+      "apu-story-11147",
+      "apu-story-11126"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-025",
+    "editionNumber": 25,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-competitions-creative-challenges",
+    "supportingStoryIds": [
+      "apu-story-11747",
+      "apu-story-11674",
+      "apu-story-11608",
+      "apu-story-11337",
+      "apu-story-11298",
+      "apu-story-11443"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-026",
+    "editionNumber": 26,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-engineering-applied-innovation",
+    "supportingStoryIds": [
+      "apu-story-11529",
+      "apu-story-11500",
+      "apu-story-11523",
+      "apu-story-11207",
+      "apu-story-11097",
+      "apu-story-11184"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-027",
+    "editionNumber": 27,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-careers-credentials-global-skills",
+    "supportingStoryIds": [
+      "apu-story-11703",
+      "apu-story-11631",
+      "apu-story-11463",
+      "apu-story-11457",
+      "apu-story-11256",
+      "apu-story-11199"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-028",
+    "editionNumber": 28,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-research-academic-leadership",
+    "supportingStoryIds": [
+      "apu-story-11718",
+      "apu-story-11595",
+      "apu-story-11572",
+      "apu-story-11372",
+      "apu-story-11369",
+      "apu-story-11107"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-029",
+    "editionNumber": 29,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-partnerships-global-pathways",
+    "supportingStoryIds": [
+      "apu-story-11651",
+      "apu-story-11598",
+      "apu-story-11531",
+      "apu-story-11301",
+      "apu-story-11210",
+      "apu-story-11233"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-030",
+    "editionNumber": 30,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-sustainability-community",
+    "supportingStoryIds": [
+      "apu-story-11648",
+      "apu-story-11643",
+      "apu-story-11615",
+      "apu-story-11472",
+      "apu-story-11150",
+      "apu-story-259"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-031",
+    "editionNumber": 31,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-culture-sport-campus-life",
+    "supportingStoryIds": [
+      "apu-story-11706",
+      "apu-story-11699",
+      "apu-story-11636",
+      "apu-story-11561",
+      "apu-story-11520",
+      "apu-story-11437"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-032",
+    "editionNumber": 32,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-business-accounting-success",
+    "supportingStoryIds": [
+      "apu-story-11612",
+      "apu-story-11592",
+      "apu-story-11589",
+      "apu-story-11134",
+      "apu-story-11129",
+      "apu-story-11747"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  },
+  {
+    "id": "edition-2026-07-16-university-v2-2-033",
+    "editionNumber": 33,
+    "section": "Campus",
+    "date": "2026-07-16",
+    "featuredTopicId": "apu-topic-university-student-recognition",
+    "supportingStoryIds": [
+      "apu-story-11526",
+      "apu-story-11454",
+      "apu-story-11440",
+      "apu-story-11427",
+      "apu-story-11401",
+      "apu-story-11671"
+    ],
+    "storyCount": 6,
+    "updatedAt": "2026-07-16T16:00:00Z",
+    "colophon": "This finite folio changes only after source and editorial review."
+  }
+]
