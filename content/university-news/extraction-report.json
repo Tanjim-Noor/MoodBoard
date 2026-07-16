@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-07-16T16:32:48.660Z",
+  "apiEndpoints": [
+    "https://api.apiit.edu.my/apspace/student",
+    "https://api.apiit.edu.my/apspace/media"
+  ],
+  "expectedCount": 70,
+  "postCount": 70,
+  "normalizedCount": 70,
+  "downloadedImageCount": 70,
+  "uniqueImageCount": 70,
+  "modifiedPostCount": 10,
+  "mediaApiCount": 89,
+  "mediaApiMatchCount": 36,
+  "mediaFallbackCount": 34,
+  "duplicateIds": [],
+  "duplicateTitles": [],
+  "duplicateHashes": [],
+  "failures": []
+}

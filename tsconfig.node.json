@@ -17,6 +17,7 @@
     "worker/**/*.ts",
     "scripts/**/*.ts",
     "src/content/schema.ts",
-    "src/content/reference-schema.ts"
+    "src/content/reference-schema.ts",
+    "src/content/university-news-schema.ts"
   ]
 }
