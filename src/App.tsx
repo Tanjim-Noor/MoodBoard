@@ -1,5 +1,6 @@
 import { Route, Routes } from "react-router-dom";
 import { AppShell } from "./components/AppShell";
+import { MosaicPage } from "./pages/MosaicPage";
 
 type PlaceholderScreenProps = { eyebrow: string; title: string; description: string };
 
@@ -18,16 +19,7 @@ function PlaceholderScreen({ eyebrow, title, description }: PlaceholderScreenPro
 export function App() {
   return (
     <Routes>
-      <Route
-        path="/"
-        element={
-          <PlaceholderScreen
-            eyebrow="Your personal edition"
-            title="A finite view of what matters now."
-            description="The shared Editorial Folio system is ready for the Mosaic and Reader compositions."
-          />
-        }
-      />
+      <Route path="/" element={<MosaicPage />} />
       <Route
         path="/topics"
         element={

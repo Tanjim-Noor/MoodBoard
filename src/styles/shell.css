@@ -61,6 +61,47 @@
   text-transform: uppercase;
 }
 
+.site-header__menu {
+  position: relative;
+}
+
+.site-header__menu > summary {
+  list-style: none;
+}
+
+.site-header__menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.site-header__menu > nav {
+  position: absolute;
+  z-index: 40;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  display: grid;
+  width: 14rem;
+  border: 1px solid var(--ink);
+  background: var(--paper-strong);
+  box-shadow: var(--shadow-paper);
+}
+
+.site-header__menu > nav a {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.82rem;
+  font-weight: 720;
+  text-decoration: none;
+}
+
+.site-header__menu > nav a:last-child {
+  border-bottom: 0;
+}
+
+.site-header__menu > nav a:hover {
+  color: var(--paper-strong);
+  background: var(--cobalt);
+}
+
 .bottom-nav {
   position: fixed;
   z-index: 30;

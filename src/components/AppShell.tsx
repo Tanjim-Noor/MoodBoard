@@ -20,13 +20,16 @@ export function SiteHeader() {
         <p className="site-header__edition">
           Edition {currentEdition.editionNumber.toString().padStart(2, "0")} · {currentEdition.date}
         </p>
-        <button
-          className="icon-button site-header__action"
-          type="button"
-          aria-label="Open edition menu"
-        >
-          <Menu aria-hidden="true" size={20} strokeWidth={1.8} />
-        </button>
+        <details className="site-header__menu site-header__action">
+          <summary className="icon-button" aria-label="Open edition menu">
+            <Menu aria-hidden="true" size={20} strokeWidth={1.8} />
+          </summary>
+          <nav aria-label="Edition menu">
+            <Link to="/topics">Browse topics</Link>
+            <Link to="/saved">Saved stories</Link>
+            <Link to="/about-sources">About sources</Link>
+          </nav>
+        </details>
       </div>
     </header>
   );
