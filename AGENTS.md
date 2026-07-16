@@ -26,6 +26,7 @@
 - Production illustrations are project-owned SVGs in `assets/source/`; regenerate AVIF/WebP with `npm run build:images`.
 - Local prototype state is versioned under `moodboard:preferences:v1`; keep migrations backward-compatible.
 - PWA output uses `vite-plugin-pwa`/Workbox; all same-origin folio assets are precached, external source pages are not.
+- Sites project: `appgprj_6a5860efbd688191972616b127bd1fd4`; Git source must be pushed before saving a version.
 
 ## Working rules
 
@@ -34,3 +35,4 @@
 - Keep this file concise; update only durable architecture, commands, snapshot, or release rules.
 - Run the scoped checks before each phase commit and the full validation suite before release.
 - Test commands: `npm run test:unit`, `npm run test:e2e`, `npm run test:a11y`, and `npm run test:visual`.
+- Release source of truth: root `README.md`; validation evidence: `Docs/PROTOTYPE_VALIDATION_REPORT.md`.
