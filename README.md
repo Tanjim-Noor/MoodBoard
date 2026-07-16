@@ -20,7 +20,7 @@ The browser build is emitted to `dist/`. Sites-specific output includes:
 
 - `dist/server/index.js` — SPA fallback worker.
 - `dist/.openai/hosting.json` — persisted Sites project configuration.
-- `dist/manifest.webmanifest` and `dist/sw.js` — install/offline assets.
+- `dist/client/manifest.webmanifest` and `dist/client/sw.js` — install/offline assets.
 
 ## Run locally
 
