@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ref-topic-ai-future-work",
+    "slug": "ai-future-work",
+    "title": "AI & The Future of Work",
+    "framingHeadline": "How AI is reshaping our work lives",
+    "description": "From new tools to new rules, this finite edition follows how AI changes tasks, learning, work design, and the choices institutions make around adoption.",
+    "category": "Technology",
+    "storyIds": [
+      "ref-story-magenticlite",
+      "ref-story-four-day-week",
+      "ref-story-students-ai",
+      "ref-story-ai-jobs",
+      "ref-story-gaza-talks",
+      "ref-story-y2k-culture"
+    ],
+    "featuredStoryIds": [
+      "ref-story-magenticlite",
+      "ref-story-four-day-week",
+      "ref-story-students-ai",
+      "ref-story-ai-jobs"
+    ],
+    "keyDisagreement": {
+      "label": "What changes first: capability or control?",
+      "positions": [
+        "Better tools can expand useful work and create new roles.",
+        "Adoption can still displace tasks and weaken worker control."
+      ],
+      "sourceIds": ["ref-source-microsoft-magenticlite", "ref-source-ilo-genai-brief"]
+    },
+    "recommendationReason": "Because you follow practical AI and the future of work.",
+    "heroImageId": "ref-image-topic-cover"
+  }
+]

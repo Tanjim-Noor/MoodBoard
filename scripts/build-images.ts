@@ -13,14 +13,26 @@ type AssetManifest = {
   }>;
 };
 
+type ReferenceAsset = {
+  id: string;
+  sourceFile: string;
+  sourceType: "licensed-photo" | "original-generated";
+  derivatives: Record<string, string>;
+};
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const manifestPath = path.join(root, "assets/manifest.json");
+const referenceManifestPath = path.join(root, "content/reference-v2-1/images.json");
 const outputDir = path.join(root, "public/assets/editorial");
 const manifest = JSON.parse(await readFile(manifestPath, "utf8")) as AssetManifest;
+const referenceAssets = JSON.parse(
+  await readFile(referenceManifestPath, "utf8"),
+) as ReferenceAsset[];
+const allAssets = [...manifest.assets, ...referenceAssets];
 
 await mkdir(outputDir, { recursive: true });
 
-for (const asset of manifest.assets) {
+for (const asset of allAssets) {
   const source = path.join(root, asset.sourceFile);
   const sizes = [
     { width: 640, height: 480, suffix: "640" },
@@ -30,7 +42,8 @@ for (const asset of manifest.assets) {
   for (const size of sizes) {
     const pipeline = sharp(source).resize(size.width, size.height, {
       fit: "cover",
-      position: "centre",
+      position:
+        "sourceType" in asset && asset.sourceType === "licensed-photo" ? "attention" : "centre",
     });
     await pipeline
       .clone()
@@ -71,5 +84,5 @@ await sharp(iconSource)
   .toFile(path.join(iconDir, "icon-maskable-512.png"));
 
 console.log(
-  `Generated ${manifest.assets.length * 4} responsive derivatives and 4 app icons from ${manifest.assets.length} original SVG plates.`,
+  `Generated ${allAssets.length * 4} responsive derivatives and 4 app icons from ${allAssets.length} local source assets.`,
 );

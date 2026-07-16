@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ref-source-microsoft-magenticlite",
+    "publisher": "Microsoft Research",
+    "title": "MagenticLite, MagenticBrain, Fara1.5: An agentic experience optimized for small models",
+    "url": "https://www.microsoft.com/en-us/research/blog/magenticlite-magenticbrain-fara1-5-an-agentic-experience-optimized-for-small-models/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-21T00:00:00Z",
+    "accessedAt": "2026-07-16T10:00:00Z"
+  },
+  {
+    "id": "ref-source-microsoft-magenticlite-video",
+    "publisher": "Microsoft Research",
+    "title": "MagenticLite: A full-stack agentic experience powered by Small Models",
+    "url": "https://www.microsoft.com/en-us/research/video/magenticlite-a-full-stack-agentic-experience-powered-by-small-models/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-14T00:00:00Z",
+    "accessedAt": "2026-07-16T10:00:00Z"
+  },
+  {
+    "id": "ref-source-nature-four-day",
+    "publisher": "Nature Human Behaviour",
+    "title": "Work time reduction via a 4-day workweek finds improvements in workers’ well-being",
+    "url": "https://www.nature.com/articles/s41562-025-02259-6",
+    "sourceRole": "research",
+    "publishedAt": "2025-07-21T00:00:00Z",
+    "accessedAt": "2026-07-16T10:00:00Z"
+  },
+  {
+    "id": "ref-source-jisc-students-ai",
+    "publisher": "Jisc",
+    "title": "Student perceptions of AI 2025",
+    "url": "https://www.jisc.ac.uk/reports/student-perceptions-of-ai-2025",
+    "sourceRole": "research",
+    "publishedAt": "2025-05-22T00:00:00Z",
+    "accessedAt": "2026-07-16T10:00:00Z"
+  },
+  {
+    "id": "ref-source-college-board-faculty-ai",
+    "publisher": "College Board",
+    "title": "College faculty perceptions of generative artificial intelligence in higher education",
+    "url": "https://newsroom.collegeboard.org/new-college-board-research-faculty-express-near-universal-concern-student-ai-use-undermines",
+    "sourceRole": "research",
+    "publishedAt": "2026-02-25T00:00:00Z",
+    "accessedAt": "2026-07-16T10:00:00Z"
+  },
+  {
+    "id": "ref-source-ilo-genai-jobs",
+    "publisher": "International Labour Organization",
+    "title": "One in four jobs at risk of being transformed by GenAI, new ILO–NASK Global Index shows",
+    "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows",
+    "sourceRole": "official",
+    "publishedAt": "2025-05-20T00:00:00Z",
+    "accessedAt": "2026-07-16T10:00:00Z"
+  },
+  {
+    "id": "ref-source-ilo-genai-brief",
+    "publisher": "International Labour Organization",
+    "title": "Generative AI and jobs: A 2025 update",
+    "url": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+    "sourceRole": "research",
+    "publishedAt": "2025-05-20T00:00:00Z",
+    "accessedAt": "2026-07-16T10:00:00Z"
+  },
+  {
+    "id": "ref-source-un-gaza-ceasefire",
+    "publisher": "United Nations Security Council",
+    "title": "Ceasefire remains basis for Gaza recovery amid calls for full implementation",
+    "url": "https://www.un.org/unispal/document/meeting-coverage-unsc-21may26/",
+    "sourceRole": "primary-document",
+    "publishedAt": "2026-05-21T00:00:00Z",
+    "accessedAt": "2026-07-16T10:00:00Z"
+  },
+  {
+    "id": "ref-source-reuters-gaza-talks",
+    "publisher": "Reuters via Investing.com",
+    "title": "Egypt hosts new Gaza truce talks to salvage fragile ceasefire",
+    "url": "https://www.investing.com/news/world-news/israel-kills-five-in-gaza-as-egypt-hosts-new-ceasefire-talks-4729670",
+    "sourceRole": "independent-reporting",
+    "publishedAt": "2026-06-07T00:00:00Z",
+    "accessedAt": "2026-07-16T10:00:00Z"
+  },
+  {
+    "id": "ref-source-wallpaper-y2k",
+    "publisher": "Wallpaper*",
+    "title": "This nostalgic London exhibition revisits Y2K aesthetics",
+    "url": "https://www.wallpaper.com/art/exhibitions-shows/internet-cafe-y2k-london-exhibition",
+    "sourceRole": "independent-reporting",
+    "publishedAt": "2026-02-02T00:00:00Z",
+    "accessedAt": "2026-07-16T10:00:00Z"
+  },
+  {
+    "id": "ref-source-internet-cafe-press",
+    "publisher": "Juliet Wilson / Hypha Studios",
+    "title": "Internet Cafe exhibition press information",
+    "url": "https://www.julietmwilson.com/_files/ugd/648f0d_6c578abc7dce42749c489315dcceffcf.pdf",
+    "sourceRole": "primary-document",
+    "publishedAt": "2026-01-30T00:00:00Z",
+    "accessedAt": "2026-07-16T10:00:00Z"
+  }
+]
