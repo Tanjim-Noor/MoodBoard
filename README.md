@@ -4,6 +4,8 @@ MoodBoard V2.1 is a mobile-first, installable visual-news prototype. It turns a 
 
 The active validation edition is dated **2026-07-16** and contains 36 original story syntheses, 9 topic clusters, and 36 source records. It is a prototype, not a live publisher or automated news feed.
 
+A protected V2.1 visual-parity edition is available at `/reference/v2-1`, with direct Reader routes under `/reference/v2-1/story/:slug`. It contains six verified stories and seven local, provenance-tracked visual assets. Production `/` and `/story/:slug` routes remain unchanged pending visual approval.
+
 ## Product shape
 
 - **Mosaic:** one expanded topic, four numbered stories, recommendation controls, and supporting questions.
@@ -52,7 +54,7 @@ npm run test:a11y
 npm run test:visual
 ```
 
-`npm test` runs the unit/component and full production-browser suites. The current verified baseline is 9 unit/component tests plus 15 Playwright tests, including axe scans on every route, direct Sites navigation fallback, and offline reload coverage.
+`npm test` runs the unit/component and full production-browser suites. The current branch verifies 11 unit/component tests plus 28 Playwright tests, including production regressions, protected-route flows, axe scans, seven responsive sizes, direct navigation, saved-state persistence, visual evidence, and offline reload coverage.
 
 See [Docs/PROTOTYPE_VALIDATION_REPORT.md](Docs/PROTOTYPE_VALIDATION_REPORT.md) for exact results, visual deviations, accessibility notes, bundle findings, and remaining manual checks.
 
@@ -66,9 +68,13 @@ See [Docs/PROTOTYPE_VALIDATION_REPORT.md](Docs/PROTOTYPE_VALIDATION_REPORT.md) f
 
 The retained research decisions for this edition are recorded in `content/snapshots/2026-07-16/research-log.md`.
 
+The protected V2.1 edition is kept separately in `content/reference-v2-1/`. Promotion requires a new dated snapshot; the frozen `2026-07-16` folder must not be edited.
+
 ## Image workflow
 
 Production artwork is project-owned code-native SVG in `assets/source/`. `npm run build:images` creates responsive AVIF/WebP derivatives, PWA icons, and the public asset manifest. Third-party inspiration screenshots are not shipped because reusable rights were not established.
+
+The protected V2.1 edition adds three locally retained licensed/public-domain photographs and four project-owned editorial plates. Attribution and processing details are in [Docs/V2_1_IMAGE_SOURCING_LOG.md](Docs/V2_1_IMAGE_SOURCING_LOG.md) and [Docs/ASSET_ATTRIBUTIONS.md](Docs/ASSET_ATTRIBUTIONS.md).
 
 ## Sites deployment
 

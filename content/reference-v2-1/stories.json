@@ -1,0 +1,401 @@
+[
+  {
+    "id": "ref-story-magenticlite",
+    "slug": "microsoft-small-model-agents-everyday-tasks",
+    "status": "published",
+    "contentType": "explainer",
+    "category": "Technology",
+    "topicIds": ["ref-topic-ai-future-work"],
+    "headline": "Microsoft builds small AI agents for everyday computer tasks",
+    "standfirst": "MagenticLite combines a browser-and-file workflow with two specialised small models, testing whether useful agents need frontier-scale systems.",
+    "scanSummary": "An experimental Microsoft Research system pairs orchestration and computer-use models for browser and local-file work.",
+    "body": [
+      {
+        "id": "ref-tech-p1",
+        "type": "paragraph",
+        "text": "Microsoft Research has released MagenticLite, an experimental agentic application designed to work across a browser and a local file system. It is the next generation of the team’s Magentic-UI work, but its defining choice is to optimise the full experience for smaller models rather than rely on one frontier-scale model."
+      },
+      {
+        "id": "ref-tech-p2",
+        "type": "paragraph",
+        "text": "The system divides responsibilities. MagenticBrain handles planning, coding, and delegation, while Fara1.5 focuses on browser interaction. The application and its execution harness coordinate those models so a task can move between web pages and local files without pretending that every action comes from one general-purpose model."
+      },
+      {
+        "id": "ref-tech-h1",
+        "type": "subheading",
+        "text": "Why the small-model approach matters"
+      },
+      {
+        "id": "ref-tech-p3",
+        "type": "paragraph",
+        "text": "Smaller specialised models can reduce the compute needed for a task and make the system easier to test component by component. That does not prove they are safer, cheaper, or more dependable in every workplace. It shows a different engineering direction: improve the orchestration, tools, and model roles together instead of measuring progress only by model size."
+      },
+      {
+        "id": "ref-tech-p4",
+        "type": "paragraph",
+        "text": "For everyday users, the important question is not whether an agent can complete a polished demonstration. It is whether the system behaves predictably when files are messy, websites change, permissions are limited, or a task requires judgment. MagenticLite is a research release, so those real-world limits remain part of the story."
+      }
+    ],
+    "pullQuote": {
+      "text": "It works across both the browser and local file system in a single workflow.",
+      "attribution": "Microsoft Research AI Frontiers",
+      "sourceId": "ref-source-microsoft-magenticlite"
+    },
+    "keyFact": {
+      "text": "MagenticLite uses MagenticBrain for orchestration and Fara1.5 for computer-use tasks rather than asking one model to do both jobs.",
+      "sourceIds": ["ref-source-microsoft-magenticlite", "ref-source-microsoft-magenticlite-video"]
+    },
+    "whatsNext": [
+      "Watch for independent testing on varied websites and local-file tasks.",
+      "Track whether the research system becomes a supported product or remains experimental."
+    ],
+    "uncertainties": [
+      "How reliably benchmark gains transfer to unpredictable everyday workflows.",
+      "How permissions, recovery, and user oversight behave during longer tasks.",
+      "Whether smaller models deliver meaningful cost savings outside controlled tests."
+    ],
+    "publishedAt": "2026-05-21T00:00:00Z",
+    "updatedAt": "2026-05-21T00:00:00Z",
+    "readingMinutes": 5,
+    "recommendationReasons": ["You follow practical AI and the future of work."],
+    "sourceIds": ["ref-source-microsoft-magenticlite", "ref-source-microsoft-magenticlite-video"],
+    "imageId": "ref-image-technology-agent",
+    "readerReady": true,
+    "presentation": {
+      "mosaicVariant": "technology",
+      "storyCardAssetId": "ref-image-technology-agent",
+      "readerAssetId": "ref-image-technology-agent",
+      "accent": "#1656c9",
+      "imageTreatment": {
+        "cropRatio": "4:3",
+        "focalPoint": { "x": 50, "y": 50 },
+        "mode": "paper-plate",
+        "paperColor": "#dbe8f8",
+        "caption": "MoodBoard illustration of a browser, files, and a small-model orchestration node.",
+        "attributionId": "ref-image-technology-agent",
+        "decorativeLayers": ["torn-edge"]
+      }
+    }
+  },
+  {
+    "id": "ref-story-four-day-week",
+    "slug": "four-day-workweek-trials-wellbeing-limits",
+    "status": "published",
+    "contentType": "context",
+    "category": "Work",
+    "topicIds": ["ref-topic-ai-future-work"],
+    "headline": "Four-day workweek trials show well-being gains, with limits",
+    "standfirst": "A large multi-country study found better worker well-being after reduced-hours trials, but the participating organisations were not a random sample of every workplace.",
+    "scanSummary": "Reduced-hours trials improved several well-being measures, while selection and implementation differences limit universal claims.",
+    "body": [
+      {
+        "id": "ref-work-p1",
+        "type": "paragraph",
+        "text": "A six-month four-day workweek intervention covering 2,896 employees at 141 organisations found improvements in burnout, job satisfaction, mental health, and physical health. The pattern was not observed in 12 control companies."
+      },
+      {
+        "id": "ref-work-p2",
+        "type": "paragraph",
+        "text": "Participating organisations reorganised work before reducing hours without cutting pay. That preparation matters: the study tested a managed organisational change, not the effect of simply removing one workday while leaving workloads untouched."
+      },
+      {
+        "id": "ref-work-p3",
+        "type": "paragraph",
+        "text": "The results are encouraging but do not settle every workplace question. Organisations volunteered for the trials, industries and job structures differed, and the study was not a universal randomised test of all employers."
+      },
+      {
+        "id": "ref-work-p4",
+        "type": "paragraph",
+        "text": "The practical lesson is conditional. Shorter work time can support well-being when work is redesigned, pay is protected, and organisations track outcomes. Whether the model transfers depends on staffing, service coverage, workload, and employee control."
+      }
+    ],
+    "keyFact": {
+      "text": "The study analysed 2,896 employees across 141 organisations in six countries and compared the pattern with 12 control companies.",
+      "sourceIds": ["ref-source-nature-four-day"]
+    },
+    "whatsNext": ["Longer follow-up on productivity, retention, and workload distribution."],
+    "uncertainties": [
+      "How results transfer to organisations that did not volunteer for a trial.",
+      "Which sectors can reduce hours without shifting pressure to fewer workers."
+    ],
+    "publishedAt": "2025-07-21T00:00:00Z",
+    "readingMinutes": 4,
+    "recommendationReasons": ["You follow changes in work design and employee well-being."],
+    "sourceIds": ["ref-source-nature-four-day"],
+    "imageId": "ref-image-four-day-week",
+    "readerReady": true,
+    "presentation": {
+      "mosaicVariant": "work",
+      "storyCardAssetId": "ref-image-four-day-week",
+      "accent": "#7258a6",
+      "imageTreatment": {
+        "cropRatio": "4:3",
+        "focalPoint": { "x": 50, "y": 50 },
+        "mode": "paper-plate",
+        "paperColor": "#ded3ef",
+        "caption": "MoodBoard calendar illustration for a four-day workweek research story.",
+        "attributionId": "ref-image-four-day-week",
+        "decorativeLayers": ["circle-mark"]
+      }
+    }
+  },
+  {
+    "id": "ref-story-students-ai",
+    "slug": "students-ai-learning-clearer-boundaries",
+    "status": "published",
+    "contentType": "context",
+    "category": "Education",
+    "topicIds": ["ref-topic-ai-future-work"],
+    "headline": "Students use AI to learn; educators want clearer boundaries",
+    "standfirst": "Student research shows AI is already part of study routines, while faculty evidence highlights concern about original writing and critical thinking.",
+    "scanSummary": "Students want practical guidance and human feedback; educators want clearer rules that protect learning and authorship.",
+    "body": [
+      {
+        "id": "ref-edu-p1",
+        "type": "paragraph",
+        "text": "Jisc’s 2025 research found that students use AI for writing support, research, revision, presentation work, and everyday organisation. Students described the tools as useful, but they also reported uncertainty about what their courses permit."
+      },
+      {
+        "id": "ref-edu-p2",
+        "type": "paragraph",
+        "text": "The same research found that students still value personalised teacher feedback, discussion, and collaboration. Many want course-specific guidance, fair access, and help checking outputs rather than a simple rule that treats every use as cheating."
+      },
+      {
+        "id": "ref-edu-p3",
+        "type": "paragraph",
+        "text": "College Board research published in 2026 adds the faculty view. In a survey of more than 3,000 faculty, respondents reported widespread student AI use and strong concern about effects on original writing and critical thinking."
+      },
+      {
+        "id": "ref-edu-p4",
+        "type": "paragraph",
+        "text": "The tension is not a clean split between adoption and prohibition. Both groups are asking institutions to define acceptable assistance, preserve human judgment, and design assignments that make the learning process visible."
+      }
+    ],
+    "keyFact": {
+      "text": "Jisc combined discussion groups with 173 students and seven surveys containing 1,274 responses.",
+      "sourceIds": ["ref-source-jisc-students-ai"]
+    },
+    "whatsNext": [
+      "Course-level policies that distinguish support, collaboration, and substitution."
+    ],
+    "uncertainties": [
+      "How institutions can evaluate learning without relying on unreliable detection tools.",
+      "Whether paid AI access widens existing educational inequities."
+    ],
+    "publishedAt": "2026-02-25T00:00:00Z",
+    "readingMinutes": 4,
+    "recommendationReasons": ["You follow education, AI literacy, and the future of skills."],
+    "sourceIds": ["ref-source-jisc-students-ai", "ref-source-college-board-faculty-ai"],
+    "imageId": "ref-image-education-classroom",
+    "readerReady": true,
+    "presentation": {
+      "mosaicVariant": "education",
+      "storyCardAssetId": "ref-image-education-classroom",
+      "accent": "#496f4a",
+      "imageTreatment": {
+        "cropRatio": "4:3",
+        "focalPoint": { "x": 65, "y": 48 },
+        "mode": "monochrome",
+        "paperColor": "#dce7cc",
+        "caption": "A primary-school teacher guides a student using a computer in Kenya.",
+        "attributionId": "ref-image-education-classroom",
+        "decorativeLayers": ["notebook-edge"]
+      }
+    }
+  },
+  {
+    "id": "ref-story-ai-jobs",
+    "slug": "ai-job-exposure-not-job-loss",
+    "status": "published",
+    "contentType": "explainer",
+    "category": "Explainer",
+    "topicIds": ["ref-topic-ai-future-work"],
+    "headline": "Will AI replace your job? Exposure is not the same as job loss",
+    "standfirst": "The ILO–NASK index estimates which tasks generative AI could affect; it does not predict that every exposed occupation will disappear.",
+    "scanSummary": "One in four jobs has some potential GenAI exposure, but transformation is more likely than full replacement.",
+    "body": [
+      {
+        "id": "ref-jobs-p1",
+        "type": "paragraph",
+        "text": "The ILO–NASK index estimates that one in four jobs worldwide sits in an occupation with some degree of potential generative-AI exposure. Exposure means that parts of the work could be affected by current capabilities; it is not a forecast of layoffs."
+      },
+      {
+        "id": "ref-jobs-p2",
+        "type": "paragraph",
+        "text": "The researchers assessed nearly 30,000 tasks and grouped occupations into exposure gradients. Clerical work remains the most exposed, while some highly digitised professional roles have also moved upward as model capabilities expand."
+      },
+      {
+        "id": "ref-jobs-p3",
+        "type": "paragraph",
+        "text": "Most occupations combine automatable tasks with work that still needs human input, context, responsibility, or physical presence. That is why the report describes transformation as more likely than complete replacement."
+      },
+      {
+        "id": "ref-jobs-p4",
+        "type": "paragraph",
+        "text": "Outcomes depend on adoption, workplace choices, training, bargaining power, and policy. An exposure score can identify where change may concentrate, but it cannot tell an individual worker exactly what will happen to a job."
+      }
+    ],
+    "keyFact": {
+      "text": "The 2025 index assesses nearly 30,000 occupational tasks and estimates that 25% of global employment has some potential GenAI exposure.",
+      "sourceIds": ["ref-source-ilo-genai-jobs", "ref-source-ilo-genai-brief"]
+    },
+    "whatsNext": [
+      "Track actual adoption and job-quality outcomes, not capability estimates alone."
+    ],
+    "uncertainties": [
+      "How quickly employers adopt systems in exposed occupations.",
+      "Whether productivity gains improve jobs or mainly reduce staffing."
+    ],
+    "publishedAt": "2025-05-20T00:00:00Z",
+    "readingMinutes": 4,
+    "recommendationReasons": ["You follow evidence about AI and employment."],
+    "sourceIds": ["ref-source-ilo-genai-jobs", "ref-source-ilo-genai-brief"],
+    "imageId": "ref-image-ai-jobs",
+    "readerReady": true,
+    "presentation": {
+      "mosaicVariant": "explainer",
+      "storyCardAssetId": "ref-image-ai-jobs",
+      "accent": "#3769a8",
+      "imageTreatment": {
+        "cropRatio": "4:3",
+        "focalPoint": { "x": 50, "y": 50 },
+        "mode": "paper-plate",
+        "paperColor": "#d7e7f6",
+        "caption": "MoodBoard illustration separating task exposure from job loss.",
+        "attributionId": "ref-image-ai-jobs",
+        "decorativeLayers": ["dot-grid"]
+      }
+    }
+  },
+  {
+    "id": "ref-story-gaza-talks",
+    "slug": "gaza-ceasefire-talks-resume",
+    "status": "developing",
+    "contentType": "developing-story",
+    "category": "World",
+    "topicIds": ["ref-topic-ai-future-work"],
+    "headline": "Ceasefire talks resume over Gaza",
+    "standfirst": "Diplomatic efforts continue around a fragile ceasefire while United Nations briefings warn that violence and humanitarian pressure remain.",
+    "scanSummary": "Talks continue, but implementation, recovery, aid, and civilian protection remain unresolved.",
+    "body": [
+      {
+        "id": "ref-world-p1",
+        "type": "paragraph",
+        "text": "Egypt hosted renewed talks intended to preserve a fragile Gaza ceasefire. The diplomatic process continued while reports described ongoing violence and unresolved implementation questions."
+      },
+      {
+        "id": "ref-world-p2",
+        "type": "paragraph",
+        "text": "A United Nations Security Council briefing described the ceasefire as an imperfect but necessary basis for recovery. Speakers stressed that reduced fighting did not mean recovery had begun or civilian needs had been met."
+      },
+      {
+        "id": "ref-world-p3",
+        "type": "paragraph",
+        "text": "Negotiations can change quickly, and public claims from parties may conflict. MoodBoard treats this as a developing story and keeps the date and status visible rather than presenting one diplomatic meeting as a settled outcome."
+      },
+      {
+        "id": "ref-world-p4",
+        "type": "paragraph",
+        "text": "The archive photograph used with this story shows a separate 2014 ceasefire discussion. It illustrates the diplomatic setting only and does not depict the current talks."
+      }
+    ],
+    "keyFact": {
+      "text": "The supporting photograph is an archive image from a 2014 Gaza ceasefire meeting, not a photograph of the current negotiations.",
+      "sourceIds": ["ref-source-un-gaza-ceasefire"]
+    },
+    "whatsNext": [
+      "Watch for verified agreement terms, implementation evidence, and humanitarian access."
+    ],
+    "uncertainties": [
+      "Whether parties accept and implement the proposed steps.",
+      "How conditions for civilians change on the ground."
+    ],
+    "publishedAt": "2026-06-07T00:00:00Z",
+    "updatedAt": "2026-06-07T00:00:00Z",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "This developing story has direct humanitarian and regional significance."
+    ],
+    "sourceIds": ["ref-source-reuters-gaza-talks", "ref-source-un-gaza-ceasefire"],
+    "imageId": "ref-image-world-archive",
+    "sensitiveContent": { "hasWarning": false },
+    "readerReady": true,
+    "presentation": {
+      "mosaicVariant": "world-support",
+      "storyCardAssetId": "ref-image-world-archive",
+      "accent": "#4a4a46",
+      "imageTreatment": {
+        "cropRatio": "4:3",
+        "focalPoint": { "x": 50, "y": 45 },
+        "mode": "monochrome",
+        "paperColor": "#e8e5dd",
+        "caption": "Archive image, 2014: foreign ministers meet in Paris about a Gaza ceasefire.",
+        "attributionId": "ref-image-world-archive",
+        "decorativeLayers": []
+      }
+    }
+  },
+  {
+    "id": "ref-story-y2k-culture",
+    "slug": "y2k-nostalgia-exhibition-culture",
+    "status": "published",
+    "contentType": "trend-analysis",
+    "category": "Culture",
+    "topicIds": ["ref-topic-ai-future-work"],
+    "headline": "Y2K nostalgia moves from fashion trend into exhibition culture",
+    "standfirst": "A London exhibition treats early-2000s objects and aesthetics as material for reflecting on memory, technology, and the present.",
+    "scanSummary": "The Y2K revival has moved beyond styling into exhibitions about obsolete technology and shared digital memory.",
+    "body": [
+      {
+        "id": "ref-culture-p1",
+        "type": "paragraph",
+        "text": "Y2K aesthetics have circulated through fashion and online culture for several years. The London exhibition Internet Cafe places the revival in a gallery context, bringing together 17 artists responding to the decade and its technologies."
+      },
+      {
+        "id": "ref-culture-p2",
+        "type": "paragraph",
+        "text": "The exhibition uses familiar objects and visual codes to examine disappearing social rituals around early handheld devices, desktop computers, and pre-smartphone internet culture."
+      },
+      {
+        "id": "ref-culture-p3",
+        "type": "paragraph",
+        "text": "That shift changes the meaning of the trend. It is not only a return of low-rise silhouettes, tinted glasses, or glossy accessories; it is also a way to ask what current digital life has replaced."
+      },
+      {
+        "id": "ref-culture-p4",
+        "type": "paragraph",
+        "text": "MoodBoard’s accompanying image is an original illustration of generic period accessories. It does not reproduce exhibited works or use protected brand marks."
+      }
+    ],
+    "keyFact": {
+      "text": "Internet Cafe opened in London on 30 January 2026 and brought together work by 17 artists.",
+      "sourceIds": ["ref-source-wallpaper-y2k", "ref-source-internet-cafe-press"]
+    },
+    "whatsNext": [
+      "Watch how museums and artists reinterpret the first decades of everyday internet culture."
+    ],
+    "uncertainties": [
+      "How much of the revival reflects durable cultural interest rather than short trend cycles."
+    ],
+    "publishedAt": "2026-02-02T00:00:00Z",
+    "readingMinutes": 3,
+    "recommendationReasons": ["You follow design history and the culture of everyday technology."],
+    "sourceIds": ["ref-source-wallpaper-y2k", "ref-source-internet-cafe-press"],
+    "imageId": "ref-image-y2k-culture",
+    "readerReady": true,
+    "presentation": {
+      "mosaicVariant": "culture-support",
+      "storyCardAssetId": "ref-image-y2k-culture",
+      "accent": "#df6b5d",
+      "imageTreatment": {
+        "cropRatio": "4:3",
+        "focalPoint": { "x": 50, "y": 50 },
+        "mode": "cutout",
+        "paperColor": "#ef9b86",
+        "caption": "MoodBoard illustration of generic early-2000s accessories.",
+        "attributionId": "ref-image-y2k-culture",
+        "decorativeLayers": ["arrow-mark"]
+      }
+    }
+  }
+]

@@ -9,6 +9,8 @@ import { OfflinePage } from "./pages/OfflinePage";
 import { ProfilePage } from "./pages/ProfilePage";
 import { SavedPage } from "./pages/SavedPage";
 import { TopicsPage } from "./pages/TopicsPage";
+import { ReferenceMosaicPage } from "./pages/ReferenceMosaicPage";
+import { ReferenceReaderPage } from "./pages/ReferenceReaderPage";
 
 export function App() {
   return (
@@ -19,6 +21,8 @@ export function App() {
       <Routes>
         <Route path="/" element={<MosaicPage />} />
         <Route path="/story/:slug" element={<ReaderPage />} />
+        <Route path="/reference/v2-1" element={<ReferenceMosaicPage />} />
+        <Route path="/reference/v2-1/story/:slug" element={<ReferenceReaderPage />} />
         <Route path="/topics" element={<TopicsPage />} />
         <Route path="/saved" element={<SavedPage />} />
         <Route path="/profile" element={<ProfilePage />} />

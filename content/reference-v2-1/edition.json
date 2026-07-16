@@ -1,0 +1,38 @@
+{
+  "id": "reference-edition-v2-1",
+  "editionNumber": 21,
+  "section": "For You",
+  "date": "2026-07-16",
+  "updatedAt": "2026-07-16T16:30:00+08:00",
+  "featuredTopicId": "ref-topic-ai-future-work",
+  "title": "AI & The Future of Work",
+  "framingHeadline": "How AI is reshaping our work lives",
+  "primaryStoryIds": [
+    "ref-story-magenticlite",
+    "ref-story-four-day-week",
+    "ref-story-students-ai",
+    "ref-story-ai-jobs"
+  ],
+  "supportingStoryIds": ["ref-story-gaza-talks", "ref-story-y2k-culture"],
+  "disagreement": {
+    "label": "Key disagreement",
+    "positions": [
+      {
+        "statement": "AI agents can expand what people complete with smaller, specialised systems.",
+        "context": "New tools may create useful capacity when humans keep control of goals, permissions, and review.",
+        "sourceId": "ref-source-microsoft-magenticlite"
+      },
+      {
+        "statement": "Exposure can still redistribute tasks, bargaining power, and employment risk.",
+        "context": "Capability does not determine outcomes; adoption choices and worker protections matter.",
+        "sourceId": "ref-source-ilo-genai-brief"
+      }
+    ]
+  },
+  "colophon": {
+    "heading": "End of today’s edition",
+    "storyCount": 6,
+    "updateLabel": "Updated 4:30 PM",
+    "refreshNote": "We’ll refresh this finite edition when verified context changes."
+  }
+}

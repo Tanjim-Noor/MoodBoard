@@ -5,6 +5,8 @@ import { EditorialImage } from "../../src/components/EditorialImage";
 import { contentRepository } from "../../src/content/data";
 import { getPreferences, updatePreferences } from "../../src/lib/preferences";
 import { MosaicPage } from "../../src/pages/MosaicPage";
+import { ReferenceMosaicPage } from "../../src/pages/ReferenceMosaicPage";
+import { referenceRepository } from "../../src/content/reference-data";
 
 const resetPreferences = () =>
   updatePreferences({
@@ -53,6 +55,22 @@ describe("interactive folio components", () => {
     expect(container.querySelector(".editorial-image__fallback")).toBeInTheDocument();
     expect(screen.getByRole("img", { name: asset.alt })).toHaveTextContent(
       "Illustration unavailable",
+    );
+  });
+
+  it("renders four distinct reference stories and persists a reference bookmark", () => {
+    render(
+      <MemoryRouter initialEntries={["/reference/v2-1"]}>
+        <ReferenceMosaicPage />
+      </MemoryRouter>,
+    );
+    expect(
+      screen.getByRole("region", { name: "Four primary stories" }).querySelectorAll("article"),
+    ).toHaveLength(4);
+    const save = screen.getAllByRole("button", { name: "Save story" })[0];
+    fireEvent.click(save);
+    expect(getPreferences().savedStoryIds).toContain(
+      referenceRepository.edition.primaryStoryIds[0],
     );
   });
 });

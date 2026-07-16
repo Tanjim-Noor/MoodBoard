@@ -1,4 +1,4 @@
-import { readFile } from "node:fs/promises";
+import { access, readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
@@ -9,6 +9,12 @@ import {
   storySchema,
   topicSchema,
 } from "../src/content/schema.js";
+import {
+  referenceEditionSchema,
+  referenceImageSchema,
+  referenceStorySchema,
+  referenceTopicSchema,
+} from "../src/content/reference-schema.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const readJson = async (relativePath: string) =>
@@ -111,6 +117,107 @@ if (!editions.some(({ id }) => id === current.editionId)) {
   throw new Error(`Current edition ${current.editionId} is missing`);
 }
 
+const referenceBase = "content/reference-v2-1";
+const referenceEdition = referenceEditionSchema.parse(
+  await readJson(`${referenceBase}/edition.json`),
+);
+const referenceStories = referenceStorySchema
+  .array()
+  .parse(await readJson(`${referenceBase}/stories.json`));
+const referenceTopics = referenceTopicSchema
+  .array()
+  .parse(await readJson(`${referenceBase}/topics.json`));
+const referenceSources = newsSourceSchema
+  .array()
+  .parse(await readJson(`${referenceBase}/sources.json`));
+const referenceImages = referenceImageSchema
+  .array()
+  .parse(await readJson(`${referenceBase}/images.json`));
+
+unique(
+  referenceStories.map(({ id }) => id),
+  "reference stories",
+);
+unique(
+  referenceStories.map(({ slug }) => slug),
+  "reference story slugs",
+);
+unique(
+  referenceSources.map(({ id }) => id),
+  "reference sources",
+);
+unique(
+  referenceImages.map(({ id }) => id),
+  "reference images",
+);
+
+const referenceStoryIds = new Set(referenceStories.map(({ id }) => id));
+const referenceTopicIds = new Set(referenceTopics.map(({ id }) => id));
+const referenceSourceIds = new Set(referenceSources.map(({ id }) => id));
+const referenceImageIds = new Set(referenceImages.map(({ id }) => id));
+
+for (const story of referenceStories) {
+  assertRefs(story.topicIds, referenceTopicIds, `${story.id} reference topics`);
+  assertRefs(story.sourceIds, referenceSourceIds, `${story.id} reference sources`);
+  assertRefs(
+    [story.presentation.storyCardAssetId],
+    referenceImageIds,
+    `${story.id} story-card image`,
+  );
+  if (story.presentation.readerAssetId) {
+    assertRefs([story.presentation.readerAssetId], referenceImageIds, `${story.id} reader image`);
+  }
+}
+
+assertRefs(
+  referenceEdition.primaryStoryIds,
+  referenceStoryIds,
+  "reference edition primary stories",
+);
+assertRefs(
+  referenceEdition.supportingStoryIds,
+  referenceStoryIds,
+  "reference edition supporting stories",
+);
+assertRefs(
+  [referenceEdition.featuredTopicId],
+  referenceTopicIds,
+  "reference edition featured topic",
+);
+assertRefs(
+  referenceEdition.disagreement.positions.map(({ sourceId }) => sourceId),
+  referenceSourceIds,
+  "reference disagreement sources",
+);
+
+const allReferenceEditionStories = [
+  ...referenceEdition.primaryStoryIds,
+  ...referenceEdition.supportingStoryIds,
+];
+if (new Set(allReferenceEditionStories).size !== 6) {
+  throw new Error("Reference edition must contain six unique mapped stories");
+}
+if (referenceImages.length !== 7)
+  throw new Error("Reference edition must contain exactly seven image records");
+
+for (const image of referenceImages) {
+  if (/^https?:\/\//i.test(image.sourceFile))
+    throw new Error(`${image.id} hotlinks its production image`);
+  await access(path.join(root, image.sourceFile));
+  if (image.storyId) assertRefs([image.storyId], referenceStoryIds, `${image.id} story`);
+  if (image.topicId) assertRefs([image.topicId], referenceTopicIds, `${image.id} topic`);
+  for (const derivative of Object.values(image.derivatives)) {
+    await access(path.join(root, "public", derivative.replace(/^\//, "")));
+  }
+}
+
+const topicCover = referenceImages.find(({ roles }) => roles.includes("topic-cover"));
+const readerHero = referenceImages.find(({ roles }) => roles.includes("reader-hero"));
+if (!topicCover || !readerHero)
+  throw new Error("Reference edition requires topic-cover and reader-hero roles");
+if (topicCover.id === readerHero.id)
+  throw new Error("Topic cover may not be reused as the canonical reader hero");
+
 console.log(
-  `Validated ${stories.length} stories, ${topics.length} topics, ${sources.length} sources, ${editions.length} edition, and ${corrections.length} corrections.`,
+  `Validated ${stories.length} production stories and the V2.1 reference edition with ${referenceStories.length} stories and ${referenceImages.length} local images.`,
 );

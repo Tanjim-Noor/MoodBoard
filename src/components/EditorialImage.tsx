@@ -1,12 +1,22 @@
 import { useState, type CSSProperties } from "react";
 import type { EditorialAsset } from "../content/data";
 
+export type ResponsiveEditorialAsset = Pick<
+  EditorialAsset,
+  "alt" | "attribution" | "derivatives"
+> & {
+  width?: number;
+  height?: number;
+};
+
 type EditorialImageProps = {
-  asset: EditorialAsset;
+  asset: ResponsiveEditorialAsset;
   className?: string;
   eager?: boolean;
   sizes?: string;
   style?: CSSProperties;
+  objectPosition?: string;
+  showCredit?: boolean;
 };
 
 export function EditorialImage({
@@ -15,6 +25,8 @@ export function EditorialImage({
   eager = false,
   sizes = "(min-width: 64rem) 50vw, 100vw",
   style,
+  objectPosition,
+  showCredit = true,
 }: EditorialImageProps) {
   const [failed, setFailed] = useState(false);
 
@@ -43,13 +55,16 @@ export function EditorialImage({
             loading={eager ? "eager" : "lazy"}
             fetchPriority={eager ? "high" : "auto"}
             decoding="async"
-            width="1280"
-            height="960"
+            width={asset.width ?? 1280}
+            height={asset.height ?? 960}
+            style={objectPosition ? { objectPosition } : undefined}
             onError={() => setFailed(true)}
           />
         </picture>
       )}
-      <figcaption className="editorial-image__credit">{asset.attribution}</figcaption>
+      {showCredit && (
+        <figcaption className="editorial-image__credit">{asset.attribution}</figcaption>
+      )}
     </figure>
   );
 }

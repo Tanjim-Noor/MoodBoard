@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { contentRepository, currentEdition } from "../../src/content/data";
 import { currentSnapshotSchema, storySchema } from "../../src/content/schema";
+import { referenceRepository } from "../../src/content/reference-data";
 import {
   formatAbsoluteDate,
   formatRelativeDate,
@@ -37,5 +38,18 @@ describe("editorial content model", () => {
     const today = new Date(2026, 6, 16);
     expect(isArchivedSnapshot("2026-07-16", today)).toBe(false);
     expect(isArchivedSnapshot("2026-07-15", today)).toBe(true);
+  });
+
+  it("parses the protected V2.1 edition with unique presentation roles", () => {
+    expect(referenceRepository.edition.primaryStoryIds).toHaveLength(4);
+    expect(referenceRepository.edition.supportingStoryIds).toHaveLength(2);
+    expect(referenceRepository.stories).toHaveLength(6);
+    expect(referenceRepository.images).toHaveLength(7);
+    expect(
+      referenceRepository.images.filter(({ roles }) => roles.includes("topic-cover")),
+    ).toHaveLength(1);
+    expect(
+      referenceRepository.images.filter(({ roles }) => roles.includes("reader-hero")),
+    ).toHaveLength(1);
   });
 });
