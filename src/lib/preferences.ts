@@ -12,6 +12,7 @@ const preferencesSchema = z.object({
   textScale: z.enum(["default", "large"]),
   reduceMotion: z.boolean(),
   mosaicScroll: z.number().nonnegative(),
+  referenceMosaicScroll: z.number().nonnegative(),
 });
 
 export type Preferences = z.infer<typeof preferencesSchema>;
@@ -24,6 +25,7 @@ const defaults: Preferences = {
   textScale: "default",
   reduceMotion: false,
   mosaicScroll: 0,
+  referenceMosaicScroll: 0,
 };
 
 function readLegacySaved() {

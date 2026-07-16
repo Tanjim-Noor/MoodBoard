@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import { AppShell } from "../components/AppShell";
 import { EditorialImage } from "../components/EditorialImage";
 import { assetByTopicId, storyById, topicById } from "../content/data";
+import { referenceImageById, referenceStoryById } from "../content/reference-data";
+import type { ReferenceStory } from "../content/reference-schema";
 import type { Story } from "../content/schema";
 import { updatePreferences, usePreferences } from "../lib/preferences";
 import "../styles/secondary.css";
@@ -10,8 +12,8 @@ import "../styles/secondary.css";
 export function SavedPage() {
   const { savedStoryIds } = usePreferences();
   const stories = savedStoryIds
-    .map((id) => storyById.get(id))
-    .filter((story): story is Story => Boolean(story));
+    .map((id) => storyById.get(id) ?? referenceStoryById.get(id))
+    .filter((story): story is Story | ReferenceStory => Boolean(story));
 
   const removeSaved = (storyId: string) => {
     updatePreferences((current) => ({
@@ -37,8 +39,14 @@ export function SavedPage() {
         {stories.length ? (
           <div className="saved-grid">
             {stories.map((story) => {
-              const topic = topicById.get(story.topicIds[0] ?? "")!;
-              const asset = assetByTopicId.get(topic.id)!;
+              const isReference = "presentation" in story;
+              const topic = isReference ? undefined : topicById.get(story.topicIds[0] ?? "");
+              const asset = isReference
+                ? referenceImageById.get(story.presentation.storyCardAssetId)!
+                : assetByTopicId.get(topic!.id)!;
+              const storyUrl = isReference
+                ? `/reference/v2-1/story/${story.slug}`
+                : `/story/${story.slug}`;
               return (
                 <article className="saved-card" key={story.id}>
                   <EditorialImage asset={asset} className="saved-card__image" />
@@ -49,7 +57,7 @@ export function SavedPage() {
                     <h2 className="display-title">{story.headline}</h2>
                     <p>{story.scanSummary}</p>
                     <div>
-                      <Link to={`/story/${story.slug}`}>
+                      <Link to={storyUrl}>
                         Read story <ArrowRight aria-hidden="true" size={16} />
                       </Link>
                       <button type="button" onClick={() => removeSaved(story.id)}>
