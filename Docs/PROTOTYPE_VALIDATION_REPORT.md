@@ -1,49 +1,49 @@
-# MoodBoard V2.1 Production Validation Report
+# MoodBoard V2.2 University Edition Validation Report
 
 Validated: 2026-07-16
 
-Active snapshot: `content/snapshots/2026-07-16-v2-1`
+Active snapshot: `content/snapshots/2026-07-16-university-v2-2`
 
-Active edition: `edition-2026-07-16-v2-1-001`
+Active edition: `edition-2026-07-16-university-v2-2-022`
 
 ## Result
 
-The approved V2.1 Mosaic and Reader are ready for production at `/` and canonical `/story/:slug` routes. The static-first React PWA, Sites worker, secondary routes, offline behavior, local preferences, protected comparison aliases, and direct legacy story URLs remain functional.
+University Edition 022 is complete and validated locally at `/` and canonical `/story/:slug` routes. The static-first React PWA, Sites worker, secondary routes, offline behavior, local preferences, protected V2.1 comparison routes, and direct legacy story URLs remain functional. Public deployment is intentionally withheld pending visual acceptance and APU reuse approval.
 
-The promoted immutable snapshot contains 42 original MoodBoard story syntheses, 10 topic records, and 47 retained source records. The visible V2.1 edition remains finite: four primary stories plus two supporting World and Culture stories. The base `content/snapshots/2026-07-16` snapshot has no Git diff.
+The immutable snapshot contains 48 original MoodBoard story syntheses and 11 topics. The visible Campus edition remains finite: four primary stories plus two supporting opportunity and culture stories. Its source pipeline verified 70/70 APSpace posts and privately downloaded 70/70 unique featured images with zero extraction failures.
 
 ## Automated release checks
 
 | Check | Result |
 | --- | --- |
-| Content validation | Pass: 42 production stories; 6-story V2.1 presentation package; 7 local V2.1 images |
+| Content validation | Pass: 48 production stories; 70 safe university index records; 6-story Edition 022; protected V2.1 package |
 | Image pipeline | Pass: 64 responsive derivatives and 4 app icons from 16 source assets |
-| Unit/component tests | Pass: 10/10 |
-| Playwright end-to-end | Pass: 30/30 |
+| Unit/component tests | Pass: 13/13 |
+| Playwright end-to-end | Pass: 31/31 |
 | Axe route scans | Pass: 11/11 routes, zero reported violations |
-| Visual tests | Pass: 6/6 at 360, 390, and 430px widths |
+| Visual tests | Pass: Mosaic and Reader captures at 360, 390, and 430px widths |
 | Responsive reflow | Pass at 320, 360, 375, 390, 412, 430, and 768px widths |
 | TypeScript | Pass |
 | ESLint | Pass with zero warnings |
 | Scoped Prettier and diff checks | Pass |
 | Production build | Pass |
 
-End-to-end coverage includes the production V2.1 Mosaic, canonical Reader, protected comparison routes, legacy Reader compatibility, direct navigation, source links, save/remove state, share fallback, exact Mosaic scroll restoration, Saved reload persistence, offline Reader and Saved reloads, topic search/follow, local profile settings, keyboard focus, large text, narrow reflow, and route accessibility scans.
+End-to-end coverage includes the production university Mosaic, all six Edition 022 Readers, event and non-event facts, protected V2.1 comparison routes, legacy Reader compatibility, direct navigation, source links, save/remove state, share fallback, exact Mosaic scroll restoration, Saved reload persistence, offline Reader and Saved reloads, topic search/follow, local profile settings, keyboard focus, large text, narrow reflow, and route accessibility scans.
 
 ## Build and PWA findings
 
-- Workbox precaches 100 same-origin entries totalling 5,586.24 KiB.
-- The main production JavaScript chunk is 384.37 kB raw / 116.86 kB gzip, below Vite's 500 kB advisory threshold after route-level splitting.
-- The legacy content-data chunk is 109.95 kB raw / 31.59 kB gzip and loads only when a compatible route needs it.
-- Production CSS is split into a 28.58 kB primary bundle, a 6.87 kB legacy Reader bundle, and a 5.70 kB secondary-route bundle.
+- Workbox precaches 101 same-origin entries totalling 5,642.57 KiB.
+- The main production JavaScript chunk is 298.02 kB raw / 88.76 kB gzip.
+- The content-data chunk is 130.95 kB raw / 37.32 kB gzip.
+- Production CSS is split into a 29.51 kB primary bundle, a 6.87 kB legacy Reader bundle, and a 5.70 kB secondary-route bundle.
 - The Sites worker is 0.33 kB raw / 0.26 kB gzip and preserves direct-route SPA fallback.
 - Same-origin folio assets, fonts, icons, edition data, manifest, and offline shell are precached. External publisher pages are not cached.
 
 ## Visual and interaction acceptance
 
-The Mosaic preserves the approved compact folio header, recommendation and metadata rhythm, cobalt topic cover, four distinct numbered modules, disagreement spread, World/Culture support pair, terminal colophon, and maximum two-column composition. The Reader preserves the quiet folio header, story-specific opening, deliberate article rhythm, pull quote, key fact, evidence/uncertainty treatment, calm source rows, and compact corrections.
+The Mosaic preserves the compact folio header, recommendation and metadata rhythm, four distinct numbered modules, factual key-context spread, opportunity/culture support pair, terminal colophon, and maximum two-column composition. The Reader adds structured event facts and visible missing-information states while preserving the quiet opening, deliberate article rhythm, key fact, evidence/uncertainty treatment, source rows, and compact corrections.
 
-Generated production and comparison captures are stored in `artifacts/visual/` and `artifacts/v2-1-parity/final/`. Composition, hierarchy, spacing rhythm, content order, and above-the-fold silhouette are the acceptance criteria; the licensed imagery and verified story copy intentionally differ from illustrative reference content where provenance or accuracy requires it.
+Generated university captures are stored in `artifacts/v2-2-university/final/`; new protected-route checks are isolated in `artifacts/v2-2-university/reference-check/`. Existing accepted `artifacts/v2-1-parity/final/` captures were not overwritten. Human acceptance remains a release gate.
 
 ## Accessibility and resilience
 
@@ -52,14 +52,14 @@ Generated production and comparison captures are stored in `artifacts/visual/` a
 - Large-text and narrow-width tests confirm reflow without horizontal overflow, text shrinking, or clipping.
 - Direct story URLs, refreshes, missing-route fallback, saved-state migration, offline reloads, and source-link safety are covered.
 
-Physical VoiceOver/TalkBack gesture order, forced-colour presentation, real install prompts, and native Safari/Firefox 200% zoom remain environment-dependent manual checks. The user explicitly approved proceeding through the production gates after reviewing the protected implementation.
+Physical VoiceOver/TalkBack gesture order, forced-colour presentation, real install prompts, native Safari/Firefox 200% zoom, human V2.2 screenshot acceptance, and APU reuse permission remain manual release gates.
 
 ## Content and licensing
 
-- Story bodies remain original MoodBoard synthesis; full publisher articles are not stored.
+- Story bodies remain original MoodBoard synthesis; full publisher articles are stored only in ignored private exports and never tracked or built.
 - Each story retains source metadata and direct source links.
-- Three retained third-party photographs have verified licence/public-domain metadata, local copies, captions, attribution, crops, focal points, and modification records.
-- Four V2.1 editorial plates and the legacy illustrations are project-owned assets with generated AVIF/WebP derivatives.
+- All 70 APU source images remain private with permission-required status.
+- Edition 022 uses seven local project-owned substitutes with generated AVIF/WebP derivatives.
 - No production image is hotlinked and no canonical story hero is reused for another role.
 
 ## Deployment acceptance
