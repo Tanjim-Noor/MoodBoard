@@ -18,7 +18,8 @@
 
 ## Content and assets
 
-- Active snapshot is identified by `content/current.json`; frozen snapshots are immutable.
+- Active snapshot: `content/snapshots/2026-07-16`; pointer: `content/current.json`.
+- Frozen snapshots are immutable; create a new dated folder for later editorial changes.
 - Every content change must pass `npm run validate:content`.
 - Store only original MoodBoard synthesis, source metadata, and links; never copy full articles.
 - Never hotlink images. Retained third-party assets require verified licence metadata and attribution.

@@ -15,6 +15,7 @@
     "vite.worker.config.ts",
     "build/**/*.ts",
     "worker/**/*.ts",
-    "scripts/**/*.ts"
+    "scripts/**/*.ts",
+    "src/content/schema.ts"
   ]
 }

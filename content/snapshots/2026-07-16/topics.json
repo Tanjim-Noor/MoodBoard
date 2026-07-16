@@ -1,0 +1,203 @@
+[
+  {
+    "id": "topic-ai-everyday",
+    "slug": "ai-enters-everyday-work",
+    "title": "AI enters everyday work",
+    "framingHeadline": "The new AI race is about useful work, not just bigger models",
+    "description": "Product releases and infrastructure bets are moving AI from novelty toward daily routines, while governance still trails adoption.",
+    "category": "Technology & AI",
+    "storyIds": ["story-gpt56", "story-inference-chip", "story-facebook-ai", "story-google-ai"],
+    "featuredStoryIds": ["story-gpt56", "story-inference-chip"],
+    "keyDisagreement": {
+      "label": "Capability versus control",
+      "positions": [
+        "Vendors are shipping broader capability into daily products.",
+        "Workplace evidence shows governance and user literacy are still catching up."
+      ],
+      "sourceIds": ["src-openai-gpt56", "src-tr-legal-ai"]
+    },
+    "recommendationReason": "Because you follow practical AI, product design, and the future of work."
+  },
+  {
+    "id": "topic-career-signals",
+    "slug": "career-signals",
+    "title": "Career signals",
+    "framingHeadline": "Work is being reorganised by weak growth, scarce skills, and uneven AI adoption",
+    "description": "Official labour data and employer-led training show a market where opportunity depends increasingly on adaptable skills.",
+    "category": "Work & Careers",
+    "storyIds": ["story-oecd-jobs", "story-us-jobs", "story-legal-ai", "story-workforce-academy"],
+    "featuredStoryIds": ["story-oecd-jobs"],
+    "keyDisagreement": {
+      "label": "Substitution versus capacity",
+      "positions": [
+        "Some workers see AI as a threat to task security.",
+        "Employers increasingly describe AI and training as capacity-building responses to shortages."
+      ],
+      "sourceIds": ["src-oecd-employment", "src-tr-legal-ai"]
+    },
+    "recommendationReason": "Because you follow job signals, learning pathways, and workplace technology."
+  },
+  {
+    "id": "topic-learning-systems",
+    "slug": "learning-systems-in-transition",
+    "title": "Learning systems in transition",
+    "framingHeadline": "Universities are balancing access, digital expectations, and long-term funding",
+    "description": "Student mobility, technology expectations, and public financing are reshaping what higher education must deliver.",
+    "category": "Education",
+    "storyIds": [
+      "story-australia-students",
+      "story-student-tech",
+      "story-malaysia-blueprint",
+      "story-uk-student-loans"
+    ],
+    "featuredStoryIds": ["story-australia-students"],
+    "keyDisagreement": {
+      "label": "Expansion versus sustainability",
+      "positions": [
+        "National strategies frame higher education as a growth and mobility engine.",
+        "Sector bodies warn that access goals are hard to sustain when funding per student erodes."
+      ],
+      "sourceIds": ["src-malaysia-he-blueprint", "src-uuk-loans"]
+    },
+    "recommendationReason": "Because education policy affects your study, mobility, and career choices."
+  },
+  {
+    "id": "topic-world-fractures",
+    "slug": "world-fractures",
+    "title": "World fractures",
+    "framingHeadline": "Humanitarian systems are carrying more pressure with less room to act",
+    "description": "Aid restrictions, funding cuts, and diplomatic realignment are changing both immediate relief and regional influence.",
+    "category": "World",
+    "storyIds": ["story-women-aid", "story-gaza-aid", "story-yemen", "story-russia-asean"],
+    "featuredStoryIds": ["story-women-aid"],
+    "keyDisagreement": {
+      "label": "Access versus political leverage",
+      "positions": [
+        "Humanitarian agencies argue that access and funding must follow need.",
+        "Governments continue to use aid, borders, and partnerships as instruments of policy."
+      ],
+      "sourceIds": ["src-ap-women-aid", "src-un-gaza"]
+    },
+    "recommendationReason": "Because these decisions reshape civilian safety and Southeast Asian diplomacy."
+  },
+  {
+    "id": "topic-economy-enterprise",
+    "slug": "economy-and-enterprise",
+    "title": "Economy and enterprise",
+    "framingHeadline": "Growth is holding, but the route runs through trade, energy, and digital capacity",
+    "description": "The global outlook and regional investment agenda point to cautious growth with unusually high policy dependence.",
+    "category": "Business & Money",
+    "storyIds": [
+      "story-imf-outlook",
+      "story-apec-business",
+      "story-malaysia-thailand",
+      "story-malaysia-investment"
+    ],
+    "featuredStoryIds": ["story-imf-outlook"],
+    "keyDisagreement": {
+      "label": "Resilience versus fragility",
+      "positions": [
+        "Headline growth projections suggest the economy is absorbing shocks.",
+        "Business groups warn that fragmentation, energy constraints, and policy uncertainty can still derail investment."
+      ],
+      "sourceIds": ["src-imf-weo", "src-apec-abac"]
+    },
+    "recommendationReason": "Because regional growth, investment, and Malaysia's position affect daily opportunity."
+  },
+  {
+    "id": "topic-science-watch",
+    "slug": "science-watch",
+    "title": "Science watch",
+    "framingHeadline": "New instruments are making old mysteries observable",
+    "description": "From ancient quasars to the Sun's hidden layers, the week's science stories are really about better measurement.",
+    "category": "Science",
+    "storyIds": [
+      "story-euclid-quasars",
+      "story-solar-tachocline",
+      "story-webb-planet",
+      "story-world-cup-air"
+    ],
+    "featuredStoryIds": ["story-euclid-quasars"],
+    "keyDisagreement": {
+      "label": "Discovery versus interpretation",
+      "positions": [
+        "New observations extend the catalogue of what scientists can detect.",
+        "The physical mechanisms behind those observations still depend on models and follow-up evidence."
+      ],
+      "sourceIds": ["src-nasa-euclid", "src-nasa-solar"]
+    },
+    "recommendationReason": "Because the methods behind discoveries matter as much as the headlines."
+  },
+  {
+    "id": "topic-climate-signals",
+    "slug": "climate-signals",
+    "title": "Climate signals",
+    "framingHeadline": "Forecasts and satellites are turning climate risk into an operational warning",
+    "description": "El Niño, thawing permafrost, calibration science, and regional health planning show why early information matters.",
+    "category": "Climate & Environment",
+    "storyIds": [
+      "story-el-nino",
+      "story-rusty-rivers",
+      "story-clarreo",
+      "story-western-pacific-air"
+    ],
+    "featuredStoryIds": ["story-el-nino"],
+    "keyDisagreement": {
+      "label": "Forecast certainty versus impact uncertainty",
+      "positions": [
+        "Climate centres see a clear strengthening El Niño signal.",
+        "The timing and local severity of impacts still vary by region and interacting weather systems."
+      ],
+      "sourceIds": ["src-wmo-el-nino", "src-who-air-pollution"]
+    },
+    "recommendationReason": "Because climate signals become practical choices in health, travel, food, and cities."
+  },
+  {
+    "id": "topic-culture-design",
+    "slug": "culture-and-design",
+    "title": "Culture and design",
+    "framingHeadline": "Institutions are treating design as infrastructure for memory and public imagination",
+    "description": "Exhibitions and preservation projects are widening design's frame—from stagecraft to national collections and contested histories.",
+    "category": "Culture & Design",
+    "storyIds": [
+      "story-triennale",
+      "story-es-devlin",
+      "story-sudan-museum",
+      "story-vanda-programme"
+    ],
+    "featuredStoryIds": ["story-triennale"],
+    "keyDisagreement": {
+      "label": "Spectacle versus stewardship",
+      "positions": [
+        "Major exhibitions use immersive spectacle to draw new publics.",
+        "Heritage work prioritises continuity, documentation, and protection over novelty."
+      ],
+      "sourceIds": ["src-designmuseum-esdevlin", "src-unesco-sudan-museum"]
+    },
+    "recommendationReason": "Because visual culture reveals how societies choose what to foreground and preserve."
+  },
+  {
+    "id": "topic-health-actions",
+    "slug": "health-actions",
+    "title": "Health actions",
+    "framingHeadline": "Prevention works best when individual choices meet public systems",
+    "description": "New guidance and programme results connect daily behaviour with surveillance, access, and regional research capacity.",
+    "category": "Health & Wellbeing",
+    "storyIds": [
+      "story-dementia-risk",
+      "story-immunisation",
+      "story-trachoma",
+      "story-climate-migration-health"
+    ],
+    "featuredStoryIds": ["story-dementia-risk"],
+    "keyDisagreement": {
+      "label": "Personal action versus structural support",
+      "positions": [
+        "Updated guidance identifies modifiable risks and practical interventions.",
+        "Coverage data shows outcomes still depend on funding, trust, conflict, and access to services."
+      ],
+      "sourceIds": ["src-who-dementia", "src-who-immunisation"]
+    },
+    "recommendationReason": "Because practical wellbeing advice needs the public-health context behind it."
+  }
+]
