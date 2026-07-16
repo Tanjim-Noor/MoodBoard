@@ -37,6 +37,7 @@ function StoryModule({ story, index }: { story: Story; index: number }) {
     <article className={`story-module ${variant}`}>
       <Link
         to={`/story/${story.slug}`}
+        state={{ fromMosaic: true }}
         className="story-module__link"
         onClick={saveMosaicPosition}
         aria-label={`Read story ${index + 1}: ${story.headline}`}
@@ -74,6 +75,7 @@ function SupportingTopic({ topic, index }: { topic: Topic; index: number }) {
     <article className="supporting-topic">
       <Link
         to={`/story/${leadStory.slug}`}
+        state={{ fromMosaic: true }}
         onClick={saveMosaicPosition}
         aria-label={`Open ${topic.title}: ${leadStory.headline}`}
       >

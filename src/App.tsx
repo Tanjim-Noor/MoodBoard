@@ -1,6 +1,7 @@
 import { Route, Routes } from "react-router-dom";
 import { AppShell } from "./components/AppShell";
 import { MosaicPage } from "./pages/MosaicPage";
+import { ReaderPage } from "./pages/ReaderPage";
 
 type PlaceholderScreenProps = { eyebrow: string; title: string; description: string };
 
@@ -20,6 +21,7 @@ export function App() {
   return (
     <Routes>
       <Route path="/" element={<MosaicPage />} />
+      <Route path="/story/:slug" element={<ReaderPage />} />
       <Route
         path="/topics"
         element={
