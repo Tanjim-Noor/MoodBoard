@@ -10,7 +10,7 @@ const worker = {
     const acceptsHtml = request.headers.get("accept")?.includes("text/html") ?? false;
 
     if (response.status === 404 && request.method === "GET" && acceptsHtml) {
-      return env.ASSETS.fetch(new Request(new URL("/index.html", request.url), request));
+      return env.ASSETS.fetch(new Request(new URL("/", request.url), request));
     }
 
     return response;
