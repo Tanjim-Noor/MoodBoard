@@ -1,253 +1,247 @@
 [
   {
     "id": "apu-image-topic-cover",
-    "roles": [
-      "topic-cover"
-    ],
+    "roles": ["topic-cover"],
     "topicId": "apu-topic-opportunities-innovation",
-    "sourceFile": "assets/source/ai-everyday.svg",
-    "sourcePageUrl": "https://github.com/Tanjim-Noor/MoodBoard",
-    "creator": "MoodBoard project",
-    "sourceType": "original-generated",
-    "ownership": "Created in this repository; substituted for APU media pending permission",
-    "license": "Project-owned asset; reuse requires project-owner permission",
-    "licenseUrl": "https://github.com/Tanjim-Noor/MoodBoard/blob/main/README.md",
-    "attribution": "MoodBoard illustration",
+    "sourceFile": "assets/source/university-v2-2/apu-jet-partnership.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/",
+    "creator": "Asia Pacific University (APU)",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
-      "reused as a rights-safe editorial treatment",
-      "responsive derivatives generated locally"
+      "stored locally",
+      "attention-cropped for the tall topic cover",
+      "converted to AVIF and WebP"
     ],
-    "crop": "central motif retained",
+    "crop": "attention crop from the full signing photograph",
     "focalPoint": {
       "x": 50,
       "y": 50
     },
-    "alt": "Abstract cobalt orbital diagram representing connected campus opportunities",
-    "caption": "Connected opportunities across APU's innovation ecosystem.",
-    "width": 1200,
-    "height": 900,
+    "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+    "caption": "The APU and JET Engineering Solutions memorandum signing.",
+    "width": 905,
+    "height": 547,
     "derivatives": {
-      "webp640": "/assets/editorial/plate-ai-everyday-640.webp",
-      "webp1280": "/assets/editorial/plate-ai-everyday-1280.webp",
-      "avif640": "/assets/editorial/plate-ai-everyday-640.avif",
-      "avif1280": "/assets/editorial/plate-ai-everyday-1280.avif"
+      "webp640": "/assets/editorial/apu-image-topic-cover-640.webp",
+      "webp1280": "/assets/editorial/apu-image-topic-cover-1280.webp",
+      "avif640": "/assets/editorial/apu-image-topic-cover-640.avif",
+      "avif1280": "/assets/editorial/apu-image-topic-cover-1280.avif"
     }
   },
   {
     "id": "apu-image-prompt",
-    "roles": [
-      "story-card",
-      "reader-hero"
-    ],
+    "roles": ["story-card", "reader-hero"],
     "storyId": "apu-story-prompt-to-pipeline",
-    "sourceFile": "assets/source/reference-v2-1/technology-agent-workflow.png",
-    "sourcePageUrl": "https://github.com/Tanjim-Noor/MoodBoard",
-    "creator": "MoodBoard project",
-    "sourceType": "original-generated",
-    "ownership": "Created in this repository; substituted for APU media pending permission",
-    "license": "Project-owned asset; reuse requires project-owner permission",
-    "licenseUrl": "https://github.com/Tanjim-Noor/MoodBoard/blob/main/README.md",
-    "attribution": "MoodBoard illustration",
+    "sourceFile": "assets/source/university-v2-2/prompt-to-pipeline.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/%f0%9f%9a%80-prompt-to-pipeline-building-agentic-data-science-workflows-with-google-cloud/",
+    "creator": "Asia Pacific Analytics Club (APAC) and Asia Pacific University (APU)",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/%f0%9f%9a%80-prompt-to-pipeline-building-agentic-data-science-workflows-with-google-cloud/",
+    "attribution": "Source: Asia Pacific Analytics Club (APAC) and Asia Pacific University (APU) via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
-      "reused as a rights-safe editorial treatment",
-      "responsive derivatives generated locally"
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
     ],
-    "crop": "central motif retained",
+    "crop": "full source image retained inside responsive 4:3 derivatives",
     "focalPoint": {
       "x": 50,
       "y": 50
     },
-    "alt": "Paper collage of a browser, documents, and an orchestration node linked as an AI workflow",
-    "caption": "A MoodBoard illustration of an agentic workflow.",
-    "width": 1448,
-    "height": 1086,
+    "alt": "Blue-and-white Prompt to Pipeline workshop poster with the date, time, Auditorium 2 location, registration QR code, and speaker Christine Tee holding a microphone",
+    "caption": "The official Prompt to Pipeline workshop poster.",
+    "width": 905,
+    "height": 547,
     "derivatives": {
-      "webp640": "/assets/editorial/ref-image-technology-agent-640.webp",
-      "webp1280": "/assets/editorial/ref-image-technology-agent-1280.webp",
-      "avif640": "/assets/editorial/ref-image-technology-agent-640.avif",
-      "avif1280": "/assets/editorial/ref-image-technology-agent-1280.avif"
+      "webp640": "/assets/editorial/apu-image-prompt-640.webp",
+      "webp1280": "/assets/editorial/apu-image-prompt-1280.webp",
+      "avif640": "/assets/editorial/apu-image-prompt-640.avif",
+      "avif1280": "/assets/editorial/apu-image-prompt-1280.avif"
     }
   },
   {
     "id": "apu-image-acca",
-    "roles": [
-      "story-card",
-      "reader-hero"
-    ],
+    "roles": ["story-card", "reader-hero"],
     "storyId": "apu-story-acca-accelerate",
-    "sourceFile": "assets/source/career-signals.svg",
-    "sourcePageUrl": "https://github.com/Tanjim-Noor/MoodBoard",
-    "creator": "MoodBoard project",
-    "sourceType": "original-generated",
-    "ownership": "Created in this repository; substituted for APU media pending permission",
-    "license": "Project-owned asset; reuse requires project-owner permission",
-    "licenseUrl": "https://github.com/Tanjim-Noor/MoodBoard/blob/main/README.md",
-    "attribution": "MoodBoard illustration",
+    "sourceFile": "assets/source/university-v2-2/acca-accelerate.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/acca-accelerate-programme-2026-briefing-2/",
+    "creator": "Asia Pacific University (APU) and ACCA",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/acca-accelerate-programme-2026-briefing-2/",
+    "attribution": "Source: Asia Pacific University (APU) and ACCA via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
-      "reused as a rights-safe editorial treatment",
-      "responsive derivatives generated locally"
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
     ],
-    "crop": "central motif retained",
+    "crop": "full source image retained inside responsive 4:3 derivatives",
     "focalPoint": {
       "x": 50,
       "y": 50
     },
-    "alt": "Lavender career-path card with a rising coral route",
-    "caption": "A MoodBoard illustration of a professional pathway.",
-    "width": 1200,
-    "height": 900,
+    "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+    "caption": "The official ACCA Accelerate Programme 2026 briefing poster.",
+    "width": 905,
+    "height": 547,
     "derivatives": {
-      "webp640": "/assets/editorial/plate-career-signals-640.webp",
-      "webp1280": "/assets/editorial/plate-career-signals-1280.webp",
-      "avif640": "/assets/editorial/plate-career-signals-640.avif",
-      "avif1280": "/assets/editorial/plate-career-signals-1280.avif"
+      "webp640": "/assets/editorial/apu-image-acca-640.webp",
+      "webp1280": "/assets/editorial/apu-image-acca-1280.webp",
+      "avif640": "/assets/editorial/apu-image-acca-640.avif",
+      "avif1280": "/assets/editorial/apu-image-acca-1280.avif"
     }
   },
   {
     "id": "apu-image-champions",
-    "roles": [
-      "story-card",
-      "reader-hero"
-    ],
+    "roles": ["story-card", "reader-hero"],
     "storyId": "apu-story-national-ai-champions",
-    "sourceFile": "assets/source/science-watch.svg",
-    "sourcePageUrl": "https://github.com/Tanjim-Noor/MoodBoard",
-    "creator": "MoodBoard project",
-    "sourceType": "original-generated",
-    "ownership": "Created in this repository; substituted for APU media pending permission",
-    "license": "Project-owned asset; reuse requires project-owner permission",
-    "licenseUrl": "https://github.com/Tanjim-Noor/MoodBoard/blob/main/README.md",
-    "attribution": "MoodBoard illustration",
+    "sourceFile": "assets/source/university-v2-2/national-ai-champions.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-students-crowned-champions-at-national-ai-competition-2026/",
+    "creator": "Asia Pacific University (APU)",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-students-crowned-champions-at-national-ai-competition-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
-      "reused as a rights-safe editorial treatment",
-      "responsive derivatives generated locally"
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
     ],
-    "crop": "central motif retained",
+    "crop": "full source image retained inside responsive 4:3 derivatives",
     "focalPoint": {
       "x": 50,
       "y": 50
     },
-    "alt": "Golden star with connected orbital paths on a deep blue field",
-    "caption": "A MoodBoard illustration marking a student technology achievement.",
-    "width": 1200,
-    "height": 900,
+    "alt": "Blue congratulatory graphic showing four APU student champions holding medals and awards beside National AI Competition 2026 Engineering Category B signage",
+    "caption": "APU's four National AI Competition 2026 Engineering Category B champions.",
+    "width": 905,
+    "height": 548,
     "derivatives": {
-      "webp640": "/assets/editorial/plate-science-watch-640.webp",
-      "webp1280": "/assets/editorial/plate-science-watch-1280.webp",
-      "avif640": "/assets/editorial/plate-science-watch-640.avif",
-      "avif1280": "/assets/editorial/plate-science-watch-1280.avif"
+      "webp640": "/assets/editorial/apu-image-champions-640.webp",
+      "webp1280": "/assets/editorial/apu-image-champions-1280.webp",
+      "avif640": "/assets/editorial/apu-image-champions-640.avif",
+      "avif1280": "/assets/editorial/apu-image-champions-1280.avif"
     }
   },
   {
     "id": "apu-image-partnership",
-    "roles": [
-      "story-card",
-      "reader-hero"
-    ],
+    "roles": ["story-card", "reader-hero"],
     "storyId": "apu-story-jet-partnership",
-    "sourceFile": "assets/source/economy-enterprise.svg",
-    "sourcePageUrl": "https://github.com/Tanjim-Noor/MoodBoard",
-    "creator": "MoodBoard project",
-    "sourceType": "original-generated",
-    "ownership": "Created in this repository; substituted for APU media pending permission",
-    "license": "Project-owned asset; reuse requires project-owner permission",
-    "licenseUrl": "https://github.com/Tanjim-Noor/MoodBoard/blob/main/README.md",
-    "attribution": "MoodBoard illustration",
+    "sourceFile": "assets/source/university-v2-2/apu-jet-partnership.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/",
+    "creator": "Asia Pacific University (APU)",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
-      "reused as a rights-safe editorial treatment",
-      "responsive derivatives generated locally"
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
     ],
-    "crop": "central motif retained",
+    "crop": "full source image retained inside responsive 4:3 derivatives",
     "focalPoint": {
       "x": 50,
       "y": 50
     },
-    "alt": "Folded blue field with connected bars and a bright yellow circle",
-    "caption": "A MoodBoard illustration of an industry partnership.",
-    "width": 1200,
-    "height": 900,
+    "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+    "caption": "Representatives mark the APU and JET Engineering Solutions memorandum signing.",
+    "width": 905,
+    "height": 547,
     "derivatives": {
-      "webp640": "/assets/editorial/plate-economy-enterprise-640.webp",
-      "webp1280": "/assets/editorial/plate-economy-enterprise-1280.webp",
-      "avif640": "/assets/editorial/plate-economy-enterprise-640.avif",
-      "avif1280": "/assets/editorial/plate-economy-enterprise-1280.avif"
+      "webp640": "/assets/editorial/apu-image-partnership-640.webp",
+      "webp1280": "/assets/editorial/apu-image-partnership-1280.webp",
+      "avif640": "/assets/editorial/apu-image-partnership-640.avif",
+      "avif1280": "/assets/editorial/apu-image-partnership-1280.avif"
     }
   },
   {
     "id": "apu-image-muba",
-    "roles": [
-      "story-card",
-      "reader-hero"
-    ],
+    "roles": ["story-card", "reader-hero"],
     "storyId": "apu-story-muba-hackathon",
-    "sourceFile": "assets/source/learning-systems.svg",
-    "sourcePageUrl": "https://github.com/Tanjim-Noor/MoodBoard",
-    "creator": "MoodBoard project",
-    "sourceType": "original-generated",
-    "ownership": "Created in this repository; substituted for APU media pending permission",
-    "license": "Project-owned asset; reuse requires project-owner permission",
-    "licenseUrl": "https://github.com/Tanjim-Noor/MoodBoard/blob/main/README.md",
-    "attribution": "MoodBoard illustration",
+    "sourceFile": "assets/source/university-v2-2/muba-hackathon.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/muba-blockchain-hackathon-2026-%f0%9f%8c%90/",
+    "creator": "MUBA and Asia Pacific University (APU)",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/muba-blockchain-hackathon-2026-%f0%9f%8c%90/",
+    "attribution": "Source: MUBA and Asia Pacific University (APU) via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
-      "reused as a rights-safe editorial treatment",
-      "responsive derivatives generated locally"
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
     ],
-    "crop": "central motif retained",
+    "crop": "full source image retained inside responsive 4:3 derivatives",
     "focalPoint": {
       "x": 50,
       "y": 50
     },
-    "alt": "Green connected steps beneath an institutional roofline",
-    "caption": "A MoodBoard illustration of a collaborative learning challenge.",
-    "width": 1200,
-    "height": 900,
+    "alt": "Green MUBA Blockchain Hackathon poster listing an online event from 26 August to 6 September, a finalist pitch at APU, a prize pool up to USD 7,000, and a registration QR code",
+    "caption": "The official MUBA Blockchain Hackathon 2026 poster.",
+    "width": 905,
+    "height": 547,
     "derivatives": {
-      "webp640": "/assets/editorial/plate-learning-systems-640.webp",
-      "webp1280": "/assets/editorial/plate-learning-systems-1280.webp",
-      "avif640": "/assets/editorial/plate-learning-systems-640.avif",
-      "avif1280": "/assets/editorial/plate-learning-systems-1280.avif"
+      "webp640": "/assets/editorial/apu-image-muba-640.webp",
+      "webp1280": "/assets/editorial/apu-image-muba-1280.webp",
+      "avif640": "/assets/editorial/apu-image-muba-640.avif",
+      "avif1280": "/assets/editorial/apu-image-muba-1280.avif"
     }
   },
   {
     "id": "apu-image-tedx",
-    "roles": [
-      "story-card",
-      "reader-hero"
-    ],
+    "roles": ["story-card", "reader-hero"],
     "storyId": "apu-story-tedx-room-to-breathe",
-    "sourceFile": "assets/source/culture-design.svg",
-    "sourcePageUrl": "https://github.com/Tanjim-Noor/MoodBoard",
-    "creator": "MoodBoard project",
-    "sourceType": "original-generated",
-    "ownership": "Created in this repository; substituted for APU media pending permission",
-    "license": "Project-owned asset; reuse requires project-owner permission",
-    "licenseUrl": "https://github.com/Tanjim-Noor/MoodBoard/blob/main/README.md",
-    "attribution": "MoodBoard illustration",
+    "sourceFile": "assets/source/university-v2-2/tedx-room-to-breathe.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/room-to-breathe-tedxasia-pacific-u-2026/",
+    "creator": "TEDxAsia Pacific U",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/room-to-breathe-tedxasia-pacific-u-2026/",
+    "attribution": "Source: TEDxAsia Pacific U via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
-      "reused as a rights-safe editorial treatment",
-      "responsive derivatives generated locally"
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
     ],
-    "crop": "central motif retained",
+    "crop": "full source image retained inside responsive 4:3 derivatives",
     "focalPoint": {
       "x": 50,
       "y": 50
     },
-    "alt": "Coral rectangle, blue circle, and yellow triangle arranged like an event poster",
-    "caption": "A MoodBoard illustration for a campus culture event.",
-    "width": 1200,
-    "height": 900,
+    "alt": "Black-and-red TEDxAsia Pacific U Room to Breathe poster with portraits of 12 speakers, event details for 1 August 2026, and a registration QR code",
+    "caption": "The official TEDxAsia Pacific U Room to Breathe event poster.",
+    "width": 905,
+    "height": 547,
     "derivatives": {
-      "webp640": "/assets/editorial/plate-culture-design-640.webp",
-      "webp1280": "/assets/editorial/plate-culture-design-1280.webp",
-      "avif640": "/assets/editorial/plate-culture-design-640.avif",
-      "avif1280": "/assets/editorial/plate-culture-design-1280.avif"
+      "webp640": "/assets/editorial/apu-image-tedx-640.webp",
+      "webp1280": "/assets/editorial/apu-image-tedx-1280.webp",
+      "avif640": "/assets/editorial/apu-image-tedx-640.avif",
+      "avif1280": "/assets/editorial/apu-image-tedx-1280.avif"
     }
   }
 ]

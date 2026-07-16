@@ -44,6 +44,8 @@ export default defineConfig({
         navigateFallbackAllowlist: [
           /^\/$/,
           /^\/story\//,
+          /^\/campus$/,
+          /^\/campus\/story\//,
           /^\/reference\/v2-1$/,
           /^\/reference\/v2-1\/story\//,
           /^\/topics$/,

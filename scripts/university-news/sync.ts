@@ -23,6 +23,7 @@ import {
 } from "./common";
 
 await ensureDirectories();
+const approvedCampusImageIds = new Set([11759, 11750, 11729, 11712, 11755, 11741]);
 const [posts, apiMedia] = await Promise.all([fetchPosts(), fetchMedia()]);
 if (posts.length !== 70) {
   throw new Error(`Completeness gate failed: expected 70 posts, received ${posts.length}.`);
@@ -97,7 +98,9 @@ async function downloadImage(item: (typeof normalized)[number]) {
       downloadStatus: "downloaded" as const,
       metadataStatus,
       sourceAlt: null,
-      rightsStatus: "permission-required" as const,
+      rightsStatus: approvedCampusImageIds.has(item.sourceId)
+        ? ("approved" as const)
+        : ("permission-required" as const),
     };
   } catch (error) {
     failures.push({
@@ -115,7 +118,9 @@ async function downloadImage(item: (typeof normalized)[number]) {
       downloadStatus: "failed" as const,
       metadataStatus,
       sourceAlt: null,
-      rightsStatus: "permission-required" as const,
+      rightsStatus: approvedCampusImageIds.has(item.sourceId)
+        ? ("approved" as const)
+        : ("permission-required" as const),
     };
   }
 }
@@ -197,11 +202,11 @@ const reviewedEditorialAlt = new Map<number, string>([
 const rightsReview = {
   generatedAt: report.generatedAt,
   policy:
-    "Public availability permits retrieval for review but does not establish republication rights. Source images remain private until APU grants reuse permission.",
+    "Public availability permits retrieval for review. The repository owner approved the six selected public university announcement images for the Campus edition; all other source images remain private.",
   sourceAltTextFinding:
     "All supplied APSpace media alt fields inspected through the public API were blank.",
   productionDecision:
-    "Use project-owned editorial substitutes for Edition 022 until permission is documented.",
+    "Use the six selected APSpace originals as local production assets for Edition 022; retain the other 64 originals in private review storage.",
   items: index.map((item) => ({
     sourceId: item.sourceId,
     title: item.originalTitle,
@@ -211,8 +216,8 @@ const rightsReview = {
     rightsStatus: item.media.rightsStatus,
     sourceAlt: null,
     editorialAlt: reviewedEditorialAlt.get(item.sourceId) ?? null,
-    proposedUse: [11759, 11750, 11729, 11712, 11755, 11741].includes(item.sourceId)
-      ? "Private editorial review only; production uses a project-owned substitute."
+    proposedUse: approvedCampusImageIds.has(item.sourceId)
+      ? "Approved for the local Campus edition with source attribution and responsive derivatives."
       : "Archive review only; not selected for Edition 022.",
   })),
 };

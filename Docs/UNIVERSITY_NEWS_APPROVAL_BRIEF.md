@@ -2,13 +2,13 @@
 
 Prepared: 16 July 2026 (Asia/Kuala Lumpur)
 
-Status: local implementation complete; public release and APU media promotion remain blocked pending explicit approval and reuse permission.
+Status: local implementation complete; public release remains blocked pending visual acceptance and explicit publication approval.
 
 ## Decision summary
 
-Edition 022 is a finite Campus folio built from the complete public APSpace university-news dataset. The production pointer is activated locally because the user explicitly approved the V2.2 execution plan. No deployment was performed. All copied source bodies and downloaded APU originals remain outside Git, while the tracked edition contains only original MoodBoard synthesis, safe metadata, hashes, facts, and links.
+Edition 022 is a finite Campus folio built from the complete public APSpace university-news dataset. It is isolated at `/campus` and `/campus/story/:slug`; the production pointer and existing root Edition 021 remain unchanged. No deployment was performed. All copied source bodies and unselected APU originals remain outside Git, while the tracked edition contains original MoodBoard synthesis, safe metadata, hashes, facts, links, and the six approved showcase images.
 
-The deployable build uses seven existing project-owned editorial illustrations. APU posters and photographs are available only in the ignored private review export until APU confirms reuse permission.
+The repository owner explicitly authorized the six selected public university announcement images for this Campus edition. Those local originals generate seven image roles because the APU-JET signing photograph also supplies the topic cover. The remaining 64 extracted originals stay in the ignored private review export.
 
 ## Repository and API discoveries
 
@@ -52,6 +52,8 @@ content/university-news/               # safe tracked projection
   extraction-report.json
   rights-review.json
 
+assets/source/university-v2-2/         # six approved showcase originals
+
 content/snapshots/2026-07-16-university-v2-2/
   folio/                               # six-story Edition 022 package
   stories.json, topics.json, sources.json, editions.json
@@ -71,40 +73,28 @@ content/snapshots/2026-07-16-university-v2-2/
 | Supporting opportunity | 11755 | A free, fully online inter-university hackathon with dates, finalist stage, and advertised prize pool. |
 | Supporting culture | 11741 | A licensed independently organised TEDx event with 12 speakers, venue, full-day timing, and ticket entry price. |
 
-The edition uses original MoodBoard prose and preserves exact announced facts. Unknown capacity, deadlines, prerequisites, team rules, technical metrics, timetables, and ticket tiers remain explicit uncertainties or visible “Not provided in the announcement” values.
+The edition uses original MoodBoard prose and preserves exact announced facts. Unknown capacity, deadlines, prerequisites, team rules, technical metrics, timetables, and ticket tiers remain explicit uncertainties or visible "Not provided in the announcement" values.
 
 ## Image and rights decision
 
-The APU source-image status for all 70 items is `permission-required`. Public accessibility is treated as access for review, not republication permission.
+The six selected source-image records are `approved` for this edition following the repository owner's explicit authorization. The other 64 records remain `permission-required`; public accessibility alone is not treated as blanket republication permission.
 
-Edition 022 therefore uses project-owned substitutes:
+Edition 022 uses these locally promoted originals:
 
-- topic cover: `assets/source/ai-everyday.svg`;
-- Prompt to Pipeline: `assets/source/reference-v2-1/technology-agent-workflow.png`;
-- ACCA: `assets/source/career-signals.svg`;
-- AI champions: `assets/source/science-watch.svg`;
-- APU–JET: `assets/source/economy-enterprise.svg`;
-- MUBA: `assets/source/learning-systems.svg`;
-- TEDx: `assets/source/culture-design.svg`.
+- topic cover and partnership story: `assets/source/university-v2-2/apu-jet-partnership.png`;
+- Prompt to Pipeline: `assets/source/university-v2-2/prompt-to-pipeline.jpg`;
+- ACCA: `assets/source/university-v2-2/acca-accelerate.jpg`;
+- AI champions: `assets/source/university-v2-2/national-ai-champions.jpg`;
+- MUBA: `assets/source/university-v2-2/muba-hackathon.png`;
+- TEDx: `assets/source/university-v2-2/tedx-room-to-breathe.png`.
 
-Each caption identifies the treatment as a MoodBoard illustration. No production image hotlinks APSpace. If APU grants permission later, promotion must include creator/source, permission evidence, portrait consent where relevant, factual editorial alt text, local originals, and regenerated AVIF/WebP derivatives.
+No production image hotlinks APSpace. Factual editorial alt text, creator/source attribution, original source links, local files, checksums, and generated AVIF/WebP derivatives are recorded. Poster derivatives preserve the full source composition; the topic-cover role uses an attention crop from the APU-JET signing photograph.
 
 ## Implementation surface
 
-Exact source/config files changed or added:
+The implementation touches the extraction/build scripts and schemas; the additive university snapshot and safe index; route/repository selection; independent local scroll state; the responsive image pipeline; tests; documentation; six local source images; and generated AVIF/WebP derivatives. The key production routes are `/campus` and `/campus/story/:slug`.
 
-- `.gitignore`, `package.json`, `tsconfig.node.json`, and `vite.config.ts`;
-- `scripts/clean-dist.ts`, `scripts/validate-content.ts`, and all five files in `scripts/university-news/`;
-- `src/App.tsx`;
-- `src/content/data.ts`, `src/content/folio-repository.ts`, `src/content/reference-data.ts`, `src/content/reference-schema.ts`, `src/content/schema.ts`, `src/content/university-data.ts`, and `src/content/university-news-schema.ts`;
-- `src/pages/MosaicPage.tsx`, `src/pages/ReaderPage.tsx`, `src/pages/ReferenceMosaicPage.tsx`, `src/pages/ReferenceReaderPage.tsx`, `src/pages/SavedPage.tsx`, and `src/pages/TopicsPage.tsx`;
-- `src/styles/reference-v2-1.css`;
-- `tests/e2e/moodboard.spec.ts`, `tests/unit/content.test.ts`, and `tests/unit/university-news.test.ts`;
-- `content/current.json`, the three reports in `content/university-news/`, and the generated `content/snapshots/2026-07-16-university-v2-2/` tree;
-- `README.md`, `AGENTS.md`, `Docs/PROTOTYPE_VALIDATION_REPORT.md`, and this approval brief;
-- review evidence under `artifacts/v2-2-university/final/` and `artifacts/v2-2-university/reference-check/`.
-
-Protected `content/reference-v2-1/`, the base snapshots, protected V2.1 routes, and accepted `artifacts/v2-1-parity/final/` captures were not edited or overwritten.
+Protected `content/reference-v2-1/`, the base snapshots, root `content/snapshots/2026-07-16-v2-1`, protected V2.1 routes, and accepted `artifacts/v2-1-parity/final/` captures were not edited or overwritten.
 
 ## Visual review candidates
 
@@ -115,8 +105,8 @@ Automated visual QA confirms zero horizontal overflow. Human acceptance of these
 ## Release concerns and gates
 
 - **Copyright and content:** full APSpace bodies stay private; public output remains original synthesis with links.
-- **Image rights:** APU poster and photography reuse permission is unresolved.
-- **Portraits:** any future use of identifiable people requires permission and appropriate context.
+- **Image rights:** authorization applies only to the six selected public announcement images; the other 64 remain private and unresolved.
+- **Portraits:** selected photographs remain in their original announcement context with factual captions and alt text.
 - **Trademark:** APU, ACCA, Google Cloud, TEDx, MUBA, and partner marks must not imply endorsement of MoodBoard.
 - **Event drift:** availability, speakers, price, venue, and registration can change after extraction; official links remain authoritative.
 - **Privacy:** no cookies, tokens, authenticated profiles, or student-personal data may enter Git or deployment artifacts.

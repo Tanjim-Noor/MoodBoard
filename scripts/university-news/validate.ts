@@ -45,8 +45,12 @@ const gates: Array<[string, boolean]> = [
   ["report records expected count", report.postCount === 70 && report.normalizedCount === 70],
   ["no extraction failures", report.failures.length === 0],
   [
-    "all source media remain permission-required",
-    index.every((item) => item.media.rightsStatus === "permission-required"),
+    "exactly six Campus images are approved",
+    index.filter((item) => item.media.rightsStatus === "approved").length === 6,
+  ],
+  [
+    "all unselected source media remain permission-required",
+    index.filter((item) => item.media.rightsStatus === "permission-required").length === 64,
   ],
 ];
 

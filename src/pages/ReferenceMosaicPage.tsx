@@ -31,9 +31,9 @@ const storyPath = (routeBase: string, slug: string) =>
   routeBase ? `${routeBase}/story/${slug}` : `/story/${slug}`;
 
 function saveMosaicPosition(routeBase: string) {
-  updatePreferences(
-    routeBase ? { referenceMosaicScroll: window.scrollY } : { mosaicScroll: window.scrollY },
-  );
+  if (routeBase === "/campus") updatePreferences({ campusMosaicScroll: window.scrollY });
+  else if (routeBase) updatePreferences({ referenceMosaicScroll: window.scrollY });
+  else updatePreferences({ mosaicScroll: window.scrollY });
 }
 
 function ReferenceStoryCard({
@@ -179,20 +179,31 @@ export function ReferenceMosaicPage({
   const supportingStories = edition.supportingStoryIds.map((id) => maps.storyById.get(id)!);
   const cover = maps.imageById.get(topic.heroImageId!)!;
   const homePath = routeBase || "/";
-  const categoryLinks = [{ label: edition.section, to: homePath }, ...secondaryCategoryLinks];
-  const isProduction = routeBase === "";
+  const categoryLinks = [
+    { label: edition.section, to: homePath },
+    ...(routeBase === "/campus" ? [{ label: "For You", to: "/" }] : []),
+    ...secondaryCategoryLinks,
+  ];
+  const isCampus = routeBase === "/campus";
+  const isProduction = routeBase === "" || isCampus;
 
   useEffect(() => {
-    document.title = isProduction
-      ? "MoodBoard Editorial Folio"
-      : "MoodBoard V2.1 Reference Edition";
+    document.title = isCampus
+      ? "Campus · MoodBoard"
+      : isProduction
+        ? "MoodBoard Editorial Folio"
+        : "MoodBoard V2.1 Reference Edition";
     const preferences = getPreferences();
-    const saved = isProduction ? preferences.mosaicScroll : preferences.referenceMosaicScroll;
+    const saved = isCampus
+      ? preferences.campusMosaicScroll
+      : isProduction
+        ? preferences.mosaicScroll
+        : preferences.referenceMosaicScroll;
     if (saved) requestAnimationFrame(() => window.scrollTo({ top: saved }));
     return () => {
       document.title = "MoodBoard";
     };
-  }, [isProduction]);
+  }, [isCampus, isProduction]);
 
   return (
     <div className="v21-shell">

@@ -236,7 +236,7 @@ if (universityIndex.length !== 70) {
   );
 }
 
-const universityBase = `${base}/folio`;
+const universityBase = "content/snapshots/2026-07-16-university-v2-2/folio";
 const universityEdition = referenceEditionSchema.parse(
   await readJson(`${universityBase}/edition.json`),
 );

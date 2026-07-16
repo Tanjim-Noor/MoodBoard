@@ -12,6 +12,7 @@ const preferencesSchema = z.object({
   textScale: z.enum(["default", "large"]),
   reduceMotion: z.boolean(),
   mosaicScroll: z.number().nonnegative(),
+  campusMosaicScroll: z.number().nonnegative(),
   referenceMosaicScroll: z.number().nonnegative(),
 });
 
@@ -25,6 +26,7 @@ const defaults: Preferences = {
   textScale: "default",
   reduceMotion: false,
   mosaicScroll: 0,
+  campusMosaicScroll: 0,
   referenceMosaicScroll: 0,
 };
 

@@ -8,9 +8,10 @@ const legacyStoryUrl = `/story/${legacyStorySlug}`;
 const referenceStorySlug = "microsoft-small-model-agents-everyday-tasks";
 const referenceStoryHeadline = "Microsoft builds small AI agents for everyday computer tasks";
 const referenceStoryUrl = `/reference/v2-1/story/${referenceStorySlug}`;
-const productionStorySlug = "prompt-to-pipeline-agentic-data-science-google-cloud";
-const productionStoryHeadline = "Build an agentic data workflow with Google Cloud";
-const productionStoryUrl = `/story/${productionStorySlug}`;
+const rootStoryUrl = `/story/${referenceStorySlug}`;
+const campusStorySlug = "prompt-to-pipeline-agentic-data-science-google-cloud";
+const campusStoryHeadline = "Build an agentic data workflow with Google Cloud";
+const campusStoryUrl = `/campus/story/${campusStorySlug}`;
 
 async function settleLocalImages(page: Page) {
   for (const image of await page.locator("img").all()) {
@@ -51,29 +52,50 @@ test("V2.1 protected Mosaic and Reader preserve finite navigation and saved stat
   await expect(page.getByRole("heading", { name: referenceStoryHeadline })).toBeVisible();
 });
 
-test("Production Mosaic is the finite university Edition 022", async ({ page }) => {
+test("Root remains the finite V2.1 production edition", async ({ page }) => {
   await page.goto("/");
+  await expect(page.getByRole("heading", { name: "AI & The Future of Work" })).toBeVisible();
+  await expect(page.locator(".v21-primary-grid article")).toHaveCount(4);
+  await expect(page.locator(".v21-support-grid article")).toHaveCount(2);
+  await expect(page.getByRole("heading", { name: "End of today’s edition" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "APU Opportunities & Innovation" })).toHaveCount(
+    0,
+  );
+});
+
+test("Campus is the separate university Edition 022 with original local media", async ({
+  page,
+}) => {
+  await page.goto("/campus");
   await expect(page.getByRole("heading", { name: "APU Opportunities & Innovation" })).toBeVisible();
   await expect(page.locator(".v21-primary-grid article")).toHaveCount(4);
   await expect(page.locator(".v21-support-grid article")).toHaveCount(2);
-  await expect(page.getByRole("heading", { name: "End of campus edition 022" })).toBeVisible();
+  await settleLocalImages(page);
+  const imageSources = await page
+    .locator(".v21-mosaic img")
+    .evaluateAll((images) => images.map((image) => (image as HTMLImageElement).currentSrc));
+  expect(imageSources).toHaveLength(7);
+  expect(imageSources.every((source) => source.includes("/assets/editorial/apu-image-"))).toBe(
+    true,
+  );
 });
 
 test("Reader, source, save, share, scroll restoration, persistence, and offline flow", async ({
   context,
   page,
 }) => {
-  await page.goto("/");
-  const firstStory = page.getByRole("link", { name: productionStoryHeadline });
+  await page.goto("/campus");
+  const firstStory = page.getByRole("link", { name: campusStoryHeadline });
   await firstStory.scrollIntoViewIfNeeded();
 
   await firstStory.click();
   const clickPosition = await page.evaluate(
     () =>
-      JSON.parse(localStorage.getItem("moodboard:preferences:v1") ?? "{}").mosaicScroll as number,
+      JSON.parse(localStorage.getItem("moodboard:preferences:v1") ?? "{}")
+        .campusMosaicScroll as number,
   );
-  await expect(page).toHaveURL(new RegExp(`${productionStorySlug}$`));
-  await expect(page.getByRole("heading", { name: productionStoryHeadline })).toBeVisible();
+  await expect(page).toHaveURL(new RegExp(`/campus/story/${campusStorySlug}$`));
+  await expect(page.getByRole("heading", { name: campusStoryHeadline })).toBeVisible();
   await expect(page.locator(".v21-bottom-nav")).toHaveCount(0);
 
   await page.getByRole("button", { name: "Save story" }).click();
@@ -94,22 +116,22 @@ test("Reader, source, save, share, scroll restoration, persistence, and offline 
   await expect(source).toHaveAttribute("target", "_blank");
   await expect(source).toHaveAttribute("rel", /noopener/);
   await page.getByRole("button", { name: "Back to Mosaic" }).click();
-  await expect(page).toHaveURL(/\/$/);
+  await expect(page).toHaveURL(/\/campus$/);
   await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(clickPosition);
 
   await page.goto("/saved");
-  await expect(page.getByRole("heading", { name: productionStoryHeadline })).toBeVisible();
+  await expect(page.getByRole("heading", { name: campusStoryHeadline })).toBeVisible();
   await page.reload();
-  await expect(page.getByRole("heading", { name: productionStoryHeadline })).toBeVisible();
+  await expect(page.getByRole("heading", { name: campusStoryHeadline })).toBeVisible();
 
-  await page.goto(productionStoryUrl);
+  await page.goto(campusStoryUrl);
   await page.waitForLoadState("networkidle");
   await context.setOffline(true);
   try {
     await page.reload();
-    await expect(page.getByRole("heading", { name: productionStoryHeadline })).toBeVisible();
+    await expect(page.getByRole("heading", { name: campusStoryHeadline })).toBeVisible();
     await page.goto("/saved");
-    await expect(page.getByRole("heading", { name: productionStoryHeadline })).toBeVisible();
+    await expect(page.getByRole("heading", { name: campusStoryHeadline })).toBeVisible();
   } finally {
     await context.setOffline(false);
   }
@@ -131,7 +153,7 @@ test("Topics and local profile settings", async ({ page }) => {
   await expect(page.locator("html")).toHaveAttribute("data-reduce-motion", "true");
 
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "APU Opportunities & Innovation" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "AI & The Future of Work" })).toBeVisible();
 });
 
 test("all six university cards route to event and non-event Readers", async ({ page }) => {
@@ -143,16 +165,16 @@ test("all six university cards route to event and non-event Readers", async ({ p
     "muba-blockchain-hackathon-2026",
     "tedx-asia-pacific-u-room-to-breathe-2026",
   ];
-  await page.goto("/");
+  await page.goto("/campus");
   await expect(page.locator(".v21-primary-grid article, .v21-support-grid article")).toHaveCount(6);
   for (const slug of routes) {
-    await page.goto(`/story/${slug}`);
+    await page.goto(`/campus/story/${slug}`);
     await expect(page.locator("h1")).toBeVisible();
     await expect(page.getByRole("heading", { name: "Read the record yourself." })).toBeVisible();
   }
-  await page.goto("/story/apu-jet-engineering-smart-partnership-seed-grant");
+  await page.goto("/campus/story/apu-jet-engineering-smart-partnership-seed-grant");
   await expect(page.locator(".v21-reader-event")).toHaveCount(0);
-  await page.goto("/story/muba-blockchain-hackathon-2026");
+  await page.goto("/campus/story/muba-blockchain-hackathon-2026");
   await expect(page.getByText("Not provided in the announcement").first()).toBeVisible();
 });
 
@@ -180,7 +202,9 @@ test("keyboard focus, large text, and narrow reflow", async ({ page }) => {
 
 const axeRoutes = [
   "/",
-  productionStoryUrl,
+  rootStoryUrl,
+  "/campus",
+  campusStoryUrl,
   legacyStoryUrl,
   "/topics",
   "/saved",
@@ -284,7 +308,7 @@ for (const viewport of [
 ]) {
   test(`@visual responsive folio ${viewport.width}x${viewport.height}`, async ({ page }) => {
     await page.setViewportSize(viewport);
-    await page.goto("/");
+    await page.goto("/campus");
     await settleLocalImages(page);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
       viewport.width,
@@ -300,7 +324,7 @@ for (const viewport of [
       style: cleanFullPageCapture,
     });
 
-    await page.goto(productionStoryUrl);
+    await page.goto(campusStoryUrl);
     await settleLocalImages(page);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
       viewport.width,

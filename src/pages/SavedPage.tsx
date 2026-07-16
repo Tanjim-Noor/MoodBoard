@@ -48,7 +48,9 @@ export function SavedPage() {
                 ? (universityMaps.imageById.get(story.presentation.storyCardAssetId) ??
                   referenceImageById.get(story.presentation.storyCardAssetId)!)
                 : assetByTopicId.get(topic!.id)!;
-              const storyUrl = `/story/${story.slug}`;
+              const storyUrl = universityMaps.storyById.has(story.id)
+                ? `/campus/story/${story.slug}`
+                : `/story/${story.slug}`;
               return (
                 <article className="saved-card" key={story.id}>
                   <EditorialImage asset={asset} className="saved-card__image" />

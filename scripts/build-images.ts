@@ -3,32 +3,32 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
+type ImageAsset = {
+  id: string;
+  sourceFile: string;
+  sourceType?: "licensed-photo" | "original-generated" | "publisher-provided-media";
+  derivativeFit?: "cover" | "contain";
+  derivatives: Record<string, string>;
+};
+
 type AssetManifest = {
   version: number;
   generatedAt: string;
-  assets: Array<{
-    id: string;
-    sourceFile: string;
-    derivatives: Record<string, string>;
-  }>;
-};
-
-type ReferenceAsset = {
-  id: string;
-  sourceFile: string;
-  sourceType: "licensed-photo" | "original-generated";
-  derivatives: Record<string, string>;
+  assets: ImageAsset[];
 };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const manifestPath = path.join(root, "assets/manifest.json");
 const referenceManifestPath = path.join(root, "content/reference-v2-1/images.json");
+const universityManifestPath = path.join(
+  root,
+  "content/snapshots/2026-07-16-university-v2-2/folio/images.json",
+);
 const outputDir = path.join(root, "public/assets/editorial");
 const manifest = JSON.parse(await readFile(manifestPath, "utf8")) as AssetManifest;
-const referenceAssets = JSON.parse(
-  await readFile(referenceManifestPath, "utf8"),
-) as ReferenceAsset[];
-const allAssets = [...manifest.assets, ...referenceAssets];
+const referenceAssets = JSON.parse(await readFile(referenceManifestPath, "utf8")) as ImageAsset[];
+const universityAssets = JSON.parse(await readFile(universityManifestPath, "utf8")) as ImageAsset[];
+const allAssets = [...manifest.assets, ...referenceAssets, ...universityAssets];
 
 await mkdir(outputDir, { recursive: true });
 
@@ -40,10 +40,16 @@ for (const asset of allAssets) {
   ];
 
   for (const size of sizes) {
+    const isPublisherMedia = asset.sourceType === "publisher-provided-media";
+    const shouldContain = isPublisherMedia && asset.derivativeFit !== "cover";
     const pipeline = sharp(source).resize(size.width, size.height, {
-      fit: "cover",
+      fit: shouldContain ? "contain" : "cover",
       position:
-        "sourceType" in asset && asset.sourceType === "licensed-photo" ? "attention" : "centre",
+        asset.sourceType === "licensed-photo" ||
+        (isPublisherMedia && asset.derivativeFit === "cover")
+          ? "attention"
+          : "centre",
+      background: shouldContain ? "#f4efe6" : undefined,
     });
     await pipeline
       .clone()

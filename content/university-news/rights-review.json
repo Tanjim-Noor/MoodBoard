@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-07-16T16:32:48.660Z",
-  "policy": "Public availability permits retrieval for review but does not establish republication rights. Source images remain private until APU grants reuse permission.",
+  "generatedAt": "2026-07-16T17:02:52.602Z",
+  "policy": "Public availability permits retrieval for review. The repository owner approved the six selected public university announcement images for the Campus edition; all other source images remain private.",
   "sourceAltTextFinding": "All supplied APSpace media alt fields inspected through the public API were blank.",
-  "productionDecision": "Use project-owned editorial substitutes for Edition 022 until permission is documented.",
+  "productionDecision": "Use the six selected APSpace originals as local production assets for Edition 022; retain the other 64 originals in private review storage.",
   "items": [
     {
       "sourceId": 11759,
@@ -10,10 +10,10 @@
       "imageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/PTP-AP1.jpg",
       "mediaId": 11760,
       "checksum": "82294740e6be2164dca6a502ed99668e0229de8f23aadf391a98262008c2af74",
-      "rightsStatus": "permission-required",
+      "rightsStatus": "approved",
       "sourceAlt": null,
       "editorialAlt": "Blue-and-white Prompt to Pipeline workshop poster with the date, time, Auditorium 2 location, registration QR code, and speaker Christine Tee holding a microphone.",
-      "proposedUse": "Private editorial review only; production uses a project-owned substitute."
+      "proposedUse": "Approved for the local Campus edition with source attribution and responsive derivatives."
     },
     {
       "sourceId": 11755,
@@ -21,10 +21,10 @@
       "imageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/MUBA-Hack-APSpace-Size-v2.png",
       "mediaId": 11756,
       "checksum": "5c002dbdbc67cf83abc6d15dbff23959de9615990f69c95e416a191ab67640c3",
-      "rightsStatus": "permission-required",
+      "rightsStatus": "approved",
       "sourceAlt": null,
       "editorialAlt": "Green MUBA Blockchain Hackathon poster listing an online event from 26 August to 6 September, a finalist pitch at APU, a prize pool up to USD 7,000, and a registration QR code.",
-      "proposedUse": "Private editorial review only; production uses a project-owned substitute."
+      "proposedUse": "Approved for the local Campus edition with source attribution and responsive derivatives."
     },
     {
       "sourceId": 11750,
@@ -32,10 +32,10 @@
       "imageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/202601-04-ACCA-Accelerate-Talk-2026Jul_905x547-APSpace.jpg",
       "mediaId": 11751,
       "checksum": "5c52c64d2b37526b3d18d5d5758aea4adbb692417a6d3e77dee0f76bb5a3b328",
-      "rightsStatus": "permission-required",
+      "rightsStatus": "approved",
       "sourceAlt": null,
       "editorialAlt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn.",
-      "proposedUse": "Private editorial review only; production uses a project-owned substitute."
+      "proposedUse": "Approved for the local Campus edition with source attribution and responsive derivatives."
     },
     {
       "sourceId": 11747,
@@ -65,10 +65,10 @@
       "imageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/APSPACE-905-x-547-px_RAFA-ISLAM-DIBA.png",
       "mediaId": 11742,
       "checksum": "8d50739907e1727506b4382d1e7a56014f68f492b192c3eeb1ae36198b4dc96f",
-      "rightsStatus": "permission-required",
+      "rightsStatus": "approved",
       "sourceAlt": null,
       "editorialAlt": "Black-and-red TEDxAsia Pacific U Room to Breathe poster with portraits of 12 speakers, event details for 1 August 2026, and a registration QR code.",
-      "proposedUse": "Private editorial review only; production uses a project-owned substitute."
+      "proposedUse": "Approved for the local Campus edition with source attribution and responsive derivatives."
     },
     {
       "sourceId": 11729,
@@ -76,10 +76,10 @@
       "imageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/260622-National-AI-Competition-2026-905x547-APSpace.jpg",
       "mediaId": 11730,
       "checksum": "c8081fd4fbf4ae33008b6d37a2b376831ceca4811274c7d793cfdd668ca0ada3",
-      "rightsStatus": "permission-required",
+      "rightsStatus": "approved",
       "sourceAlt": null,
       "editorialAlt": "Blue congratulatory graphic showing four APU student champions holding medals and awards beside National AI Competition 2026 Engineering Category B signage.",
-      "proposedUse": "Private editorial review only; production uses a project-owned substitute."
+      "proposedUse": "Approved for the local Campus edition with source attribution and responsive derivatives."
     },
     {
       "sourceId": 11718,
@@ -98,10 +98,10 @@
       "imageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/APU_JET_01.png",
       "mediaId": 11713,
       "checksum": "7caca02fb3c035c4041fb10baa1940ba6a9efdb134bc4bb91d08f70e57baeb01",
-      "rightsStatus": "permission-required",
+      "rightsStatus": "approved",
       "sourceAlt": null,
       "editorialAlt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders.",
-      "proposedUse": "Private editorial review only; production uses a project-owned substitute."
+      "proposedUse": "Approved for the local Campus edition with source attribution and responsive derivatives."
     },
     {
       "sourceId": 11706,

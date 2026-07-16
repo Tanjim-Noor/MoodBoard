@@ -138,7 +138,7 @@ export function ReferenceReaderPage({
   }, []);
 
   const homePath = routeBase || "/";
-  const isProduction = routeBase === "";
+  const isProduction = routeBase === "" || routeBase === "/campus";
 
   if (!story) return <ReferenceReaderNotFound homePath={homePath} isProduction={isProduction} />;
 

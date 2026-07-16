@@ -41,12 +41,19 @@ function RouteFallback() {
 
 function ProductionStoryPage() {
   const { slug = "" } = useParams();
-  return universityStoryBySlug.has(slug) ? (
-    <ReferenceReaderPage routeBase="" repository={universityRepository} />
-  ) : referenceStoryBySlug.has(slug) ? (
+  return referenceStoryBySlug.has(slug) ? (
     <ReferenceReaderPage routeBase="" repository={referenceRepository} />
   ) : (
     <LegacyReaderPage />
+  );
+}
+
+function CampusStoryPage() {
+  const { slug = "" } = useParams();
+  return universityStoryBySlug.has(slug) ? (
+    <ReferenceReaderPage routeBase="/campus" repository={universityRepository} />
+  ) : (
+    <NotFoundPage />
   );
 }
 
@@ -58,11 +65,13 @@ export function App() {
       <PwaStatus />
       <Suspense fallback={<RouteFallback />}>
         <Routes>
-          <Route
-            path="/"
-            element={<ReferenceMosaicPage routeBase="" repository={universityRepository} />}
-          />
+          <Route path="/" element={<ReferenceMosaicPage routeBase="" />} />
           <Route path="/story/:slug" element={<ProductionStoryPage />} />
+          <Route
+            path="/campus"
+            element={<ReferenceMosaicPage routeBase="/campus" repository={universityRepository} />}
+          />
+          <Route path="/campus/story/:slug" element={<CampusStoryPage />} />
           <Route path="/reference/v2-1" element={<ReferenceMosaicPage />} />
           <Route path="/reference/v2-1/story/:slug" element={<ReferenceReaderPage />} />
           <Route path="/topics" element={<TopicsPage />} />

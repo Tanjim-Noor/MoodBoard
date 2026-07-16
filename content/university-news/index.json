@@ -6,26 +6,17 @@
     "publishedAt": "2026-07-16T00:23:59.000Z",
     "modifiedAt": "2026-07-16T00:24:22.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/%f0%9f%9a%80-prompt-to-pipeline-building-agentic-data-science-workflows-with-google-cloud/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "technology",
-    "tags": [
-      "workshops",
-      "ai",
-      "events"
-    ],
+    "tags": ["workshops", "ai", "events"],
     "featuredMediaId": 11760,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/PTP-AP1.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11760",
     "changedAfterPublication": true,
     "contentHash": "ef628ad1a7d89c108d2decf2ee1f24b2401421ae9a874c9b49ba3567f86826a2",
     "wordCount": 127,
-    "externalLinks": [
-      "https://youthos.org/event/YZR7IFwwmbOrQgQqZxb2"
-    ],
+    "externalLinks": ["https://youthos.org/event/YZR7IFwwmbOrQgQqZxb2"],
     "media": {
       "localFilename": "11759-11760.jpg",
       "checksum": "82294740e6be2164dca6a502ed99668e0229de8f23aadf391a98262008c2af74",
@@ -35,7 +26,7 @@
       "downloadStatus": "downloaded",
       "metadataStatus": "api-match",
       "sourceAlt": null,
-      "rightsStatus": "permission-required"
+      "rightsStatus": "approved"
     }
   },
   {
@@ -45,27 +36,17 @@
     "publishedAt": "2026-07-15T18:55:40.000Z",
     "modifiedAt": "2026-07-15T18:55:40.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/muba-blockchain-hackathon-2026-%f0%9f%8c%90/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "competitions",
-    "tags": [
-      "technology",
-      "culture",
-      "academic",
-      "events"
-    ],
+    "tags": ["technology", "culture", "academic", "events"],
     "featuredMediaId": 11756,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/MUBA-Hack-APSpace-Size-v2.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11756",
     "changedAfterPublication": false,
     "contentHash": "022bca731a410f5abcab9fe0232d83de184d693a23d262674dfda201bcd116ab",
     "wordCount": 173,
-    "externalLinks": [
-      "https://mubahack.xyz/"
-    ],
+    "externalLinks": ["https://mubahack.xyz/"],
     "media": {
       "localFilename": "11755-11756.png",
       "checksum": "5c002dbdbc67cf83abc6d15dbff23959de9615990f69c95e416a191ab67640c3",
@@ -75,7 +56,7 @@
       "downloadStatus": "downloaded",
       "metadataStatus": "api-match",
       "sourceAlt": null,
-      "rightsStatus": "permission-required"
+      "rightsStatus": "approved"
     }
   },
   {
@@ -85,16 +66,10 @@
     "publishedAt": "2026-07-15T00:49:50.000Z",
     "modifiedAt": "2026-07-15T00:49:50.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/acca-accelerate-programme-2026-briefing-2/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "careers",
-    "tags": [
-      "academic",
-      "events"
-    ],
+    "tags": ["academic", "events"],
     "featuredMediaId": 11751,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/202601-04-ACCA-Accelerate-Talk-2026Jul_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11751",
@@ -113,7 +88,7 @@
       "downloadStatus": "downloaded",
       "metadataStatus": "api-match",
       "sourceAlt": null,
-      "rightsStatus": "permission-required"
+      "rightsStatus": "approved"
     }
   },
   {
@@ -123,17 +98,10 @@
     "publishedAt": "2026-07-14T23:10:39.000Z",
     "modifiedAt": "2026-07-14T23:10:39.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/power-of-love-crowned-champion-at-alphasights-asia-case-competition-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "careers",
-      "academic"
-    ],
+    "tags": ["competitions", "careers", "academic"],
     "featuredMediaId": 11748,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/260609-AlphaSights-Asia-Case-Competition_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11748",
@@ -162,27 +130,17 @@
     "publishedAt": "2026-07-14T21:57:50.000Z",
     "modifiedAt": "2026-07-15T17:52:19.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/ready-to-build-the-future-your-ai-x-blockchain-journey-starts-here/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "workshops",
-    "tags": [
-      "ai",
-      "technology",
-      "culture",
-      "events"
-    ],
+    "tags": ["ai", "technology", "culture", "events"],
     "featuredMediaId": 11753,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/apspace-AI-X-BLOCKCHAIN-1.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11753",
     "changedAfterPublication": true,
     "contentHash": "2c0bc11626b9a1373288f6e0929cc150cde6cb4bbbc9a0c9b9667d73e0456412",
     "wordCount": 177,
-    "externalLinks": [
-      "https://luma.com/or37ufb3"
-    ],
+    "externalLinks": ["https://luma.com/or37ufb3"],
     "media": {
       "localFilename": "11744-11753.png",
       "checksum": "56659dc6f29a00ccd75549f733c92d8715a9b7194b4b19d0ee6ae602a30b9006",
@@ -202,28 +160,17 @@
     "publishedAt": "2026-07-14T21:52:20.000Z",
     "modifiedAt": "2026-07-14T21:52:20.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/room-to-breathe-tedxasia-pacific-u-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "culture",
-    "tags": [
-      "competitions",
-      "careers",
-      "conferences",
-      "community",
-      "academic"
-    ],
+    "tags": ["competitions", "careers", "conferences", "community", "academic"],
     "featuredMediaId": 11742,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/APSPACE-905-x-547-px_RAFA-ISLAM-DIBA.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11742",
     "changedAfterPublication": false,
     "contentHash": "e9556c924559329649c9f31e61f72aa107f9bd648e6e1ce3a6b33bf1b745b9f4",
     "wordCount": 202,
-    "externalLinks": [
-      "https://forms.gle/owrkyeodo3btsXmW7"
-    ],
+    "externalLinks": ["https://forms.gle/owrkyeodo3btsXmW7"],
     "media": {
       "localFilename": "11741-11742.png",
       "checksum": "8d50739907e1727506b4382d1e7a56014f68f492b192c3eeb1ae36198b4dc96f",
@@ -233,7 +180,7 @@
       "downloadStatus": "downloaded",
       "metadataStatus": "api-match",
       "sourceAlt": null,
-      "rightsStatus": "permission-required"
+      "rightsStatus": "approved"
     }
   },
   {
@@ -243,18 +190,10 @@
     "publishedAt": "2026-07-13T00:49:00.000Z",
     "modifiedAt": "2026-07-13T00:49:00.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-students-crowned-champions-at-national-ai-competition-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "ai",
-      "technology",
-      "academic"
-    ],
+    "tags": ["competitions", "ai", "technology", "academic"],
     "featuredMediaId": 11730,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/260622-National-AI-Competition-2026-905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11730",
@@ -273,7 +212,7 @@
       "downloadStatus": "downloaded",
       "metadataStatus": "api-match",
       "sourceAlt": null,
-      "rightsStatus": "permission-required"
+      "rightsStatus": "approved"
     }
   },
   {
@@ -283,16 +222,10 @@
     "publishedAt": "2026-07-13T00:41:37.000Z",
     "modifiedAt": "2026-07-13T00:41:37.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-academics-global-sustainability-recognition-strengthens-universitys-standing-on-the-world-stage/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "community",
-      "academic"
-    ],
+    "tags": ["community", "academic"],
     "featuredMediaId": 11719,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/260625-SPSC-Ambassador-Programme_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11719",
@@ -321,19 +254,10 @@
     "publishedAt": "2026-07-13T00:39:39.000Z",
     "modifiedAt": "2026-07-13T00:39:39.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "partnerships",
-    "tags": [
-      "competitions",
-      "research",
-      "ai",
-      "technology",
-      "culture"
-    ],
+    "tags": ["competitions", "research", "ai", "technology", "culture"],
     "featuredMediaId": 11713,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/APU_JET_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11713",
@@ -352,7 +276,7 @@
       "downloadStatus": "downloaded",
       "metadataStatus": "api-match",
       "sourceAlt": null,
-      "rightsStatus": "permission-required"
+      "rightsStatus": "approved"
     }
   },
   {
@@ -362,26 +286,17 @@
     "publishedAt": "2026-07-13T00:36:27.000Z",
     "modifiedAt": "2026-07-13T00:36:27.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/a-meaningful-debut-for-rentak-tari-at-fesco-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "culture",
-      "academic"
-    ],
+    "tags": ["competitions", "culture", "academic"],
     "featuredMediaId": 11707,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/APU_FESCO_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11707",
     "changedAfterPublication": false,
     "contentHash": "858f63e17429e4c8c7c8eef3f37ad6c929ecefa4ea17b3a6518700f12e33fb1a",
     "wordCount": 74,
-    "externalLinks": [
-      "https://www.apu.edu.my/news/meaningful-debut-rentak-tari-fesco-2026"
-    ],
+    "externalLinks": ["https://www.apu.edu.my/news/meaningful-debut-rentak-tari-fesco-2026"],
     "media": {
       "localFilename": "11706-11707.png",
       "checksum": "8d9f792b131200c204d8c8be865c1b0c70cd3bf1e73600c189988c1d8f297d71",
@@ -401,26 +316,17 @@
     "publishedAt": "2026-07-12T23:01:45.000Z",
     "modifiedAt": "2026-07-12T23:01:45.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/unlock-new-opportunities-with-japanese-language-skills-%e2%9c%a8/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "careers",
-    "tags": [
-      "culture",
-      "academic",
-      "events"
-    ],
+    "tags": ["culture", "academic", "events"],
     "featuredMediaId": 11704,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/AP-Space-Learn-Japanese_Sharmila-Sooriyamurt.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11704",
     "changedAfterPublication": false,
     "contentHash": "cc3d3c4f41f259cf28344ac66024614397ae67b04e3fa7995f32c4d1b7b68c82",
     "wordCount": 144,
-    "externalLinks": [
-      "https://tinyurl.com/APUJapaneseLanguage"
-    ],
+    "externalLinks": ["https://tinyurl.com/APUJapaneseLanguage"],
     "media": {
       "localFilename": "11703-11704.png",
       "checksum": "0e311452032a5385f2eb89a949eb7b15d662184781ef658b0f20a4ddc4c2f6f2",
@@ -440,15 +346,10 @@
     "publishedAt": "2026-07-12T21:58:18.000Z",
     "modifiedAt": "2026-07-12T21:58:46.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/instrumental-guide-to-the-chinese-orchestra/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "culture",
-    "tags": [
-      "events"
-    ],
+    "tags": ["events"],
     "featuredMediaId": 11700,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/APSAPCE.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11700",
@@ -478,28 +379,17 @@
     "publishedAt": "2026-07-05T18:25:14.000Z",
     "modifiedAt": "2026-07-05T18:25:14.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/06/%f0%9f%9a%80-ready-to-elevate-your-cybersecurity-skills/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "competitions",
-    "tags": [
-      "careers",
-      "workshops",
-      "ai",
-      "academic",
-      "events"
-    ],
+    "tags": ["careers", "workshops", "ai", "academic", "events"],
     "featuredMediaId": 11681,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/Pwn.exe-187-apspace.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11681",
     "changedAfterPublication": false,
     "contentHash": "d43ba141c565c52ee44972748b7f46a3de47e3b14264ba460e1f4c3b3555ded9",
     "wordCount": 163,
-    "externalLinks": [
-      "https://forms.gle/AZ9tBJY6NDPn2pq58"
-    ],
+    "externalLinks": ["https://forms.gle/AZ9tBJY6NDPn2pq58"],
     "media": {
       "localFilename": "11680-11681.png",
       "checksum": "7a58e21701ac1be4daadf30d81378084db6c5f486de7577f19e843523db1b24e",
@@ -519,28 +409,17 @@
     "publishedAt": "2026-07-05T18:23:31.000Z",
     "modifiedAt": "2026-07-05T18:23:31.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/06/%f0%9f%9a%80-explore-the-future-of-ai-powered-design-with-figma-sandbox/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "workshops",
-    "tags": [
-      "ai",
-      "technology",
-      "culture",
-      "community",
-      "academic"
-    ],
+    "tags": ["ai", "technology", "culture", "community", "academic"],
     "featuredMediaId": 11678,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/Figma-Workshop-apspace.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11678",
     "changedAfterPublication": false,
     "contentHash": "f735a905e42c5800d5cb34845e868265286995baa07ec1676e4348b977e60e46",
     "wordCount": 141,
-    "externalLinks": [
-      "https://shorturl.at/GiwGa"
-    ],
+    "externalLinks": ["https://shorturl.at/GiwGa"],
     "media": {
       "localFilename": "11677-11678.png",
       "checksum": "9b10530742a7eff372e3a585507b22e08b23c0f6401e5dfb854a77c4f55d7ab9",
@@ -560,28 +439,17 @@
     "publishedAt": "2026-07-04T01:47:05.000Z",
     "modifiedAt": "2026-07-04T01:47:05.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/04/autopilot-asia-hackathon/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "careers",
-      "ai",
-      "technology",
-      "culture"
-    ],
+    "tags": ["competitions", "careers", "ai", "technology", "culture"],
     "featuredMediaId": 11675,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/APspace-news.jpeg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11675",
     "changedAfterPublication": false,
     "contentHash": "3fe5f40b164071d3ca256985dac367783fc7632150b4fdbc95220a8a784d9e56",
     "wordCount": 142,
-    "externalLinks": [
-      "https://www.supervity.ai/autopilot-asia-hackathon-malaysia"
-    ],
+    "externalLinks": ["https://www.supervity.ai/autopilot-asia-hackathon-malaysia"],
     "media": {
       "localFilename": "11674-11675.jpg",
       "checksum": "b94607ea14bc3205ff66c614327eba86a7501f1c6b632e6f2c3a3030b4049131",
@@ -601,17 +469,10 @@
     "publishedAt": "2026-07-04T01:45:22.000Z",
     "modifiedAt": "2026-07-04T01:45:22.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/04/apu-psychology-students-shine-at-inaugural-malaysia-cyberpsychology-symposium-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "conferences",
-      "culture",
-      "academic"
-    ],
+    "tags": ["conferences", "culture", "academic"],
     "featuredMediaId": 11672,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/260618-MYCS-2026_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11672",
@@ -640,18 +501,10 @@
     "publishedAt": "2026-07-01T01:49:34.000Z",
     "modifiedAt": "2026-07-01T01:49:34.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/apu-and-cyberview-strengthen-esg-partnership-to-shape-a-greener-cyberjaya/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "partnerships",
-    "tags": [
-      "competitions",
-      "culture",
-      "community",
-      "academic"
-    ],
+    "tags": ["competitions", "culture", "community", "academic"],
     "featuredMediaId": 11652,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/APU_Cyb_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11652",
@@ -680,28 +533,17 @@
     "publishedAt": "2026-07-01T01:39:27.000Z",
     "modifiedAt": "2026-07-01T01:39:27.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/cultivating-innovation-with-compassion/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "careers",
-      "research",
-      "ai",
-      "culture",
-      "community"
-    ],
+    "tags": ["careers", "research", "ai", "culture", "community"],
     "featuredMediaId": 11649,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/260612-ICETCAI-2026-Best-Paper-Award_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11649",
     "changedAfterPublication": false,
     "contentHash": "64df67b4e22e0f691535c5eacdad4b56f347151ca2701c21d98097a5785844a2",
     "wordCount": 86,
-    "externalLinks": [
-      "https://www.apu.edu.my/news/cultivating-innovation-compassion"
-    ],
+    "externalLinks": ["https://www.apu.edu.my/news/cultivating-innovation-compassion"],
     "media": {
       "localFilename": "11648-11649.jpg",
       "checksum": "c50641ca83525bf2861d4779a473360c50af606657300e6cd7e629f983014c91",
@@ -721,25 +563,17 @@
     "publishedAt": "2026-07-01T01:37:49.000Z",
     "modifiedAt": "2026-07-01T01:37:49.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/every-grain-matters-the-lost-food-project/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "community",
-    "tags": [
-      "culture",
-      "academic"
-    ],
+    "tags": ["culture", "academic"],
     "featuredMediaId": 11644,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/APU_Lost-Food_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11644",
     "changedAfterPublication": false,
     "contentHash": "ce0ad36de8deb2c2d531c769a68ffee126fa439db4b2f50ea34fb675be4ba8da",
     "wordCount": 109,
-    "externalLinks": [
-      "https://www.apu.edu.my/news/every-grain-matters-lost-food-project"
-    ],
+    "externalLinks": ["https://www.apu.edu.my/news/every-grain-matters-lost-food-project"],
     "media": {
       "localFilename": "11643-11644.png",
       "checksum": "9cd44581f6f54bde038b2608219036c58e13902adc0f300167376e917711c14b",
@@ -759,15 +593,10 @@
     "publishedAt": "2026-07-01T01:34:32.000Z",
     "modifiedAt": "2026-07-01T01:52:20.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/exploring-malaysias-heritage-and-tourism-landscape-at-matic/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "culture",
-    "tags": [
-      "academic"
-    ],
+    "tags": ["academic"],
     "featuredMediaId": 11637,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/07/APU_MaTIC-Visit_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11637",
@@ -796,25 +625,17 @@
     "publishedAt": "2026-06-25T19:26:16.000Z",
     "modifiedAt": "2026-06-25T19:26:16.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/26/career-exploration-programme-penang-edition-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "careers",
-    "tags": [
-      "academic",
-      "events"
-    ],
+    "tags": ["academic", "events"],
     "featuredMediaId": 11632,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/CEP-Penang-APSPACE-905-x-547-px-3.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11632",
     "changedAfterPublication": false,
     "contentHash": "27e0b8939e7f3e7145ae7ca9bd7af3d8d186292fb9dd78ccf99867991ed44dd1",
     "wordCount": 63,
-    "externalLinks": [
-      "https://forms.office.com/r/Ns5t8LbZSz"
-    ],
+    "externalLinks": ["https://forms.office.com/r/Ns5t8LbZSz"],
     "media": {
       "localFilename": "11631-11632.png",
       "checksum": "859abe881f43efd39e2a3eb7adee243bd1b1162b3bf1f1bf19c20b5a75fe8f46",
@@ -834,28 +655,17 @@
     "publishedAt": "2026-06-25T00:19:01.000Z",
     "modifiedAt": "2026-06-25T00:19:01.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/25/cyber-trihack-challenge-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "competitions",
-    "tags": [
-      "careers",
-      "technology",
-      "culture",
-      "academic",
-      "events"
-    ],
+    "tags": ["careers", "technology", "culture", "academic", "events"],
     "featuredMediaId": 11629,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/Affiche-SecuritIIE-Tryhack-EN-Poster-Sizes-APSpace-–-905px-×-547px.jpeg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11629",
     "changedAfterPublication": false,
     "contentHash": "e912dd1d7fbe29bb3c8fd8bd2e5871986e3a9e0bdd5fc31644eb8361212cf400",
     "wordCount": 196,
-    "externalLinks": [
-      "https://securitiie.iiens.net/trihack/"
-    ],
+    "externalLinks": ["https://securitiie.iiens.net/trihack/"],
     "media": {
       "localFilename": "11628-11629.jpg",
       "checksum": "501cf37416dd87b35c1e6f8683ff926896584ce540a864bd4b481df05203f676",
@@ -875,19 +685,10 @@
     "publishedAt": "2026-06-21T19:00:49.000Z",
     "modifiedAt": "2026-06-21T19:00:49.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-sustainability-hackathon-2026-empowers-students-to-innovate-for-a-greener-future/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "ai",
-      "culture",
-      "community",
-      "academic"
-    ],
+    "tags": ["competitions", "ai", "culture", "community", "academic"],
     "featuredMediaId": 11616,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/APU_SH_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11616",
@@ -916,16 +717,10 @@
     "publishedAt": "2026-06-21T18:55:36.000Z",
     "modifiedAt": "2026-06-21T18:55:36.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-accounting-team-sweeps-national-audit-competition-with-four-major-wins/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "academic"
-    ],
+    "tags": ["competitions", "academic"],
     "featuredMediaId": 11613,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/260610-Malaysian-Institute-of-Accountants-MIA_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11613",
@@ -954,28 +749,17 @@
     "publishedAt": "2026-06-21T18:45:27.000Z",
     "modifiedAt": "2026-06-21T23:49:02.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/fromsubjectreceivedsizecategories-janet-lee-pei-linre-apu-acca-ai-intervarsity-audit-analytics-assurance-challenge-aiicha-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "competitions",
-    "tags": [
-      "careers",
-      "ai",
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["careers", "ai", "technology", "culture", "academic"],
     "featuredMediaId": 11624,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/202604-04-APU-ACCA-Intervarsity-AI-Analytics-Challenge-Digital_905x547-APSpace-1.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11624",
     "changedAfterPublication": true,
     "contentHash": "d5e12471d873942093cf48632295c80908093fed96736ca0edbe50e25b5f4a81",
     "wordCount": 90,
-    "externalLinks": [
-      "https://forms.office.com/r/qMFSfjQakZ"
-    ],
+    "externalLinks": ["https://forms.office.com/r/qMFSfjQakZ"],
     "media": {
       "localFilename": "11608-11624.jpg",
       "checksum": "aa8012d8bcb527e190174bf474a056b409f30d903eae4e2239e1aea1ab80a003",
@@ -995,16 +779,10 @@
     "publishedAt": "2026-06-21T18:42:23.000Z",
     "modifiedAt": "2026-06-21T18:42:23.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-secured-hat-trick-of-podium-finishes-at-hack10-ctf-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "careers",
-      "academic"
-    ],
+    "tags": ["careers", "academic"],
     "featuredMediaId": 11606,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/260519-International-Hack@10-Uniten-_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11606",
@@ -1033,17 +811,10 @@
     "publishedAt": "2026-06-21T18:40:24.000Z",
     "modifiedAt": "2026-06-21T18:40:24.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-and-pmi-malaysia-strengthen-alliance-to-shape-future-ready-project-leaders/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "partnerships",
-    "tags": [
-      "careers",
-      "culture",
-      "academic"
-    ],
+    "tags": ["careers", "culture", "academic"],
     "featuredMediaId": 11599,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/APU_PMI_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11599",
@@ -1072,16 +843,10 @@
     "publishedAt": "2026-06-21T18:34:41.000Z",
     "modifiedAt": "2026-06-21T18:34:41.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-academics-appointed-to-unodc-integrity-engine-working-group/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "ai",
-      "academic"
-    ],
+    "tags": ["ai", "academic"],
     "featuredMediaId": 11596,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/260523-IEWG-by-UNODC-905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11596",
@@ -1110,18 +875,10 @@
     "publishedAt": "2026-06-21T18:31:49.000Z",
     "modifiedAt": "2026-06-21T18:31:49.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-fintech-student-shines-through-teamwork-and-innovation-at-huawei-sales-elite-challenge-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["competitions", "technology", "culture", "academic"],
     "featuredMediaId": 11593,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/260603-Huawei-Sales-Elite-Challenge-2026_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11593",
@@ -1150,16 +907,10 @@
     "publishedAt": "2026-06-21T18:28:46.000Z",
     "modifiedAt": "2026-06-21T18:28:46.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-accounting-finance-students-rise-to-the-challenge-at-national-accountancy-competition/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "academic"
-    ],
+    "tags": ["competitions", "academic"],
     "featuredMediaId": 11590,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/260529-MICPA-x-CA-ANZ-Accountancy-Week-2026_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11590",
@@ -1188,19 +939,10 @@
     "publishedAt": "2026-06-16T01:51:40.000Z",
     "modifiedAt": "2026-06-16T01:51:40.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/16/advancing-sustainable-agriculture-through-innovation-at-the-third-international-conference-on-digital-technologies-for-sustainable-agriculture/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "conferences",
-    "tags": [
-      "careers",
-      "workshops",
-      "research",
-      "ai",
-      "technology"
-    ],
+    "tags": ["careers", "workshops", "research", "ai", "technology"],
     "featuredMediaId": 11573,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/APU-1-Third-International-Conference-on-Digital-Technologies-for-Sustainable-Agriculture.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11573",
@@ -1229,17 +971,10 @@
     "publishedAt": "2026-06-11T01:43:57.000Z",
     "modifiedAt": "2026-06-11T01:43:57.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/11/apu-national-gymnast-ng-chun-chen-won-gold-at-fig-world-challenge-cup-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "careers",
-      "academic"
-    ],
+    "tags": ["competitions", "careers", "academic"],
     "featuredMediaId": 11562,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/APU_Ng-Chun-Chen-Won-Gold-at-FIG-World-Challenge-Cup-2026_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11562",
@@ -1268,18 +1003,10 @@
     "publishedAt": "2026-06-11T01:15:43.000Z",
     "modifiedAt": "2026-06-11T01:15:43.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/11/apu-artificial-intelligence-students-strike-gold-with-sustainable-farming-innovation-at-innovex-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "ai",
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["ai", "technology", "culture", "academic"],
     "featuredMediaId": 11559,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/260519-InnoVEX-2026_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11559",
@@ -1308,19 +1035,10 @@
     "publishedAt": "2026-06-03T18:21:14.000Z",
     "modifiedAt": "2026-06-03T18:21:14.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-and-jm-hockey-academy-forge-partnership-to-advance-hockey-development-and-sports-innovation/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "partnerships",
-    "tags": [
-      "scholarships",
-      "research",
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["scholarships", "research", "technology", "culture", "academic"],
     "featuredMediaId": 11532,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/APU_JM_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11532",
@@ -1349,17 +1067,10 @@
     "publishedAt": "2026-06-03T18:11:32.000Z",
     "modifiedAt": "2026-06-03T18:11:32.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-lecturer-receives-readers-choice-recognition-at-pnm-book-award-2025-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "research",
-      "technology",
-      "academic"
-    ],
+    "tags": ["research", "technology", "academic"],
     "featuredMediaId": 11527,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/260514-Anugerah-Buku-PNM_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11527",
@@ -1388,19 +1099,10 @@
     "publishedAt": "2026-06-03T18:09:25.000Z",
     "modifiedAt": "2026-06-03T18:09:25.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-teams-excel-at-malaysia-japan-international-conference-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "careers",
-      "conferences",
-      "ai",
-      "technology",
-      "culture"
-    ],
+    "tags": ["careers", "conferences", "ai", "technology", "culture"],
     "featuredMediaId": 11524,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/260504-MJIC-2026_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11524",
@@ -1429,16 +1131,10 @@
     "publishedAt": "2026-06-03T02:37:31.000Z",
     "modifiedAt": "2026-06-03T02:37:31.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/06/03/apu-jiu-jitsu-club-secures-four-medals-at-adcc-malaysia-open-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "workshops"
-    ],
+    "tags": ["competitions", "workshops"],
     "featuredMediaId": 11521,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/06/APU_ADCC-Malaysia-Open-2026_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11521",
@@ -1467,17 +1163,10 @@
     "publishedAt": "2026-05-28T18:20:30.000Z",
     "modifiedAt": "2026-05-28T18:20:30.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/29/malaysian-team-achieves-2nd-place-at-eschaton-ctf-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "careers",
-      "academic"
-    ],
+    "tags": ["competitions", "careers", "academic"],
     "featuredMediaId": 11511,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/Congratulatory-Banner_Eschaton-CTF-at-India-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11511",
@@ -1506,18 +1195,10 @@
     "publishedAt": "2026-05-25T20:07:37.000Z",
     "modifiedAt": "2026-05-25T20:07:37.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/26/apu-student-engineers-earn-international-recognition-for-advancing-engineering-with-purpose/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "careers",
-      "technology",
-      "community",
-      "academic"
-    ],
+    "tags": ["careers", "technology", "community", "academic"],
     "featuredMediaId": 11501,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/260506-2026-Regional-Outstanding-Student-Chapter-Award_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11501",
@@ -1546,25 +1227,17 @@
     "publishedAt": "2026-05-20T19:18:53.000Z",
     "modifiedAt": "2026-05-20T19:18:53.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/21/apu-students-driving-positive-community-impact/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "community",
-    "tags": [
-      "culture",
-      "academic"
-    ],
+    "tags": ["culture", "academic"],
     "featuredMediaId": 11473,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/APU-1-Empowering-Communities.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11473",
     "changedAfterPublication": false,
     "contentHash": "7c5d62a3d4eb630daf9cd095ce62f6b0b23762645b9d7a02cd81576c41fdd665",
     "wordCount": 106,
-    "externalLinks": [
-      "https://www.apu.edu.my/news/apu-students-driving-positive-community-impact"
-    ],
+    "externalLinks": ["https://www.apu.edu.my/news/apu-students-driving-positive-community-impact"],
     "media": {
       "localFilename": "11472-11473.png",
       "checksum": "5f77e1fe2b46d2d8083f947c54308a8f2e59739d9640506046479ba0a6c3404d",
@@ -1584,18 +1257,10 @@
     "publishedAt": "2026-05-19T23:28:11.000Z",
     "modifiedAt": "2026-05-19T23:28:11.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/1st-batch-of-apu-asianhotelier-org-professional-certificate-graduates-celebrated/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "partnerships",
-      "workshops",
-      "technology",
-      "academic"
-    ],
+    "tags": ["partnerships", "workshops", "technology", "academic"],
     "featuredMediaId": 11464,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/APU_AsianHotelier.Org-Professional-Certificate-Graduates_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11464",
@@ -1624,19 +1289,10 @@
     "publishedAt": "2026-05-19T22:47:11.000Z",
     "modifiedAt": "2026-05-19T22:47:11.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/apus-student-led-ai-rover-wins-global-gold-while-training-the-next-generation-of-innovators/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "careers",
-      "workshops",
-      "research",
-      "ai"
-    ],
+    "tags": ["competitions", "careers", "workshops", "research", "ai"],
     "featuredMediaId": 11461,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/260505-EUREKA-International-Brussels-Invention-and-Innovation-Contest-2026_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11461",
@@ -1665,17 +1321,10 @@
     "publishedAt": "2026-05-19T22:44:22.000Z",
     "modifiedAt": "2026-05-19T22:44:22.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/elevates-digital-marketing-education-with-globally-recognised-certified-digital-marketing-professional-cdmp/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "ai",
-    "tags": [
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["technology", "culture", "academic"],
     "featuredMediaId": 11458,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/260414-Certified-Digital-Marketing-Professional-CDMP_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11458",
@@ -1704,17 +1353,10 @@
     "publishedAt": "2026-05-19T22:42:23.000Z",
     "modifiedAt": "2026-05-19T22:42:23.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/a-lifelong-mission-in-education-culminates-in-national-recognition-for-datuk-parmjit-singh/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "partnerships",
-      "technology",
-      "academic"
-    ],
+    "tags": ["partnerships", "technology", "academic"],
     "featuredMediaId": 11455,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/260430-The-Special-Education-Excellence-Award-2026_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11455",
@@ -1743,16 +1385,10 @@
     "publishedAt": "2026-05-18T00:54:03.000Z",
     "modifiedAt": "2026-05-18T00:54:03.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/18/apus-bright-minds-excel-in-national-mathematics-quest-with-championship-win/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "academic"
-    ],
+    "tags": ["competitions", "academic"],
     "featuredMediaId": 11444,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/260430-INFINITUM-National-Mathematics-Quest-2026_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11444",
@@ -1781,27 +1417,17 @@
     "publishedAt": "2026-05-18T00:50:58.000Z",
     "modifiedAt": "2026-05-18T00:50:58.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/18/gold-medal-glory-and-presidential-honour/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "research",
-      "technology",
-      "community",
-      "academic"
-    ],
+    "tags": ["research", "technology", "community", "academic"],
     "featuredMediaId": 11441,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/260429-IEM-Gold-Medal-Award-2025-PAOE_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11441",
     "changedAfterPublication": false,
     "contentHash": "25e2212e9beb323695f974291edda8f868cb8a1a2bc01e57305b0b988afcd489",
     "wordCount": 87,
-    "externalLinks": [
-      "https://www.apu.edu.my/news/gold-medal-glory-and-presidential-honour"
-    ],
+    "externalLinks": ["https://www.apu.edu.my/news/gold-medal-glory-and-presidential-honour"],
     "media": {
       "localFilename": "11440-11441.jpg",
       "checksum": "45eaa1e6022831091e1bc1897426eaa96a43bae90ecd8126488c900b67dd83f0",
@@ -1821,26 +1447,17 @@
     "publishedAt": "2026-05-14T23:54:36.000Z",
     "modifiedAt": "2026-05-14T23:54:36.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/15/%f0%9f%9a%a8-tedxasia-pacific-u-2026-is-back-%f0%9f%9a%a8/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "conferences",
-    "tags": [
-      "competitions",
-      "culture",
-      "events"
-    ],
+    "tags": ["competitions", "culture", "events"],
     "featuredMediaId": 11438,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/APSpace_RAFA-ISLAM-DIBA.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11438",
     "changedAfterPublication": false,
     "contentHash": "90496d47e7e436b9ea6b2366e8f46c9e3c56d93e4fbaaee98e288c3b5435ade1",
     "wordCount": 156,
-    "externalLinks": [
-      "https://forms.gle/LYMMMErNEr1mrrYi7"
-    ],
+    "externalLinks": ["https://forms.gle/LYMMMErNEr1mrrYi7"],
     "media": {
       "localFilename": "11437-11438.png",
       "checksum": "b7d94695b0dc6267e321d2f3a61b7b74aadf0408b057df1d7f5685c1ff33a7eb",
@@ -1860,16 +1477,10 @@
     "publishedAt": "2026-05-12T18:40:12.000Z",
     "modifiedAt": "2026-05-12T18:47:00.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/13/raif-izudin-apus-first-national-student-council/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "careers",
-      "academic"
-    ],
+    "tags": ["careers", "academic"],
     "featuredMediaId": 11428,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/National-Student-Consultative-council-APspace-B.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11428",
@@ -1898,19 +1509,10 @@
     "publishedAt": "2026-05-06T18:42:34.000Z",
     "modifiedAt": "2026-05-06T18:43:27.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/05/07/apu-won-the-employers-choice-of-university-2026-for-delivering-future-ready-graduates/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "partnerships",
-      "careers",
-      "culture",
-      "community",
-      "academic"
-    ],
+    "tags": ["partnerships", "careers", "culture", "community", "academic"],
     "featuredMediaId": 11402,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/05/APU_Talentbank_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11402",
@@ -1939,27 +1541,17 @@
     "publishedAt": "2026-04-28T18:25:05.000Z",
     "modifiedAt": "2026-04-28T18:25:05.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/04/29/apus-professor-ts-dr-murali-raman-is-recognised-as-a-winner-of-the-softwareverdict-itl-awards-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "research",
-      "ai",
-      "technology",
-      "academic"
-    ],
+    "tags": ["research", "ai", "technology", "academic"],
     "featuredMediaId": 11373,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/04/260416-The-SoftwareVerdict_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11373",
     "changedAfterPublication": false,
     "contentHash": "03a60859d36d9645845c5f6771f0d9f2d681eba295de1af8498a9c1305eb8193",
     "wordCount": 113,
-    "externalLinks": [
-      "https://www.apu.edu.my/news/leading-purpose-age-ai"
-    ],
+    "externalLinks": ["https://www.apu.edu.my/news/leading-purpose-age-ai"],
     "media": {
       "localFilename": "11372-11373.jpg",
       "checksum": "4f0ad0124acac114a89b2676642163510892f07f64854881de89b879db0f608e",
@@ -1979,19 +1571,10 @@
     "publishedAt": "2026-04-28T18:20:48.000Z",
     "modifiedAt": "2026-04-28T18:20:48.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/04/29/apu-advances-regional-higher-education-recognition-through-eu-asean-policy-initiative/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "partnerships",
-      "careers",
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["partnerships", "careers", "technology", "culture", "academic"],
     "featuredMediaId": 11370,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/04/260305-SCOPE-HE_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11370",
@@ -2020,25 +1603,17 @@
     "publishedAt": "2026-04-23T02:15:45.000Z",
     "modifiedAt": "2026-04-23T02:15:45.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/04/23/students-win-big-at-indie-jam-2026-heading-to-hong-kong-next/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "competitions",
-    "tags": [
-      "culture",
-      "academic"
-    ],
+    "tags": ["culture", "academic"],
     "featuredMediaId": 11338,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/04/APU_Indie_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11338",
     "changedAfterPublication": false,
     "contentHash": "00544e8add15c121df14b84959a68d7ad882263a4027f3774b4bcf8d8e9bf793",
     "wordCount": 90,
-    "externalLinks": [
-      "https://www.apu.edu.my/news/where-creativity-meets-code"
-    ],
+    "externalLinks": ["https://www.apu.edu.my/news/where-creativity-meets-code"],
     "media": {
       "localFilename": "11337-11338.png",
       "checksum": "429724f3faeea12ccdd5e57e041eef344a705cf668c5f1e9664414ccf53ccf81",
@@ -2058,19 +1633,10 @@
     "publishedAt": "2026-04-15T21:26:41.000Z",
     "modifiedAt": "2026-04-15T21:26:41.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-strengthens-us-partnership-with-ucm-to-expand-global-pathways-for-students/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "partnerships",
-    "tags": [
-      "achievements",
-      "careers",
-      "ai",
-      "technology",
-      "culture"
-    ],
+    "tags": ["achievements", "careers", "ai", "technology", "culture"],
     "featuredMediaId": 11303,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/04/APU_UCM_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11303",
@@ -2099,18 +1665,10 @@
     "publishedAt": "2026-04-15T21:19:09.000Z",
     "modifiedAt": "2026-04-15T21:19:09.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-celebrates-a-remarkable-triple-triumph-at-miff-furniture-design-competition-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "careers",
-      "culture",
-      "academic"
-    ],
+    "tags": ["competitions", "careers", "culture", "academic"],
     "featuredMediaId": 11299,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/04/260313-MIFF-Furniture-Design-Competition-2026-APSPACE.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11299",
@@ -2139,17 +1697,10 @@
     "publishedAt": "2026-04-06T01:43:04.000Z",
     "modifiedAt": "2026-04-06T01:43:04.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/04/06/apu-student-receives-apu-acca-accelerate-student-excellence-award-as-he-advances-toward-global-accounting-credentials/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "careers",
-      "technology",
-      "academic"
-    ],
+    "tags": ["careers", "technology", "academic"],
     "featuredMediaId": 11257,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/04/260311-APU-ACCA-Accelerate-Student-Excellence-Award-2025_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11257",
@@ -2178,18 +1729,10 @@
     "publishedAt": "2026-03-31T02:16:39.000Z",
     "modifiedAt": "2026-03-31T02:16:39.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-strengthened-global-alumni-bonds-with-first-singapore-alumni-gathering/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "careers",
-    "tags": [
-      "technology",
-      "community",
-      "academic",
-      "events"
-    ],
+    "tags": ["technology", "community", "academic", "events"],
     "featuredMediaId": 11234,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/APU_Singapore-Alumni-Gathering-2026_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11234",
@@ -2218,18 +1761,10 @@
     "publishedAt": "2026-03-31T02:10:46.000Z",
     "modifiedAt": "2026-03-31T02:10:46.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-research-breakthrough-drives-autonomous-robotics-innovation-into-industry/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "research",
-      "ai",
-      "culture",
-      "academic"
-    ],
+    "tags": ["research", "ai", "culture", "academic"],
     "featuredMediaId": 11231,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/260311-HDCA-2025-Support-Grant_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11231",
@@ -2258,19 +1793,10 @@
     "publishedAt": "2026-03-30T19:11:49.000Z",
     "modifiedAt": "2026-04-02T19:01:17.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-ignites-malaysias-ai-future-with-launch-of-google-for-education-centre-of-excellence-and-strategic-alliance-with-cloudmile/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "partnerships",
-    "tags": [
-      "workshops",
-      "ai",
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["workshops", "ai", "technology", "culture", "academic"],
     "featuredMediaId": 11245,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/905x547.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11245",
@@ -2299,19 +1825,10 @@
     "publishedAt": "2026-03-30T18:38:43.000Z",
     "modifiedAt": "2026-03-30T18:38:43.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/engineering-undergraduates-at-apu-transform-classroom-ideas-into-award-winning-innovations-on-the-international-stage/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "careers",
-      "research",
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["careers", "research", "technology", "culture", "academic"],
     "featuredMediaId": 11208,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/260305-iRISE-2025_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11208",
@@ -2340,16 +1857,10 @@
     "publishedAt": "2026-03-30T18:33:11.000Z",
     "modifiedAt": "2026-03-30T18:33:11.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-students-explore-regional-career-pathways-through-singapore-industry-immersion/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "careers",
-    "tags": [
-      "technology",
-      "academic"
-    ],
+    "tags": ["technology", "academic"],
     "featuredMediaId": 11200,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/APU_Spore_02-copy.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11200",
@@ -2378,18 +1889,10 @@
     "publishedAt": "2026-03-24T18:23:39.000Z",
     "modifiedAt": "2026-03-24T18:23:39.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/25/apu-students-lead-malaysias-smart-identity-future-with-national-hackathon-victory/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["competitions", "technology", "culture", "academic"],
     "featuredMediaId": 11185,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/260126-GODAMLah-2.0-Smart-ID-Hackathon_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11185",
@@ -2418,19 +1921,10 @@
     "publishedAt": "2026-03-11T22:33:54.000Z",
     "modifiedAt": "2026-03-11T22:33:54.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/12/apu-roars-onto-the-international-stage-with-robotics-and-ai-triumph-at-roboroarz-singapore-2026/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "careers",
-      "ai",
-      "technology",
-      "culture"
-    ],
+    "tags": ["competitions", "careers", "ai", "technology", "culture"],
     "featuredMediaId": 11163,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/260303-RoboRoarZ-Singapore-2026_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11163",
@@ -2459,18 +1953,10 @@
     "publishedAt": "2026-03-11T22:24:28.000Z",
     "modifiedAt": "2026-03-11T22:24:28.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/12/apu-community-champions-compassion-through-meaningful-pet-care-volunteering/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "community",
-    "tags": [
-      "achievements",
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["achievements", "technology", "culture", "academic"],
     "featuredMediaId": 11151,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/APU_SPCA_0186.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11151",
@@ -2499,17 +1985,10 @@
     "publishedAt": "2026-03-11T22:15:18.000Z",
     "modifiedAt": "2026-03-11T22:15:18.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/12/apus-cyber-champs-take-1st-and-2nd-place-at-intervarsity-cyber-forensics-challenge-2025/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "technology",
-      "academic"
-    ],
+    "tags": ["competitions", "technology", "academic"],
     "featuredMediaId": 11148,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/260128-Intervarsity-Cyber-Forensics-Challenge-2025_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11148",
@@ -2538,17 +2017,10 @@
     "publishedAt": "2026-03-10T23:49:35.000Z",
     "modifiedAt": "2026-03-11T01:27:53.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/11/apu-pioneers-cssc-accredited-lean-six-sigma-green-belt-certification/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "careers",
-      "technology",
-      "academic"
-    ],
+    "tags": ["careers", "technology", "academic"],
     "featuredMediaId": 11141,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/APU_Sigma_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11141",
@@ -2577,17 +2049,10 @@
     "publishedAt": "2026-03-10T23:47:15.000Z",
     "modifiedAt": "2026-03-10T23:47:15.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/11/apus-soe-makes-history-with-first-iadc-wsu-drillers-certification/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "careers",
-      "technology",
-      "academic"
-    ],
+    "tags": ["careers", "technology", "academic"],
     "featuredMediaId": 11130,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/APU_IADC-WSU-First-Batch_01.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11130",
@@ -2616,18 +2081,10 @@
     "publishedAt": "2026-03-10T23:42:11.000Z",
     "modifiedAt": "2026-03-10T23:42:11.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/11/apu-claims-1st-and-2nd-runner-up-at-curtin-malaysias-national-ctf-hackathon-2025/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["competitions", "technology", "culture", "academic"],
     "featuredMediaId": 11127,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/260204-Curtin-CTF-2025_905x547-APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11127",
@@ -2656,26 +2113,17 @@
     "publishedAt": "2026-03-09T17:54:43.000Z",
     "modifiedAt": "2026-03-09T18:02:32.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/10/%f0%9f%9a%a7-unlock-a-world-of-knowledge-with-ice-publishing-e-journals-%f0%9f%9a%a7/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "academic",
-    "tags": [
-      "research",
-      "technology",
-      "culture"
-    ],
+    "tags": ["research", "technology", "culture"],
     "featuredMediaId": 11109,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/ICE_PU1-1.png",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11109",
     "changedAfterPublication": true,
     "contentHash": "3eeeb23e217703afe28b5dca052f86afb4a1e5e9a6f5bd2e00f00b0fdba71eb7",
     "wordCount": 85,
-    "externalLinks": [
-      "https://library.apu.edu.my/apu-e-databases/"
-    ],
+    "externalLinks": ["https://library.apu.edu.my/apu-e-databases/"],
     "media": {
       "localFilename": "11107-11109.png",
       "checksum": "9398453188ecf1f0dcc0ff718cca9e92972934eeb3bfe4ac3521a1dbae2d3122",
@@ -2695,28 +2143,17 @@
     "publishedAt": "2026-03-02T19:14:48.000Z",
     "modifiedAt": "2026-03-02T19:14:48.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2026/03/03/forged-in-competition-how-apu-engineers-are-built-for-the-real-world/",
-    "categoryIds": [
-      12,
-      10
-    ],
+    "categoryIds": [12, 10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "workshops",
-      "technology",
-      "culture",
-      "academic"
-    ],
+    "tags": ["competitions", "workshops", "technology", "culture", "academic"],
     "featuredMediaId": 11098,
     "featuredImageUrl": "https://apspace.sites.apiit.edu.my/wp-content/uploads/sites/67/2026/03/260116-BIMAGE-Automotive__905x547_APSpace.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/11098",
     "changedAfterPublication": false,
     "contentHash": "36f8df44d513ba37bceeea5bd18cf7986a837a42d73c44103958180a9e8f574c",
     "wordCount": 110,
-    "externalLinks": [
-      "https://www.apu.edu.my/news/apu-students-excel-maybank-hackathon-2025"
-    ],
+    "externalLinks": ["https://www.apu.edu.my/news/apu-students-excel-maybank-hackathon-2025"],
     "media": {
       "localFilename": "11097-11098.jpg",
       "checksum": "4c65b7058d3fd72dea2caf1836122533a7a459be005d6511424bfa2f6cfa63e1",
@@ -2736,18 +2173,10 @@
     "publishedAt": "2020-12-21T22:49:32.000Z",
     "modifiedAt": "2020-12-21T22:49:32.000Z",
     "canonicalSourceUrl": "https://apspace.sites.apiit.edu.my/2020/12/22/champion-of-sustainable-design/",
-    "categoryIds": [
-      10
-    ],
+    "categoryIds": [10],
     "tagIds": [],
     "primaryCategory": "achievements",
-    "tags": [
-      "competitions",
-      "careers",
-      "technology",
-      "culture",
-      "community"
-    ],
+    "tags": ["competitions", "careers", "technology", "culture", "community"],
     "featuredMediaId": 260,
     "featuredImageUrl": "https://dif7uuh3zqcps.cloudfront.net/wp-content/uploads/sites/67/2020/12/22064928/apu-website_960.jpg",
     "featuredMediaApiUrl": "https://apspace.sites.apiit.edu.my/wp-json/wp/v2/media/260",
