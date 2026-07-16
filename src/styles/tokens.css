@@ -1,0 +1,43 @@
+:root {
+  --paper: #f4efe6;
+  --paper-strong: #fffaf0;
+  --ink: #181715;
+  --ink-soft: #5d5952;
+  --rule: #bbb4a8;
+  --cobalt: #0b43d8;
+  --cobalt-deep: #082c92;
+  --cyan: #18bfd5;
+  --coral: #f05442;
+  --yellow: #ffc62f;
+  --lavender: #cfc4ed;
+  --sage: #cfe0c1;
+  --blue-pale: #cadcf4;
+  --focus: #ff6b00;
+  --display: "DM Serif Display", Georgia, serif;
+  --sans: "Inter Variable", Inter, system-ui, sans-serif;
+  --page-max: 82rem;
+  --text-max: 43rem;
+  --gutter: clamp(1rem, 4vw, 2.25rem);
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --radius-sm: 0.35rem;
+  --shadow-paper: 0 1.3rem 3.5rem rgb(35 26 10 / 12%);
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --ink-soft: #2e2b27;
+    --rule: #514d46;
+  }
+}
