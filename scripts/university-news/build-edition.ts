@@ -1,9 +1,11 @@
-import { cp, mkdir, readFile } from "node:fs/promises";
+import { cp, copyFile, mkdir, readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import {
   referenceEditionSchema,
   referenceImageSchema,
   referenceStorySchema,
+  type MosaicVariant,
+  type ReferenceStory,
 } from "../../src/content/reference-schema";
 import {
   editionSchema,
@@ -11,756 +13,737 @@ import {
   storySchema,
   topicSchema,
 } from "../../src/content/schema";
-import { universityNewsIndexItemSchema } from "../../src/content/university-news-schema";
-import { ROOT, TRACKED_ROOT, writeJson } from "./common";
+import {
+  normalizedUniversityNewsSchema,
+  universityNewsIndexItemSchema,
+  type NormalizedUniversityNews,
+} from "../../src/content/university-news-schema";
+import { PRIVATE_ROOT, repairMojibake, ROOT, TRACKED_ROOT, writeJson } from "./common";
 
 const SNAPSHOT_ID = "2026-07-16-university-v2-2";
 const SNAPSHOT_ROOT = path.join(ROOT, "content", "snapshots", SNAPSHOT_ID);
 const FOLIO_ROOT = path.join(SNAPSHOT_ROOT, "folio");
 const BASE_ROOT = path.join(ROOT, "content", "snapshots", "2026-07-16-v2-1");
+const SOURCE_ASSET_ROOT = path.join(ROOT, "assets", "source", "university-v2-2");
 const ACCESSED_AT = "2026-07-16T16:00:00Z";
-const selectedIds = [11759, 11750, 11729, 11712, 11755, 11741] as const;
+const CURATED_SOURCE_IDS = new Set([11759, 11750, 11729, 11712, 11755, 11741]);
+
+type TopicDefinition = {
+  slug: string;
+  title: string;
+  framingHeadline: string;
+  description: string;
+  category: string;
+  recommendationReason: string;
+  sourceIds: readonly number[];
+  coverSourceId: number;
+};
+
+const topicDefinitions: TopicDefinition[] = [
+  {
+    slug: "opportunities-innovation",
+    title: "APU Opportunities & Innovation",
+    framingHeadline: "From workshops and competitions to recognition and industry partnerships",
+    description:
+      "Six verified APU announcements connect practical learning, professional pathways, student achievement, industry collaboration, competition, and campus culture.",
+    category: "Campus",
+    recommendationReason: "Curated from verified APU announcements",
+    sourceIds: [11759, 11750, 11729, 11712, 11755, 11741],
+    coverSourceId: 11712,
+  },
+  {
+    slug: "ai-digital-futures",
+    title: "AI & Digital Futures",
+    framingHeadline:
+      "Students build with AI, blockchain, cloud platforms, robotics and design tools",
+    description:
+      "This folio follows the university's practical digital work, from skills programmes and education partnerships to student-built systems and robotics results.",
+    category: "Technology",
+    recommendationReason: "For readers following applied AI and digital learning at APU",
+    sourceIds: [11744, 11677, 11460, 11210, 11227, 11162],
+    coverSourceId: 11210,
+  },
+  {
+    slug: "cybersecurity-technical-excellence",
+    title: "Cybersecurity & Technical Excellence",
+    framingHeadline:
+      "Training, capture-the-flag contests and forensic challenges turn skills into evidence",
+    description:
+      "Six announcements show how APU students practise defensive thinking, competitive problem-solving and technical investigation across regional cyber events.",
+    category: "Cybersecurity",
+    recommendationReason: "For readers tracking cybersecurity practice and competition",
+    sourceIds: [11680, 11628, 11605, 11510, 11147, 11126],
+    coverSourceId: 11147,
+  },
+  {
+    slug: "competitions-creative-challenges",
+    title: "Competitions & Creative Challenges",
+    framingHeadline:
+      "Case work, autonomous systems, audit analytics, games, furniture and mathematics",
+    description:
+      "This selection groups competitions where business reasoning, technology and design are tested through briefs, judging and public results.",
+    category: "Competitions",
+    recommendationReason: "For readers looking for how APU teams perform under a brief",
+    sourceIds: [11747, 11674, 11608, 11337, 11298, 11443],
+    coverSourceId: 11298,
+  },
+  {
+    slug: "engineering-applied-innovation",
+    title: "Engineering & Applied Innovation",
+    framingHeadline:
+      "Projects move from classrooms and competitions toward systems with practical purpose",
+    description:
+      "The stories connect engineering education with farming, smart identity, international showcases and the professional habits developed through competition.",
+    category: "Engineering",
+    recommendationReason: "For readers following project-based engineering and innovation",
+    sourceIds: [11529, 11500, 11523, 11207, 11097, 11184],
+    coverSourceId: 11500,
+  },
+  {
+    slug: "careers-credentials-global-skills",
+    title: "Careers, Credentials & Global Skills",
+    framingHeadline:
+      "Language, certification and industry exposure widen routes beyond the classroom",
+    description:
+      "This folio brings together career exploration, professional credentials, global language learning, alumni connections and regional industry immersion.",
+    category: "Careers",
+    recommendationReason: "For readers planning professional and international pathways",
+    sourceIds: [11703, 11631, 11463, 11457, 11256, 11199],
+    coverSourceId: 11199,
+  },
+  {
+    slug: "research-academic-leadership",
+    title: "Research & Academic Leadership",
+    framingHeadline:
+      "Recognition, policy work and research networks extend APU's academic footprint",
+    description:
+      "The six records cover academic recognition, working groups, sustainable agriculture, higher-education policy, robotics research and access to scholarly resources.",
+    category: "Academic",
+    recommendationReason: "For readers following research, scholarship and academic leadership",
+    sourceIds: [11718, 11595, 11572, 11372, 11369, 11107],
+    coverSourceId: 11572,
+  },
+  {
+    slug: "partnerships-global-pathways",
+    title: "Partnerships & Global Pathways",
+    framingHeadline:
+      "Alliances connect students with industry, sport, sustainability and international study",
+    description:
+      "This folio examines the university's partnership announcements as starting points for placements, projects, professional networks and mobility.",
+    category: "Partnerships",
+    recommendationReason: "For readers tracking APU's external collaborations",
+    sourceIds: [11651, 11598, 11531, 11301, 11210, 11233],
+    coverSourceId: 11301,
+  },
+  {
+    slug: "sustainability-community",
+    title: "Sustainability & Community",
+    framingHeadline:
+      "Student projects link environmental responsibility with practical community care",
+    description:
+      "Food rescue, volunteering, sustainability challenges and compassionate innovation show how campus activity reaches beyond academic assessment.",
+    category: "Community",
+    recommendationReason: "For readers following sustainability and social impact",
+    sourceIds: [11648, 11643, 11615, 11472, 11150, 259],
+    coverSourceId: 11472,
+  },
+  {
+    slug: "culture-sport-campus-life",
+    title: "Culture, Sport & Campus Life",
+    framingHeadline:
+      "Performance, heritage, ideas and competition shape life around the university",
+    description:
+      "This selection moves across dance, orchestra, Malaysian heritage, public ideas and student athletes without flattening them into one generic events feed.",
+    category: "Culture",
+    recommendationReason: "For readers exploring campus culture, sport and shared experiences",
+    sourceIds: [11706, 11699, 11636, 11561, 11520, 11437],
+    coverSourceId: 11636,
+  },
+  {
+    slug: "business-accounting-success",
+    title: "Business, Accounting & Professional Success",
+    framingHeadline:
+      "Teams translate accounting, sales and operational disciplines into recognised results",
+    description:
+      "National competitions and professional certifications show how business-facing programmes are tested through analysis, teamwork and external standards.",
+    category: "Business",
+    recommendationReason: "For readers following accounting and professional achievement",
+    sourceIds: [11612, 11592, 11589, 11134, 11129, 11747],
+    coverSourceId: 11612,
+  },
+  {
+    slug: "university-student-recognition",
+    title: "University & Student Recognition",
+    framingHeadline:
+      "Awards recognise students, educators and institutional contributions across disciplines",
+    description:
+      "This folio keeps recognition stories in context: each result is presented as APU reported it, with the original record available for verification.",
+    category: "Recognition",
+    recommendationReason: "For readers following notable people and institutional milestones",
+    sourceIds: [11526, 11454, 11440, 11427, 11401, 11671],
+    coverSourceId: 11401,
+  },
+];
 
 const readJson = async (filename: string) =>
   JSON.parse(await readFile(filename, "utf8")) as unknown;
+
 const index = universityNewsIndexItemSchema
   .array()
   .parse(await readJson(path.join(TRACKED_ROOT, "index.json")));
-const selected = new Map(
-  index
-    .filter((item) => selectedIds.includes(item.sourceId as (typeof selectedIds)[number]))
-    .map((item) => [item.sourceId, item]),
-);
-if (selected.size !== selectedIds.length)
-  throw new Error("Edition gate failed: one or more selected source IDs are missing.");
+const indexById = new Map(index.map((item) => [item.sourceId, item]));
 
-const sourceFor = (sourceId: number) => {
-  const item = selected.get(sourceId);
-  if (!item) throw new Error(`Missing source ${sourceId}`);
-  return newsSourceSchema.parse({
-    id: `apu-source-${sourceId}`,
-    publisher: "Asia Pacific University (APU)",
-    title: item.originalTitle,
-    url: item.canonicalSourceUrl,
-    sourceRole: "official",
-    publishedAt: item.publishedAt,
-    updatedAt: item.modifiedAt,
-    accessedAt: ACCESSED_AT,
-  });
+const normalizedFiles = (await readdir(path.join(PRIVATE_ROOT, "normalized"))).filter((file) =>
+  file.endsWith(".json"),
+);
+const normalized = normalizedUniversityNewsSchema
+  .array()
+  .parse(
+    await Promise.all(
+      normalizedFiles.map((file) => readJson(path.join(PRIVATE_ROOT, "normalized", file))),
+    ),
+  );
+const normalizedById = new Map(normalized.map((item) => [item.sourceId, item]));
+
+if (index.length !== 70 || normalized.length !== 70) {
+  throw new Error(`Campus build requires 70 indexed and normalized records.`);
+}
+
+const configuredSourceIds = topicDefinitions.flatMap((topic) => topic.sourceIds);
+const uniqueConfiguredIds = new Set(configuredSourceIds);
+const duplicatePlacements = configuredSourceIds.length - uniqueConfiguredIds.size;
+if (uniqueConfiguredIds.size !== 70 || duplicatePlacements !== 2) {
+  throw new Error(
+    `Campus allocation must cover 70 unique stories with two cross-topic placements; found ${uniqueConfiguredIds.size} unique and ${duplicatePlacements} repeats.`,
+  );
+}
+for (const sourceId of uniqueConfiguredIds) {
+  if (!indexById.has(sourceId) || !normalizedById.has(sourceId)) {
+    throw new Error(`Campus allocation references missing source ${sourceId}.`);
+  }
+}
+
+const specialImageFiles = new Map<number, string>([
+  [11759, "prompt-to-pipeline.jpg"],
+  [11750, "acca-accelerate.jpg"],
+  [11729, "national-ai-champions.jpg"],
+  [11712, "apu-jet-partnership.png"],
+  [11755, "muba-hackathon.png"],
+  [11741, "tedx-room-to-breathe.png"],
+]);
+const specialImageIds = new Map<number, string>([
+  [11759, "apu-image-prompt"],
+  [11750, "apu-image-acca"],
+  [11729, "apu-image-champions"],
+  [11712, "apu-image-partnership"],
+  [11755, "apu-image-muba"],
+  [11741, "apu-image-tedx"],
+]);
+const reviewedAlt = new Map<number, string>([
+  [
+    11759,
+    "Blue-and-white Prompt to Pipeline workshop poster with the date, time, Auditorium 2 location, registration QR code, and speaker Christine Tee holding a microphone",
+  ],
+  [
+    11750,
+    "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+  ],
+  [
+    11729,
+    "Blue congratulatory graphic showing four APU student champions holding medals and awards beside National AI Competition 2026 Engineering Category B signage",
+  ],
+  [
+    11712,
+    "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+  ],
+  [
+    11755,
+    "Green MUBA Blockchain Hackathon poster listing an online event from 26 August to 6 September, a finalist pitch at APU, a prize pool up to USD 7,000, and a registration QR code",
+  ],
+  [
+    11741,
+    "Black-and-red TEDxAsia Pacific U Room to Breathe poster with portraits of 12 speakers, event details for 1 August 2026, and a registration QR code",
+  ],
+]);
+
+await mkdir(SOURCE_ASSET_ROOT, { recursive: true });
+for (const item of index) {
+  if (specialImageFiles.has(item.sourceId)) continue;
+  if (!item.media.localFilename) throw new Error(`Source ${item.sourceId} has no local media.`);
+  await copyFile(
+    path.join(PRIVATE_ROOT, "media", item.media.localFilename),
+    path.join(SOURCE_ASSET_ROOT, item.media.localFilename),
+  );
+}
+
+const titleFor = (sourceId: number) =>
+  repairMojibake(indexById.get(sourceId)!.originalTitle)
+    .replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+const slugify = (value: string) =>
+  value
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/&/g, " and ")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 84)
+    .replace(/-+$/g, "");
+
+const storyIdBySourceId = new Map<number, string>();
+let curatedStories: ReferenceStory[];
+try {
+  curatedStories = referenceStorySchema
+    .array()
+    .parse(await readJson(path.join(FOLIO_ROOT, "stories.json")))
+    .filter((story) => story.sourceContext && CURATED_SOURCE_IDS.has(story.sourceContext.sourceId));
+} catch {
+  curatedStories = [];
+}
+for (const story of curatedStories) {
+  storyIdBySourceId.set(story.sourceContext!.sourceId, story.id);
+}
+for (const item of index) {
+  if (!storyIdBySourceId.has(item.sourceId)) {
+    storyIdBySourceId.set(item.sourceId, `apu-story-${item.sourceId}`);
+  }
+}
+
+const topicIdFor = (definition: TopicDefinition) => `apu-topic-${definition.slug}`;
+const topicMembership = new Map<number, string[]>();
+for (const definition of topicDefinitions) {
+  for (const sourceId of definition.sourceIds) {
+    const memberships = topicMembership.get(sourceId) ?? [];
+    memberships.push(topicIdFor(definition));
+    topicMembership.set(sourceId, memberships);
+  }
+}
+
+const variantByPosition: MosaicVariant[] = [
+  "technology",
+  "work",
+  "education",
+  "explainer",
+  "opportunity-support",
+  "culture-support",
+];
+const variantStyle: Record<MosaicVariant, { accent: string; paper: string; layers: string[] }> = {
+  technology: { accent: "#1656c9", paper: "#dbe8f8", layers: ["torn-edge"] },
+  work: { accent: "#7258a6", paper: "#ded3ef", layers: ["circle-mark"] },
+  education: { accent: "#67835b", paper: "#d8e4cc", layers: ["underline-mark"] },
+  explainer: { accent: "#477493", paper: "#d9e8f5", layers: ["arrow-mark"] },
+  "world-support": { accent: "#30302d", paper: "#e9e4da", layers: [] },
+  "opportunity-support": { accent: "#128f73", paper: "#d5ead7", layers: ["spark-mark"] },
+  "culture-support": { accent: "#eb604f", paper: "#f7d2c9", layers: ["tape-mark"] },
 };
 
-const sources = selectedIds.map(sourceFor);
-const contextFor = (sourceId: number) => {
-  const item = selected.get(sourceId)!;
+const primaryPlacement = new Map<number, { topic: TopicDefinition; position: number }>();
+for (const topic of topicDefinitions) {
+  topic.sourceIds.forEach((sourceId, position) => {
+    if (!primaryPlacement.has(sourceId)) primaryPlacement.set(sourceId, { topic, position });
+  });
+}
+
+const imageIdFor = (sourceId: number) => specialImageIds.get(sourceId) ?? `apu-image-${sourceId}`;
+const sourceFileFor = (sourceId: number) => {
+  const special = specialImageFiles.get(sourceId);
+  const filename = special ?? indexById.get(sourceId)!.media.localFilename;
+  if (!filename) throw new Error(`Source ${sourceId} is missing a promoted image filename.`);
+  return `assets/source/university-v2-2/${filename}`;
+};
+
+const cleanField = (value: string) =>
+  repairMojibake(value)
+    .replace(/^[\s\p{Extended_Pictographic}\uFE0F•·*\-–—]+/gu, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+const labelledValue = (text: string, labels: string[]) => {
+  for (const line of repairMojibake(text).split(/\n+/)) {
+    for (const label of labels) {
+      const match = line.match(new RegExp(`^\\s*${label}\\s*[:\\-]\\s*(.+)$`, "i"));
+      if (match?.[1]) return cleanField(match[1]);
+    }
+  }
+  return null;
+};
+
+const originalLinksFor = (record: NormalizedUniversityNews) => {
+  const body = repairMojibake(record.bodyText);
+  const external = record.links.flatMap((link) => {
+    if (!link.canonicalUrl || link.canonicalUrl === record.canonicalSourceUrl) return [];
+    const url = link.canonicalUrl;
+    const social = /facebook|instagram|linkedin|youtube|tiktok|x\.com/i.test(url);
+    const registration = /register|registration|ticket|forms?\.|event|rsvp|apply/i.test(
+      `${link.label} ${url} ${body}`,
+    );
+    return [
+      {
+        label:
+          cleanField(link.label) || (registration ? "Registration or event link" : "Related link"),
+        type: social
+          ? ("social" as const)
+          : registration
+            ? ("registration" as const)
+            : ("external" as const),
+        url,
+      },
+    ];
+  });
+  const deduplicated = [...new Map(external.map((link) => [link.url, link])).values()];
+  return [
+    ...deduplicated,
+    {
+      label: "Original APSpace announcement",
+      type: "official" as const,
+      url: record.canonicalSourceUrl,
+    },
+  ];
+};
+
+const eventFor = (record: NormalizedUniversityNews) => {
+  const links = originalLinksFor(record);
+  const registrationUrl = links.find((link) => link.type === "registration")?.url ?? null;
+  const date = labelledValue(record.bodyText, ["date", "event date", "when"]);
+  const time = labelledValue(record.bodyText, ["time", "event time"]);
+  const venue = labelledValue(record.bodyText, ["venue", "location", "where"]);
+  const organiser = labelledValue(record.bodyText, ["organiser", "organizer", "organised by"]);
+  const speaker = labelledValue(record.bodyText, ["speaker", "speakers", "presenter"]);
+  const price = labelledValue(record.bodyText, ["price", "fee", "ticket", "tickets"]);
+  const eligibility = labelledValue(record.bodyText, ["eligibility", "open to", "who can join"]);
+  const deadline = labelledValue(record.bodyText, ["deadline", "registration deadline"]);
+  const eventSignals = [date, time, venue, registrationUrl].filter(Boolean).length;
+  const likelyEvent = [
+    "events",
+    "workshops",
+    "conferences",
+    "careers",
+    "competitions",
+    "culture",
+  ].includes(record.primaryCategory);
+  if (eventSignals < 2 && !(likelyEvent && eventSignals >= 1)) return undefined;
   return {
-    sourceId,
-    originalTitle: item.originalTitle,
-    contentHash: item.contentHash,
-    verificationStatus: "fact-checked" as const,
+    date,
+    time,
+    venue,
+    organiser,
+    speakers: speaker ? [speaker] : [],
+    price,
+    eligibility,
+    deadline,
+    registrationUrl,
   };
 };
 
-const stories = referenceStorySchema.array().parse([
-  {
-    id: "apu-story-prompt-to-pipeline",
-    slug: "prompt-to-pipeline-agentic-data-science-google-cloud",
-    status: "published",
-    contentType: "brief",
-    category: "Technology",
-    topicIds: ["apu-topic-opportunities-innovation"],
-    headline: "Build an agentic data workflow with Google Cloud",
-    standfirst:
-      "A hands-on evening workshop introduces agentic data-science workflows, with Christine Tee guiding participants through practical Google Cloud tools.",
-    scanSummary:
-      "The 23 July workshop combines an introduction to agentic AI with practical workflow-building exercises.",
-    body: [
-      {
-        id: "apu-11759-p1",
-        type: "paragraph",
-        text: "APU's Asia Pacific Analytics Club is hosting a hands-on session on agentic data science: systems that plan and coordinate steps toward a larger task. The workshop is designed around Google Cloud tools rather than a lecture-only format.",
-      },
-      {
-        id: "apu-11759-p2",
-        type: "paragraph",
-        text: "The programme promises practical exposure to AI-powered workflows and examples of how agents can support data-science work. Christine Tee is listed as the speaker.",
-      },
-      { id: "apu-11759-h1", type: "subheading", text: "Why it matters" },
-      {
-        id: "apu-11759-p3",
-        type: "paragraph",
-        text: "For students exploring applied AI, the useful test is whether they can connect the concept of an agent to a working, reviewable process. The workshop offers a short route from terminology to direct experimentation.",
-      },
-    ],
-    keyFact: {
-      text: "The workshop runs from 6:30 PM to 9:15 PM on Thursday, 23 July 2026, in Auditorium 2 on Level 6 at APU.",
-      sourceIds: ["apu-source-11759"],
-    },
-    whatsNext: [
-      "Register through the official event link and confirm that places remain available.",
-      "Bring any prerequisites or account access communicated by the organiser after registration.",
-    ],
-    uncertainties: [
-      "The announcement does not state a registration deadline, capacity, prerequisite knowledge, or required Google Cloud account setup.",
-    ],
-    publishedAt: selected.get(11759)!.publishedAt,
-    updatedAt: selected.get(11759)!.modifiedAt,
-    readingMinutes: 3,
-    recommendationReasons: ["You follow practical AI learning opportunities at APU."],
-    sourceIds: ["apu-source-11759"],
-    imageId: "apu-image-prompt",
-    readerReady: true,
-    event: {
-      date: "Thursday, 23 July 2026",
-      time: "6:30 PM–9:15 PM",
-      venue: "Auditorium 2, Level 6, APU",
-      organiser: "Asia Pacific Analytics Club (APAC)",
-      speakers: ["Christine Tee"],
-      price: null,
-      eligibility: "Open to everyone",
-      deadline: null,
-      registrationUrl: "https://youthos.org/event/YZR7IFwwmbOrQgQqZxb2",
-    },
-    originalLinks: [
-      {
-        label: "Register for the workshop",
-        type: "registration",
-        url: "https://youthos.org/event/YZR7IFwwmbOrQgQqZxb2",
-      },
-      {
-        label: "Original APU announcement",
-        type: "official",
-        url: selected.get(11759)!.canonicalSourceUrl,
-      },
-    ],
-    sourceContext: contextFor(11759),
-    presentation: {
-      mosaicVariant: "technology",
-      storyCardAssetId: "apu-image-prompt",
-      readerAssetId: "apu-image-prompt",
-      accent: "#1656c9",
-      statusLabel: "Workshop",
-      imageTreatment: {
-        cropRatio: "4:3",
-        focalPoint: { x: 50, y: 50 },
-        mode: "paper-plate",
-        paperColor: "#dbe8f8",
-        caption: "Original MoodBoard illustration used while APU poster rights are under review.",
-        attributionId: "apu-image-prompt",
-        decorativeLayers: ["torn-edge"],
-      },
-    },
-  },
-  {
-    id: "apu-story-acca-accelerate",
-    slug: "acca-accelerate-programme-2026-briefing",
-    status: "published",
-    contentType: "quick-update",
-    category: "Careers",
-    topicIds: ["apu-topic-opportunities-innovation"],
-    headline: "ACCA briefing maps a faster route toward qualification",
-    standfirst:
-      "An on-campus briefing for accounting, finance, and postgraduate students explains APU's ACCA Accelerate pathway and preparatory course.",
-    scanSummary:
-      "ACCA representative Ng Pui Nyinn will outline the Accelerate Programme in a lunchtime session on 22 July.",
-    body: [
-      {
-        id: "apu-11750-p1",
-        type: "paragraph",
-        text: "APU is holding a briefing on the ACCA Accelerate Programme, a pathway intended to help eligible students plan their progress toward the professional accounting qualification.",
-      },
-      {
-        id: "apu-11750-p2",
-        type: "paragraph",
-        text: "Ng Pui Nyinn, Business Relationship Manager for ACCA Maritime Southeast Asia, is scheduled to explain the programme and APU's preparatory course.",
-      },
-      { id: "apu-11750-h1", type: "subheading", text: "Who the session is for" },
-      {
-        id: "apu-11750-p3",
-        type: "paragraph",
-        text: "The announcement specifically names bachelor's students in Accounting and Finance and postgraduate students. Anyone outside those groups should confirm eligibility before registering.",
-      },
-    ],
-    keyFact: {
-      text: "The briefing is scheduled for 12:30 PM to 1:45 PM on Wednesday, 22 July 2026, in Auditorium 7 on Level 3.",
-      sourceIds: ["apu-source-11750"],
-    },
-    whatsNext: [
-      "Submit the official registration form.",
-      "Prepare questions about exemptions, course timing, fees, and eligibility.",
-    ],
-    uncertainties: ["The announcement does not state a registration deadline, fee, or seat limit."],
-    publishedAt: selected.get(11750)!.publishedAt,
-    updatedAt: selected.get(11750)!.modifiedAt,
-    readingMinutes: 3,
-    recommendationReasons: ["You follow professional-development routes linked to APU programmes."],
-    sourceIds: ["apu-source-11750"],
-    imageId: "apu-image-acca",
-    readerReady: true,
-    event: {
-      date: "Wednesday, 22 July 2026",
-      time: "12:30 PM–1:45 PM",
-      venue: "Auditorium 7, Level 3",
-      organiser: "APU and ACCA",
-      speakers: ["Ms Ng Pui Nyinn, Business Relationship Manager, ACCA Maritime Southeast Asia"],
-      price: null,
-      eligibility: "Bachelor's in Accounting & Finance and postgraduate students",
-      deadline: null,
-      registrationUrl:
-        "https://docs.google.com/forms/d/e/1FAIpQLSdSoLdVmAJxJrKpJKQ3LBeav9Ya2xAZLTxtjtlHd9LXRlWzhg/viewform",
-    },
-    originalLinks: [
-      {
-        label: "Register for the briefing",
-        type: "registration",
-        url: "https://docs.google.com/forms/d/e/1FAIpQLSdSoLdVmAJxJrKpJKQ3LBeav9Ya2xAZLTxtjtlHd9LXRlWzhg/viewform",
-      },
-      {
-        label: "Original APU announcement",
-        type: "official",
-        url: selected.get(11750)!.canonicalSourceUrl,
-      },
-    ],
-    sourceContext: contextFor(11750),
-    presentation: {
-      mosaicVariant: "work",
-      storyCardAssetId: "apu-image-acca",
-      readerAssetId: "apu-image-acca",
-      accent: "#7258a6",
-      statusLabel: "Career briefing",
-      imageTreatment: {
-        cropRatio: "4:3",
-        focalPoint: { x: 50, y: 50 },
-        mode: "paper-plate",
-        paperColor: "#ded3ef",
-        caption:
-          "Original MoodBoard career-path illustration used while APU poster rights are under review.",
-        attributionId: "apu-image-acca",
-        decorativeLayers: ["circle-mark"],
-      },
-    },
-  },
-  {
-    id: "apu-story-national-ai-champions",
-    slug: "apu-students-national-ai-competition-champions-2026",
-    status: "published",
-    contentType: "brief",
-    category: "Achievement",
-    topicIds: ["apu-topic-opportunities-innovation"],
-    headline: "SentinAI team wins national engineering AI title",
-    standfirst:
-      "Four APU students took the Engineering Track Category B championship with a privacy-preserving fall-detection system that uses ordinary Wi-Fi signals.",
-    scanSummary:
-      "SentinAI turns changes in Wi-Fi signals into an affordable approach to fall detection for elderly care.",
-    body: [
-      {
-        id: "apu-11729-p1",
-        type: "paragraph",
-        text: "Lavinesh Ravindran, Wong Jia Hern, Ivan Ho Jing Ming, and Chan Hao Wen were named champions in Engineering Track Category B at the National AI Competition 2026.",
-      },
-      {
-        id: "apu-11729-p2",
-        type: "paragraph",
-        text: "Their project, SentinAI, is designed to detect falls through changes in everyday Wi-Fi signals. The team positions it as a privacy-preserving and lower-cost support for independent elderly living.",
-      },
-      { id: "apu-11729-h1", type: "subheading", text: "Why it matters" },
-      {
-        id: "apu-11729-p3",
-        type: "paragraph",
-        text: "The award recognises a project that connects AI engineering with a specific care problem. Further technical and field evidence would be needed to judge accuracy and reliability outside the competition setting.",
-      },
-    ],
-    keyFact: {
-      text: "The four-student SentinAI team won the Engineering Track, Category B, at the National AI Competition 2026.",
-      sourceIds: ["apu-source-11729"],
-    },
-    whatsNext: [
-      "Watch for technical details, validation results, or pilot deployments of SentinAI.",
-    ],
-    uncertainties: [
-      "The announcement does not provide evaluation metrics, deployment status, competition date, or the judging criteria.",
-    ],
-    publishedAt: selected.get(11729)!.publishedAt,
-    updatedAt: selected.get(11729)!.modifiedAt,
-    readingMinutes: 3,
-    recommendationReasons: ["You follow student innovation and applied AI at APU."],
-    sourceIds: ["apu-source-11729"],
-    imageId: "apu-image-champions",
-    readerReady: true,
-    originalLinks: [
-      {
-        label: "Read the full APU news story",
-        type: "official",
-        url: "https://www.apu.edu.my/news/apu-students-crowned-champions-national-ai-competition-2026",
-      },
-      {
-        label: "Original APSpace announcement",
-        type: "official",
-        url: selected.get(11729)!.canonicalSourceUrl,
-      },
-    ],
-    sourceContext: contextFor(11729),
-    presentation: {
-      mosaicVariant: "education",
-      storyCardAssetId: "apu-image-champions",
-      readerAssetId: "apu-image-champions",
-      accent: "#e9b73b",
-      statusLabel: "Achievement",
-      imageTreatment: {
-        cropRatio: "4:3",
-        focalPoint: { x: 50, y: 50 },
-        mode: "paper-plate",
-        paperColor: "#efe2af",
-        caption:
-          "Original MoodBoard science illustration used while APU photography rights are under review.",
-        attributionId: "apu-image-champions",
-        decorativeLayers: ["underline-mark"],
-      },
-    },
-  },
-  {
-    id: "apu-story-jet-partnership",
-    slug: "apu-jet-engineering-smart-partnership-seed-grant",
-    status: "published",
-    contentType: "explainer",
-    category: "Partnership",
-    topicIds: ["apu-topic-opportunities-innovation"],
-    headline: "APU–JET partnership backs an AI-driven SCADA project",
-    standfirst:
-      "A new memorandum links student industry projects and applied research with a RM7,000 seed grant for an AI-driven automation initiative.",
-    scanSummary:
-      "The JET Engineering Solutions agreement combines workplace exposure, applied research, and a named SCADA automation grant.",
-    body: [
-      {
-        id: "apu-11712-p1",
-        type: "paragraph",
-        text: "APU and JET Engineering Solutions have signed a memorandum of understanding focused on engineering education and applied industry work.",
-      },
-      {
-        id: "apu-11712-p2",
-        type: "paragraph",
-        text: "The agreement is intended to give students opportunities to contribute to industry projects, develop practical experience, and participate in applied research.",
-      },
-      { id: "apu-11712-h1", type: "subheading", text: "A grant tied to automation" },
-      {
-        id: "apu-11712-p3",
-        type: "paragraph",
-        text: "JET is providing a RM7,000 industry grant for an AI-driven SCADA automation project. The announcement frames the work as a route for students to develop responses to real engineering challenges.",
-      },
-    ],
-    keyFact: {
-      text: "The partnership includes a RM7,000 industry grant supporting an AI-driven SCADA automation project.",
-      sourceIds: ["apu-source-11712"],
-    },
-    whatsNext: [
-      "Look for the project scope, participating student teams, milestones, and applied-research outputs.",
-    ],
-    uncertainties: [
-      "The announcement does not identify the project timetable, selection process, technical scope, or grant conditions.",
-    ],
-    publishedAt: selected.get(11712)!.publishedAt,
-    updatedAt: selected.get(11712)!.modifiedAt,
-    readingMinutes: 3,
-    recommendationReasons: [
-      "You follow university-industry projects and engineering opportunities.",
-    ],
-    sourceIds: ["apu-source-11712"],
-    imageId: "apu-image-partnership",
-    readerReady: true,
-    originalLinks: [
-      {
-        label: "Read the full APU news story",
-        type: "official",
-        url: "https://www.apu.edu.my/news/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-seed-industry-grant",
-      },
-      {
-        label: "Original APSpace announcement",
-        type: "official",
-        url: selected.get(11712)!.canonicalSourceUrl,
-      },
-    ],
-    sourceContext: contextFor(11712),
-    presentation: {
-      mosaicVariant: "explainer",
-      storyCardAssetId: "apu-image-partnership",
-      readerAssetId: "apu-image-partnership",
-      accent: "#eb604f",
-      statusLabel: "Partnership",
-      imageTreatment: {
-        cropRatio: "4:3",
-        focalPoint: { x: 50, y: 50 },
-        mode: "paper-plate",
-        paperColor: "#f1d6c8",
-        caption:
-          "Original MoodBoard enterprise illustration used while APU photography rights are under review.",
-        attributionId: "apu-image-partnership",
-        decorativeLayers: ["arrow-mark"],
-      },
-    },
-  },
-  {
-    id: "apu-story-muba-hackathon",
-    slug: "muba-blockchain-hackathon-2026",
-    status: "published",
-    contentType: "quick-update",
-    category: "Competition",
-    topicIds: ["apu-topic-opportunities-innovation"],
-    headline: "MUBA opens an online blockchain challenge with a USD 7,000 prize pool",
-    standfirst:
-      "The free inter-university hackathon runs online from 26 August to 6 September, with finalists invited to pitch at APU.",
-    scanSummary:
-      "MUBA combines a fully online build period, a finalist pitch at APU, and prizes advertised at up to USD 7,000.",
-    body: [
-      {
-        id: "apu-11755-p1",
-        type: "paragraph",
-        text: "MUBA Blockchain Hackathon 2026 is inviting student creators and problem-solvers to develop blockchain-based ideas in an inter-university competition.",
-      },
-      {
-        id: "apu-11755-p2",
-        type: "paragraph",
-        text: "The build period is fully online. Finalists are expected to pitch at APU, giving selected teams a separate presentation stage after the remote hackathon.",
-      },
-      {
-        id: "apu-11755-h1",
-        type: "subheading",
-        text: "Check the rules before building",
-      },
-      {
-        id: "apu-11755-p3",
-        type: "paragraph",
-        text: "Registration is advertised as free, and the stated prize pool is up to USD 7,000. Participants should consult the official site for rules, eligibility, judging, and submission requirements.",
-      },
-    ],
-    keyFact: {
-      text: "The online hackathon runs from 26 August to 6 September 2026 and advertises prizes of up to USD 7,000.",
-      sourceIds: ["apu-source-11755"],
-    },
-    whatsNext: [
-      "Review the official rules and register through the MUBA site.",
-      "Confirm team-size, eligibility, submission, and finalist-pitch requirements before starting.",
-    ],
-    uncertainties: [
-      "The APSpace announcement does not state a registration deadline, team rules, eligibility details, or judging criteria.",
-    ],
-    publishedAt: selected.get(11755)!.publishedAt,
-    updatedAt: selected.get(11755)!.modifiedAt,
-    readingMinutes: 3,
-    recommendationReasons: ["You follow student competitions and practical technology challenges."],
-    sourceIds: ["apu-source-11755"],
-    imageId: "apu-image-muba",
-    readerReady: true,
-    event: {
-      date: "26 August–6 September 2026",
-      time: null,
-      venue: "Fully online; finalist pitch at APU",
-      organiser: "MUBA",
-      speakers: [],
-      price: "Free registration",
-      eligibility: null,
-      deadline: null,
-      registrationUrl: "https://mubahack.xyz/",
-    },
-    originalLinks: [
-      { label: "MUBA hackathon details", type: "registration", url: "https://mubahack.xyz/" },
-      {
-        label: "Original APU announcement",
-        type: "official",
-        url: selected.get(11755)!.canonicalSourceUrl,
-      },
-    ],
-    sourceContext: contextFor(11755),
-    presentation: {
-      mosaicVariant: "opportunity-support",
-      storyCardAssetId: "apu-image-muba",
-      readerAssetId: "apu-image-muba",
-      accent: "#128f73",
-      statusLabel: "Open opportunity",
-      imageTreatment: {
-        cropRatio: "4:3",
-        focalPoint: { x: 50, y: 50 },
-        mode: "paper-plate",
-        paperColor: "#d5ead7",
-        caption:
-          "Original MoodBoard learning-systems illustration used while APU poster rights are under review.",
-        attributionId: "apu-image-muba",
-        decorativeLayers: ["spark-mark"],
-      },
-    },
-  },
-  {
-    id: "apu-story-tedx-room-to-breathe",
-    slug: "tedx-asia-pacific-u-room-to-breathe-2026",
-    status: "published",
-    contentType: "brief",
-    category: "Culture",
-    topicIds: ["apu-topic-opportunities-innovation"],
-    headline: "TEDxAsia Pacific U creates a full day of room for new ideas",
-    standfirst:
-      "Twelve speakers, performances, and interactive sessions form a one-day independently organised TEDx programme at APU on 1 August.",
-    scanSummary:
-      "The licensed TEDx event runs from 9:00 AM to 5:00 PM, with tickets advertised from RM50.",
-    body: [
-      {
-        id: "apu-11741-p1",
-        type: "paragraph",
-        text: "TEDxAsia Pacific U 2026 will bring together 12 international speakers, innovators, entrepreneurs, and changemakers under the theme Room to Breathe.",
-      },
-      {
-        id: "apu-11741-p2",
-        type: "paragraph",
-        text: "The programme is advertised as a mix of talks, performances, interactive sessions, networking, and a certificate of attendance. It is a licensed, independently organised TEDx event rather than a conference produced directly by TED.",
-      },
-      { id: "apu-11741-h1", type: "subheading", text: "Plan for a full day" },
-      {
-        id: "apu-11741-p3",
-        type: "paragraph",
-        text: "The event is scheduled for eight hours in Auditorium 6. Tickets begin at RM50, and the announcement says seats are limited.",
-      },
-    ],
-    keyFact: {
-      text: "TEDxAsia Pacific U is scheduled for 9:00 AM to 5:00 PM on Saturday, 1 August 2026, at Auditorium 6 on Level 3.",
-      sourceIds: ["apu-source-11741"],
-    },
-    whatsNext: [
-      "Check the registration form for current ticket tiers and availability.",
-      "Review the final speaker schedule when the organiser publishes it.",
-    ],
-    uncertainties: [
-      "The announcement does not provide the full running order, complete ticket tiers, or a registration deadline.",
-    ],
-    publishedAt: selected.get(11741)!.publishedAt,
-    updatedAt: selected.get(11741)!.modifiedAt,
-    readingMinutes: 3,
-    recommendationReasons: [
-      "You follow campus culture, public ideas, and interdisciplinary events.",
-    ],
-    sourceIds: ["apu-source-11741"],
-    imageId: "apu-image-tedx",
-    readerReady: true,
-    event: {
-      date: "Saturday, 1 August 2026",
-      time: "9:00 AM–5:00 PM",
-      venue: "Auditorium 6, Level 3, Asia Pacific University",
-      organiser: "TEDxAsia Pacific U",
-      speakers: ["12 speakers; full line-up listed by the organiser"],
-      price: "Tickets from RM50",
-      eligibility: null,
-      deadline: null,
-      registrationUrl: "https://forms.gle/owrkyeodo3btsXmW7",
-    },
-    originalLinks: [
-      {
-        label: "Register for TEDxAsia Pacific U",
-        type: "registration",
-        url: "https://forms.gle/owrkyeodo3btsXmW7",
-      },
-      {
-        label: "Original APU announcement",
-        type: "official",
-        url: selected.get(11741)!.canonicalSourceUrl,
-      },
-    ],
-    sourceContext: contextFor(11741),
-    presentation: {
-      mosaicVariant: "culture-support",
-      storyCardAssetId: "apu-image-tedx",
-      readerAssetId: "apu-image-tedx",
-      accent: "#eb604f",
-      statusLabel: "Campus culture",
-      imageTreatment: {
-        cropRatio: "4:3",
-        focalPoint: { x: 50, y: 50 },
-        mode: "paper-plate",
-        paperColor: "#f7d2c9",
-        caption:
-          "Original MoodBoard culture illustration used while APU poster rights are under review.",
-        attributionId: "apu-image-tedx",
-        decorativeLayers: ["tape-mark"],
-      },
-    },
-  },
-]);
+const categoryLabel = (category: NormalizedUniversityNews["primaryCategory"]) =>
+  ({
+    ai: "Artificial Intelligence",
+    academic: "Academic",
+    achievements: "Achievement",
+    announcements: "Announcement",
+    careers: "Careers",
+    community: "Community",
+    competitions: "Competition",
+    conferences: "Conference",
+    culture: "Culture",
+    events: "Event",
+    partnerships: "Partnership",
+    research: "Research",
+    scholarships: "Opportunity",
+    technology: "Technology",
+    workshops: "Workshop",
+  })[category];
 
-const topic = topicSchema.parse({
-  id: "apu-topic-opportunities-innovation",
-  slug: "apu-opportunities-innovation",
-  title: "APU Opportunities & Innovation",
-  framingHeadline: "From workshops and competitions to recognition and industry partnerships",
-  description:
-    "Six verified APU announcements connect practical learning, professional pathways, student achievement, industry collaboration, competition, and campus culture.",
-  category: "Campus",
-  storyIds: stories.map((story) => story.id),
-  featuredStoryIds: stories.slice(0, 4).map((story) => story.id),
-  keyContext: {
-    label: "How to read this edition",
-    points: [
-      "Events and registrations can change after an announcement is published, so confirm availability at the official link.",
-      "Achievement and partnership posts describe announced outcomes; technical performance and project delivery need separate evidence.",
-    ],
-    sourceIds: sources.map((source) => source.id),
-  },
-  recommendationReason: "Curated from verified APU announcements",
-  heroImageId: "apu-image-topic-cover",
-});
+const standfirstFor = (record: NormalizedUniversityNews, topic: TopicDefinition) => {
+  const subject = titleFor(record.sourceId).replace(/[.!?]+$/, "");
+  const templates: Record<NormalizedUniversityNews["primaryCategory"], string> = {
+    achievements: `APU's announcement records “${subject}” and places the result within the university's wider record of student and institutional achievement.`,
+    partnerships: `APU reports “${subject}” as a collaboration intended to connect university activity with external expertise or opportunity.`,
+    competitions: `This APU competition update follows “${subject}”, with the original result and supporting details retained at the source.`,
+    careers: `This APU careers update highlights “${subject}” as part of a wider route into professional skills, credentials or industry exposure.`,
+    community: `APU's account of “${subject}” connects campus participation with community or environmental impact.`,
+    culture: `This Campus brief places “${subject}” within the university's cultural, sporting and shared student life.`,
+    conferences: `APU's announcement presents “${subject}” as a forum for ideas, research or public exchange.`,
+    workshops: `This practical-learning announcement covers “${subject}” and keeps the organiser's full participation details linked.`,
+    technology: `This technology brief follows “${subject}” through APU's own announcement and associated original media.`,
+    ai: `This digital-learning update covers “${subject}” and retains APU's original record for verification.`,
+    research: `This research brief indexes “${subject}” within ${topic.title}.`,
+    academic: `This academic update covers “${subject}” and preserves the original university source.`,
+    events: `This event brief indexes “${subject}” with its original APU source and available action links.`,
+    scholarships: `This opportunity brief covers “${subject}” and directs readers to the official details.`,
+    announcements: `This Campus record indexes “${subject}” and preserves its publication context.`,
+  };
+  return templates[record.primaryCategory];
+};
 
-const edition = referenceEditionSchema.parse({
-  id: "apu-edition-022",
-  editionNumber: 22,
-  section: "Campus",
-  date: "2026-07-16",
-  updatedAt: "2026-07-16T16:00:00Z",
-  featuredTopicId: topic.id,
-  title: topic.title,
-  framingHeadline: topic.framingHeadline,
-  primaryStoryIds: stories.slice(0, 4).map((story) => story.id),
-  supportingStoryIds: stories.slice(4).map((story) => story.id),
-  interlude: {
-    type: "key-context",
-    label: "Key context",
-    points: [
+const generatedStoryFor = (record: NormalizedUniversityNews) => {
+  const placement = primaryPlacement.get(record.sourceId)!;
+  const variant = variantByPosition[placement.position];
+  const style = variantStyle[variant];
+  const storyId = storyIdBySourceId.get(record.sourceId)!;
+  const sourceId = `apu-source-${record.sourceId}`;
+  const links = originalLinksFor(record);
+  const publishedLabel = new Intl.DateTimeFormat("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "Asia/Kuala_Lumpur",
+  }).format(new Date(record.publishedAt));
+  return {
+    id: storyId,
+    slug: `${slugify(titleFor(record.sourceId))}-${record.sourceId}`,
+    status: record.changedAfterPublication ? ("updated" as const) : ("published" as const),
+    contentType:
+      record.primaryCategory === "partnerships"
+        ? ("explainer" as const)
+        : ["achievements", "research", "academic"].includes(record.primaryCategory)
+          ? ("brief" as const)
+          : ("quick-update" as const),
+    category: categoryLabel(record.primaryCategory),
+    topicIds: topicMembership.get(record.sourceId)!,
+    headline: titleFor(record.sourceId),
+    standfirst: standfirstFor(record, placement.topic),
+    scanSummary: `A source-linked Campus brief from ${placement.topic.title}, published ${publishedLabel}.`,
+    body: [
       {
-        statement: "Registration details are time-sensitive.",
-        context:
-          "Check the organiser's link before making travel, payment, or scheduling decisions.",
-        sourceId: "apu-source-11759",
+        id: `apu-${record.sourceId}-p1`,
+        type: "paragraph" as const,
+        text: `APU published “${titleFor(record.sourceId)}” as a ${categoryLabel(record.primaryCategory).toLowerCase()} announcement. MoodBoard retains it because it contributes to the ${placement.topic.title} folio.`,
       },
       {
-        statement: "Announcements are starting points, not independent evaluations.",
-        context:
-          "Awards, grants, and project claims are presented as reported by APU; performance evidence may follow later.",
-        sourceId: "apu-source-11729",
+        id: `apu-${record.sourceId}-p2`,
+        type: "paragraph" as const,
+        text: `The source record was published on ${publishedLabel}${record.changedAfterPublication ? " and was later updated" : ""}. Its complete account, named participants and supporting detail remain available through the original APSpace link below.`,
+      },
+      {
+        id: `apu-${record.sourceId}-h1`,
+        type: "subheading" as const,
+        text: "Why it sits in this folio",
+      },
+      {
+        id: `apu-${record.sourceId}-p3`,
+        type: "paragraph" as const,
+        text: `${placement.topic.description} This placement considers the full source text, available links, organiser context, classification signals and the accompanying announcement image.`,
       },
     ],
-  },
-  colophon: {
-    heading: "End of campus edition 022",
-    storyCount: 6,
-    updateLabel: "Verified 16 July 2026",
-    refreshNote: "This finite edition changes only after source and rights review.",
-  },
-});
+    keyFact: {
+      text: `APU published this source record on ${publishedLabel}.`,
+      sourceIds: [sourceId],
+    },
+    whatsNext: [
+      links.some((link) => link.type === "registration")
+        ? "Check the linked registration or event page for current availability and requirements."
+        : "Read the original APU announcement for the complete names, results and supporting detail.",
+    ],
+    uncertainties: [
+      "This concise archive brief is source-linked but has not received the same manual line-by-line fact review as the six lead Edition 022 stories.",
+    ],
+    publishedAt: record.publishedAt,
+    updatedAt: record.modifiedAt,
+    readingMinutes: 2,
+    recommendationReasons: [placement.topic.recommendationReason],
+    sourceIds: [sourceId],
+    imageId: imageIdFor(record.sourceId),
+    readerReady: true,
+    ...(eventFor(record) ? { event: eventFor(record) } : {}),
+    originalLinks: links,
+    sourceContext: {
+      sourceId: record.sourceId,
+      originalTitle: titleFor(record.sourceId),
+      contentHash: record.contentHash,
+      verificationStatus: "needs-review" as const,
+    },
+    presentation: {
+      mosaicVariant: variant,
+      storyCardAssetId: imageIdFor(record.sourceId),
+      readerAssetId: imageIdFor(record.sourceId),
+      accent: style.accent,
+      statusLabel: categoryLabel(record.primaryCategory),
+      imageTreatment: {
+        cropRatio: "4:3",
+        focalPoint: { x: 50, y: 50 },
+        mode: "paper-plate" as const,
+        paperColor: style.paper,
+        caption: `Original image published with APU's “${titleFor(record.sourceId)}” announcement.`,
+        attributionId: imageIdFor(record.sourceId),
+        decorativeLayers: style.layers,
+      },
+    },
+  };
+};
 
-const imageBlueprints = [
-  {
-    id: "apu-image-topic-cover",
-    topicId: "apu-topic-opportunities-innovation",
-    sourceId: 11712,
-    sourceFile: "assets/source/university-v2-2/apu-jet-partnership.png",
-    creator: "Asia Pacific University (APU)",
-    alt: "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
-    caption: "The APU and JET Engineering Solutions memorandum signing.",
-    width: 905,
-    height: 547,
-    derivativeFit: "cover",
-  },
-  {
-    id: "apu-image-prompt",
-    storyId: "apu-story-prompt-to-pipeline",
-    sourceId: 11759,
-    sourceFile: "assets/source/university-v2-2/prompt-to-pipeline.jpg",
-    creator: "Asia Pacific Analytics Club (APAC) and Asia Pacific University (APU)",
-    alt: "Blue-and-white Prompt to Pipeline workshop poster with the date, time, Auditorium 2 location, registration QR code, and speaker Christine Tee holding a microphone",
-    caption: "The official Prompt to Pipeline workshop poster.",
-    width: 905,
-    height: 547,
-  },
-  {
-    id: "apu-image-acca",
-    storyId: "apu-story-acca-accelerate",
-    sourceId: 11750,
-    sourceFile: "assets/source/university-v2-2/acca-accelerate.jpg",
-    creator: "Asia Pacific University (APU) and ACCA",
-    alt: "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
-    caption: "The official ACCA Accelerate Programme 2026 briefing poster.",
-    width: 905,
-    height: 547,
-  },
-  {
-    id: "apu-image-champions",
-    storyId: "apu-story-national-ai-champions",
-    sourceId: 11729,
-    sourceFile: "assets/source/university-v2-2/national-ai-champions.jpg",
-    creator: "Asia Pacific University (APU)",
-    alt: "Blue congratulatory graphic showing four APU student champions holding medals and awards beside National AI Competition 2026 Engineering Category B signage",
-    caption: "APU's four National AI Competition 2026 Engineering Category B champions.",
-    width: 905,
-    height: 548,
-  },
-  {
-    id: "apu-image-partnership",
-    storyId: "apu-story-jet-partnership",
-    sourceId: 11712,
-    sourceFile: "assets/source/university-v2-2/apu-jet-partnership.png",
-    creator: "Asia Pacific University (APU)",
-    alt: "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
-    caption: "Representatives mark the APU and JET Engineering Solutions memorandum signing.",
-    width: 905,
-    height: 547,
-  },
-  {
-    id: "apu-image-muba",
-    storyId: "apu-story-muba-hackathon",
-    sourceId: 11755,
-    sourceFile: "assets/source/university-v2-2/muba-hackathon.png",
-    creator: "MUBA and Asia Pacific University (APU)",
-    alt: "Green MUBA Blockchain Hackathon poster listing an online event from 26 August to 6 September, a finalist pitch at APU, a prize pool up to USD 7,000, and a registration QR code",
-    caption: "The official MUBA Blockchain Hackathon 2026 poster.",
-    width: 905,
-    height: 547,
-  },
-  {
-    id: "apu-image-tedx",
-    storyId: "apu-story-tedx-room-to-breathe",
-    sourceId: 11741,
-    sourceFile: "assets/source/university-v2-2/tedx-room-to-breathe.png",
-    creator: "TEDxAsia Pacific U",
-    alt: "Black-and-red TEDxAsia Pacific U Room to Breathe poster with portraits of 12 speakers, event details for 1 August 2026, and a registration QR code",
-    caption: "The official TEDxAsia Pacific U Room to Breathe event poster.",
-    width: 905,
-    height: 547,
-  },
-] as const;
+const curatedBySourceId = new Map(
+  curatedStories.map((story) => [story.sourceContext!.sourceId, story]),
+);
+const stories = referenceStorySchema.array().parse(
+  normalized
+    .toSorted((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+    .map((record) => {
+      const curated = curatedBySourceId.get(record.sourceId);
+      if (!curated) return generatedStoryFor(record);
+      return {
+        ...curated,
+        topicIds: topicMembership.get(record.sourceId)!,
+        sourceContext: {
+          ...curated.sourceContext,
+          originalTitle: titleFor(record.sourceId),
+          contentHash: record.contentHash,
+        },
+        presentation: {
+          ...curated.presentation,
+          imageTreatment: {
+            ...curated.presentation.imageTreatment,
+            caption: `Original image published with APU's “${titleFor(record.sourceId)}” announcement.`,
+          },
+        },
+      };
+    }),
+);
 
-const images = referenceImageSchema.array().parse(
-  imageBlueprints.map((image) => {
-    const source = selected.get(image.sourceId)!;
-    const derivativeFit = "derivativeFit" in image ? image.derivativeFit : "contain";
-    return {
-      id: image.id,
-      roles: "storyId" in image ? ["story-card", "reader-hero"] : ["topic-cover"],
-      ...("storyId" in image ? { storyId: image.storyId } : { topicId: image.topicId }),
-      sourceFile: image.sourceFile,
-      sourcePageUrl: source.canonicalSourceUrl,
-      creator: image.creator,
-      sourceType: "publisher-provided-media",
-      derivativeFit,
-      ownership:
-        "Public APSpace announcement media approved by the repository owner for this university Campus edition",
-      license: "Publisher media used with repository-owner authorization",
-      licenseUrl: source.canonicalSourceUrl,
-      attribution: `Source: ${image.creator} via APSpace`,
-      retrievedAt: "2026-07-16",
-      modifications: [
-        "stored locally",
-        derivativeFit === "cover"
-          ? "attention-cropped for the tall topic cover"
-          : "resized without content cropping",
-        "converted to AVIF and WebP",
+const sources = newsSourceSchema.array().parse(
+  normalized.map((record) => ({
+    id: `apu-source-${record.sourceId}`,
+    publisher: "Asia Pacific University (APU)",
+    title: titleFor(record.sourceId),
+    url: record.canonicalSourceUrl,
+    sourceRole: "official" as const,
+    publishedAt: record.publishedAt,
+    updatedAt: record.modifiedAt,
+    accessedAt: ACCESSED_AT,
+  })),
+);
+
+const imageRecordFor = (
+  sourceId: number,
+  id: string,
+  role: "story" | "topic",
+  topicId?: string,
+) => {
+  const item = indexById.get(sourceId)!;
+  const derivativeFit = role === "topic" ? ("cover" as const) : ("contain" as const);
+  const title = titleFor(sourceId);
+  return {
+    id,
+    roles: role === "topic" ? (["topic-cover"] as const) : (["story-card", "reader-hero"] as const),
+    ...(role === "topic" ? { topicId } : { storyId: storyIdBySourceId.get(sourceId)! }),
+    sourceFile: sourceFileFor(sourceId),
+    sourcePageUrl: item.canonicalSourceUrl,
+    creator: "Asia Pacific University (APU) and credited announcement partners",
+    sourceType: "publisher-provided-media" as const,
+    derivativeFit,
+    ownership:
+      "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    license: "Publisher media used with repository-owner authorization",
+    licenseUrl: item.canonicalSourceUrl,
+    attribution: "Source: Asia Pacific University (APU) via APSpace",
+    retrievedAt: "2026-07-16",
+    modifications: [
+      "stored locally",
+      derivativeFit === "cover"
+        ? "attention-cropped for the topic-cover role"
+        : "resized without content cropping",
+      "converted to AVIF and WebP",
+    ],
+    crop:
+      derivativeFit === "cover"
+        ? "attention crop from the full announcement image"
+        : "full source image retained inside responsive 4:3 derivatives",
+    focalPoint: { x: 50, y: 50 },
+    alt: reviewedAlt.get(sourceId) ?? `Official APU announcement image for “${title}”.`,
+    caption:
+      role === "topic"
+        ? `Topic-cover treatment using original APU media from “${title}”.`
+        : `Original image published with APU's “${title}” announcement.`,
+    width: item.media.width!,
+    height: item.media.height!,
+    derivatives: {
+      webp640: `/assets/editorial/${id}-640.webp`,
+      webp1280: `/assets/editorial/${id}-1280.webp`,
+      avif640: `/assets/editorial/${id}-640.avif`,
+      avif1280: `/assets/editorial/${id}-1280.avif`,
+    },
+  };
+};
+
+const storyImages = normalized.map((record) =>
+  imageRecordFor(record.sourceId, imageIdFor(record.sourceId), "story"),
+);
+const topicCoverImages = topicDefinitions.map((definition, indexPosition) =>
+  imageRecordFor(
+    definition.coverSourceId,
+    indexPosition === 0 ? "apu-image-topic-cover" : `apu-topic-cover-${definition.slug}`,
+    "topic",
+    topicIdFor(definition),
+  ),
+);
+const images = referenceImageSchema.array().parse([...storyImages, ...topicCoverImages]);
+
+const topics = topicSchema.array().parse(
+  topicDefinitions.map((definition, indexPosition) => ({
+    id: topicIdFor(definition),
+    slug: definition.slug,
+    title: definition.title,
+    framingHeadline: definition.framingHeadline,
+    description: definition.description,
+    category: definition.category,
+    storyIds: definition.sourceIds.map((sourceId) => storyIdBySourceId.get(sourceId)!),
+    featuredStoryIds: definition.sourceIds
+      .slice(0, 4)
+      .map((sourceId) => storyIdBySourceId.get(sourceId)!),
+    keyContext: {
+      label: "Editorial context",
+      points: [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication.",
       ],
-      crop:
-        derivativeFit === "cover"
-          ? "attention crop from the full signing photograph"
-          : "full source image retained inside responsive 4:3 derivatives",
-      focalPoint: { x: 50, y: 50 },
-      alt: image.alt,
-      caption: image.caption,
-      width: image.width,
-      height: image.height,
-      derivatives: {
-        webp640: `/assets/editorial/${image.id}-640.webp`,
-        webp1280: `/assets/editorial/${image.id}-1280.webp`,
-        avif640: `/assets/editorial/${image.id}-640.avif`,
-        avif1280: `/assets/editorial/${image.id}-1280.avif`,
+      sourceIds: definition.sourceIds.slice(0, 2).map((sourceId) => `apu-source-${sourceId}`),
+    },
+    recommendationReason: definition.recommendationReason,
+    heroImageId:
+      indexPosition === 0 ? "apu-image-topic-cover" : `apu-topic-cover-${definition.slug}`,
+  })),
+);
+
+const editions = referenceEditionSchema.array().parse(
+  topicDefinitions.map((definition, indexPosition) => {
+    const storyIds = definition.sourceIds.map((sourceId) => storyIdBySourceId.get(sourceId)!);
+    return {
+      id: `apu-edition-${String(22 + indexPosition).padStart(3, "0")}`,
+      editionNumber: 22 + indexPosition,
+      section: "Campus",
+      date: "2026-07-16",
+      updatedAt: ACCESSED_AT,
+      featuredTopicId: topicIdFor(definition),
+      title: definition.title,
+      framingHeadline: definition.framingHeadline,
+      primaryStoryIds: storyIds.slice(0, 4),
+      supportingStoryIds: storyIds.slice(4, 6),
+      interlude: {
+        type: "key-context" as const,
+        label: "Key context",
+        points: [
+          {
+            statement: "Read announcements in their source context.",
+            context:
+              "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
+            sourceId: `apu-source-${definition.sourceIds[0]}`,
+          },
+          {
+            statement: "Time-sensitive details may change.",
+            context:
+              "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+            sourceId: `apu-source-${definition.sourceIds[1]}`,
+          },
+        ],
+      },
+      colophon: {
+        heading: `End of campus folio ${String(22 + indexPosition).padStart(3, "0")}`,
+        storyCount: 6,
+        updateLabel: "Verified 16 July 2026",
+        refreshNote: "This finite folio changes only after source and editorial review.",
       },
     };
   }),
@@ -768,9 +751,10 @@ const images = referenceImageSchema.array().parse(
 
 await mkdir(FOLIO_ROOT, { recursive: true });
 await Promise.all([
-  writeJson(path.join(FOLIO_ROOT, "edition.json"), edition),
+  writeJson(path.join(FOLIO_ROOT, "edition.json"), editions[0]),
+  writeJson(path.join(FOLIO_ROOT, "editions.json"), editions),
   writeJson(path.join(FOLIO_ROOT, "stories.json"), stories),
-  writeJson(path.join(FOLIO_ROOT, "topics.json"), [topic]),
+  writeJson(path.join(FOLIO_ROOT, "topics.json"), topics),
   writeJson(path.join(FOLIO_ROOT, "sources.json"), sources),
   writeJson(path.join(FOLIO_ROOT, "images.json"), images),
 ]);
@@ -781,17 +765,19 @@ const [baseStories, baseTopics, baseSources, baseEditions] = await Promise.all([
   readJson(path.join(BASE_ROOT, "sources.json")) as Promise<unknown[]>,
   readJson(path.join(BASE_ROOT, "editions.json")) as Promise<unknown[]>,
 ]);
-const snapshotEdition = editionSchema.parse({
-  id: "edition-2026-07-16-university-v2-2-022",
-  editionNumber: 22,
-  section: "Campus",
-  date: "2026-07-16",
-  featuredTopicId: topic.id,
-  supportingStoryIds: stories.map((story) => story.id),
-  storyCount: 6,
-  updatedAt: edition.updatedAt,
-  colophon: edition.colophon.refreshNote,
-});
+const snapshotEditions = editionSchema.array().parse(
+  editions.map((edition) => ({
+    id: `edition-2026-07-16-university-v2-2-${String(edition.editionNumber).padStart(3, "0")}`,
+    editionNumber: edition.editionNumber,
+    section: "Campus",
+    date: edition.date,
+    featuredTopicId: edition.featuredTopicId,
+    supportingStoryIds: [...edition.primaryStoryIds, ...edition.supportingStoryIds],
+    storyCount: 6,
+    updatedAt: edition.updatedAt,
+    colophon: edition.colophon.refreshNote,
+  })),
+);
 await Promise.all([
   writeJson(
     path.join(SNAPSHOT_ROOT, "stories.json"),
@@ -799,7 +785,7 @@ await Promise.all([
   ),
   writeJson(
     path.join(SNAPSHOT_ROOT, "topics.json"),
-    topicSchema.array().parse([...baseTopics, topic]),
+    topicSchema.array().parse([...baseTopics, ...topics]),
   ),
   writeJson(
     path.join(SNAPSHOT_ROOT, "sources.json"),
@@ -807,23 +793,27 @@ await Promise.all([
   ),
   writeJson(
     path.join(SNAPSHOT_ROOT, "editions.json"),
-    editionSchema.array().parse([...baseEditions, snapshotEdition]),
+    editionSchema.array().parse([...baseEditions, ...snapshotEditions]),
   ),
   cp(path.join(BASE_ROOT, "corrections.json"), path.join(SNAPSHOT_ROOT, "corrections.json")),
   cp(path.join(BASE_ROOT, "research-log.md"), path.join(SNAPSHOT_ROOT, "research-log.md")),
   writeJson(path.join(SNAPSHOT_ROOT, "snapshot-manifest.json"), {
     snapshotId: SNAPSHOT_ID,
     baseSnapshotId: "2026-07-16-v2-1",
-    productionEditionId: snapshotEdition.id,
+    productionEditionId: snapshotEditions[0].id,
+    campusEditionIds: snapshotEditions.map((edition) => edition.id),
     folioPackage: `content/snapshots/${SNAPSHOT_ID}/folio`,
     createdAt: ACCESSED_AT,
     immutable: true,
     campusRoute: "/campus",
+    campusTopicRoute: "/campus/:topicSlug",
+    storyCount: stories.length,
+    topicCount: topics.length,
     imageApproval:
-      "Six selected APSpace originals approved by the repository owner for Campus use.",
+      "All 70 extracted APSpace originals approved by the repository owner for this Campus collection.",
   }),
 ]);
 
 console.log(
-  `Built Edition 022 in ${path.relative(ROOT, SNAPSHOT_ROOT)} with ${stories.length} curated stories.`,
+  `Built ${editions.length} Campus folios with ${stories.length} unique stories, ${topics.length} topics and ${images.length} image roles.`,
 );

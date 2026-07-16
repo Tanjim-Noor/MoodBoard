@@ -6,26 +6,15 @@
     "framingHeadline": "The new AI race is about useful work, not just bigger models",
     "description": "Product releases and infrastructure bets are moving AI from novelty toward daily routines, while governance still trails adoption.",
     "category": "Technology & AI",
-    "storyIds": [
-      "story-gpt56",
-      "story-inference-chip",
-      "story-facebook-ai",
-      "story-google-ai"
-    ],
-    "featuredStoryIds": [
-      "story-gpt56",
-      "story-inference-chip"
-    ],
+    "storyIds": ["story-gpt56", "story-inference-chip", "story-facebook-ai", "story-google-ai"],
+    "featuredStoryIds": ["story-gpt56", "story-inference-chip"],
     "keyDisagreement": {
       "label": "Capability versus control",
       "positions": [
         "Vendors are shipping broader capability into daily products.",
         "Workplace evidence shows governance and user literacy are still catching up."
       ],
-      "sourceIds": [
-        "src-openai-gpt56",
-        "src-tr-legal-ai"
-      ]
+      "sourceIds": ["src-openai-gpt56", "src-tr-legal-ai"]
     },
     "recommendationReason": "Because you follow practical AI, product design, and the future of work."
   },
@@ -36,25 +25,15 @@
     "framingHeadline": "Work is being reorganised by weak growth, scarce skills, and uneven AI adoption",
     "description": "Official labour data and employer-led training show a market where opportunity depends increasingly on adaptable skills.",
     "category": "Work & Careers",
-    "storyIds": [
-      "story-oecd-jobs",
-      "story-us-jobs",
-      "story-legal-ai",
-      "story-workforce-academy"
-    ],
-    "featuredStoryIds": [
-      "story-oecd-jobs"
-    ],
+    "storyIds": ["story-oecd-jobs", "story-us-jobs", "story-legal-ai", "story-workforce-academy"],
+    "featuredStoryIds": ["story-oecd-jobs"],
     "keyDisagreement": {
       "label": "Substitution versus capacity",
       "positions": [
         "Some workers see AI as a threat to task security.",
         "Employers increasingly describe AI and training as capacity-building responses to shortages."
       ],
-      "sourceIds": [
-        "src-oecd-employment",
-        "src-tr-legal-ai"
-      ]
+      "sourceIds": ["src-oecd-employment", "src-tr-legal-ai"]
     },
     "recommendationReason": "Because you follow job signals, learning pathways, and workplace technology."
   },
@@ -71,19 +50,14 @@
       "story-malaysia-blueprint",
       "story-uk-student-loans"
     ],
-    "featuredStoryIds": [
-      "story-australia-students"
-    ],
+    "featuredStoryIds": ["story-australia-students"],
     "keyDisagreement": {
       "label": "Expansion versus sustainability",
       "positions": [
         "National strategies frame higher education as a growth and mobility engine.",
         "Sector bodies warn that access goals are hard to sustain when funding per student erodes."
       ],
-      "sourceIds": [
-        "src-malaysia-he-blueprint",
-        "src-uuk-loans"
-      ]
+      "sourceIds": ["src-malaysia-he-blueprint", "src-uuk-loans"]
     },
     "recommendationReason": "Because education policy affects your study, mobility, and career choices."
   },
@@ -94,25 +68,15 @@
     "framingHeadline": "Humanitarian systems are carrying more pressure with less room to act",
     "description": "Aid restrictions, funding cuts, and diplomatic realignment are changing both immediate relief and regional influence.",
     "category": "World",
-    "storyIds": [
-      "story-women-aid",
-      "story-gaza-aid",
-      "story-yemen",
-      "story-russia-asean"
-    ],
-    "featuredStoryIds": [
-      "story-women-aid"
-    ],
+    "storyIds": ["story-women-aid", "story-gaza-aid", "story-yemen", "story-russia-asean"],
+    "featuredStoryIds": ["story-women-aid"],
     "keyDisagreement": {
       "label": "Access versus political leverage",
       "positions": [
         "Humanitarian agencies argue that access and funding must follow need.",
         "Governments continue to use aid, borders, and partnerships as instruments of policy."
       ],
-      "sourceIds": [
-        "src-ap-women-aid",
-        "src-un-gaza"
-      ]
+      "sourceIds": ["src-ap-women-aid", "src-un-gaza"]
     },
     "recommendationReason": "Because these decisions reshape civilian safety and Southeast Asian diplomacy."
   },
@@ -129,19 +93,14 @@
       "story-malaysia-thailand",
       "story-malaysia-investment"
     ],
-    "featuredStoryIds": [
-      "story-imf-outlook"
-    ],
+    "featuredStoryIds": ["story-imf-outlook"],
     "keyDisagreement": {
       "label": "Resilience versus fragility",
       "positions": [
         "Headline growth projections suggest the economy is absorbing shocks.",
         "Business groups warn that fragmentation, energy constraints, and policy uncertainty can still derail investment."
       ],
-      "sourceIds": [
-        "src-imf-weo",
-        "src-apec-abac"
-      ]
+      "sourceIds": ["src-imf-weo", "src-apec-abac"]
     },
     "recommendationReason": "Because regional growth, investment, and Malaysia's position affect daily opportunity."
   },
@@ -158,19 +117,14 @@
       "story-webb-planet",
       "story-world-cup-air"
     ],
-    "featuredStoryIds": [
-      "story-euclid-quasars"
-    ],
+    "featuredStoryIds": ["story-euclid-quasars"],
     "keyDisagreement": {
       "label": "Discovery versus interpretation",
       "positions": [
         "New observations extend the catalogue of what scientists can detect.",
         "The physical mechanisms behind those observations still depend on models and follow-up evidence."
       ],
-      "sourceIds": [
-        "src-nasa-euclid",
-        "src-nasa-solar"
-      ]
+      "sourceIds": ["src-nasa-euclid", "src-nasa-solar"]
     },
     "recommendationReason": "Because the methods behind discoveries matter as much as the headlines."
   },
@@ -187,19 +141,14 @@
       "story-clarreo",
       "story-western-pacific-air"
     ],
-    "featuredStoryIds": [
-      "story-el-nino"
-    ],
+    "featuredStoryIds": ["story-el-nino"],
     "keyDisagreement": {
       "label": "Forecast certainty versus impact uncertainty",
       "positions": [
         "Climate centres see a clear strengthening El Niño signal.",
         "The timing and local severity of impacts still vary by region and interacting weather systems."
       ],
-      "sourceIds": [
-        "src-wmo-el-nino",
-        "src-who-air-pollution"
-      ]
+      "sourceIds": ["src-wmo-el-nino", "src-who-air-pollution"]
     },
     "recommendationReason": "Because climate signals become practical choices in health, travel, food, and cities."
   },
@@ -216,19 +165,14 @@
       "story-sudan-museum",
       "story-vanda-programme"
     ],
-    "featuredStoryIds": [
-      "story-triennale"
-    ],
+    "featuredStoryIds": ["story-triennale"],
     "keyDisagreement": {
       "label": "Spectacle versus stewardship",
       "positions": [
         "Major exhibitions use immersive spectacle to draw new publics.",
         "Heritage work prioritises continuity, documentation, and protection over novelty."
       ],
-      "sourceIds": [
-        "src-designmuseum-esdevlin",
-        "src-unesco-sudan-museum"
-      ]
+      "sourceIds": ["src-designmuseum-esdevlin", "src-unesco-sudan-museum"]
     },
     "recommendationReason": "Because visual culture reveals how societies choose what to foreground and preserve."
   },
@@ -245,19 +189,14 @@
       "story-trachoma",
       "story-climate-migration-health"
     ],
-    "featuredStoryIds": [
-      "story-dementia-risk"
-    ],
+    "featuredStoryIds": ["story-dementia-risk"],
     "keyDisagreement": {
       "label": "Personal action versus structural support",
       "positions": [
         "Updated guidance identifies modifiable risks and practical interventions.",
         "Coverage data shows outcomes still depend on funding, trust, conflict, and access to services."
       ],
-      "sourceIds": [
-        "src-who-dementia",
-        "src-who-immunisation"
-      ]
+      "sourceIds": ["src-who-dementia", "src-who-immunisation"]
     },
     "recommendationReason": "Because practical wellbeing advice needs the public-health context behind it."
   },
@@ -288,17 +227,14 @@
         "Better tools can expand useful work and create new roles.",
         "Adoption can still displace tasks and weaken worker control."
       ],
-      "sourceIds": [
-        "ref-source-microsoft-magenticlite",
-        "ref-source-ilo-genai-brief"
-      ]
+      "sourceIds": ["ref-source-microsoft-magenticlite", "ref-source-ilo-genai-brief"]
     },
     "recommendationReason": "Because you follow practical AI and the future of work.",
     "heroImageId": "ref-image-topic-cover"
   },
   {
     "id": "apu-topic-opportunities-innovation",
-    "slug": "apu-opportunities-innovation",
+    "slug": "opportunities-innovation",
     "title": "APU Opportunities & Innovation",
     "framingHeadline": "From workshops and competitions to recognition and industry partnerships",
     "description": "Six verified APU announcements connect practical learning, professional pathways, student achievement, industry collaboration, competition, and campus culture.",
@@ -318,21 +254,366 @@
       "apu-story-jet-partnership"
     ],
     "keyContext": {
-      "label": "How to read this edition",
+      "label": "Editorial context",
       "points": [
-        "Events and registrations can change after an announcement is published, so confirm availability at the official link.",
-        "Achievement and partnership posts describe announced outcomes; technical performance and project delivery need separate evidence."
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
       ],
-      "sourceIds": [
-        "apu-source-11759",
-        "apu-source-11750",
-        "apu-source-11729",
-        "apu-source-11712",
-        "apu-source-11755",
-        "apu-source-11741"
-      ]
+      "sourceIds": ["apu-source-11759", "apu-source-11750"]
     },
     "recommendationReason": "Curated from verified APU announcements",
     "heroImageId": "apu-image-topic-cover"
+  },
+  {
+    "id": "apu-topic-ai-digital-futures",
+    "slug": "ai-digital-futures",
+    "title": "AI & Digital Futures",
+    "framingHeadline": "Students build with AI, blockchain, cloud platforms, robotics and design tools",
+    "description": "This folio follows the university's practical digital work, from skills programmes and education partnerships to student-built systems and robotics results.",
+    "category": "Technology",
+    "storyIds": [
+      "apu-story-11744",
+      "apu-story-11677",
+      "apu-story-11460",
+      "apu-story-11210",
+      "apu-story-11227",
+      "apu-story-11162"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11744",
+      "apu-story-11677",
+      "apu-story-11460",
+      "apu-story-11210"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11744", "apu-source-11677"]
+    },
+    "recommendationReason": "For readers following applied AI and digital learning at APU",
+    "heroImageId": "apu-topic-cover-ai-digital-futures"
+  },
+  {
+    "id": "apu-topic-cybersecurity-technical-excellence",
+    "slug": "cybersecurity-technical-excellence",
+    "title": "Cybersecurity & Technical Excellence",
+    "framingHeadline": "Training, capture-the-flag contests and forensic challenges turn skills into evidence",
+    "description": "Six announcements show how APU students practise defensive thinking, competitive problem-solving and technical investigation across regional cyber events.",
+    "category": "Cybersecurity",
+    "storyIds": [
+      "apu-story-11680",
+      "apu-story-11628",
+      "apu-story-11605",
+      "apu-story-11510",
+      "apu-story-11147",
+      "apu-story-11126"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11680",
+      "apu-story-11628",
+      "apu-story-11605",
+      "apu-story-11510"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11680", "apu-source-11628"]
+    },
+    "recommendationReason": "For readers tracking cybersecurity practice and competition",
+    "heroImageId": "apu-topic-cover-cybersecurity-technical-excellence"
+  },
+  {
+    "id": "apu-topic-competitions-creative-challenges",
+    "slug": "competitions-creative-challenges",
+    "title": "Competitions & Creative Challenges",
+    "framingHeadline": "Case work, autonomous systems, audit analytics, games, furniture and mathematics",
+    "description": "This selection groups competitions where business reasoning, technology and design are tested through briefs, judging and public results.",
+    "category": "Competitions",
+    "storyIds": [
+      "apu-story-11747",
+      "apu-story-11674",
+      "apu-story-11608",
+      "apu-story-11337",
+      "apu-story-11298",
+      "apu-story-11443"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11747",
+      "apu-story-11674",
+      "apu-story-11608",
+      "apu-story-11337"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11747", "apu-source-11674"]
+    },
+    "recommendationReason": "For readers looking for how APU teams perform under a brief",
+    "heroImageId": "apu-topic-cover-competitions-creative-challenges"
+  },
+  {
+    "id": "apu-topic-engineering-applied-innovation",
+    "slug": "engineering-applied-innovation",
+    "title": "Engineering & Applied Innovation",
+    "framingHeadline": "Projects move from classrooms and competitions toward systems with practical purpose",
+    "description": "The stories connect engineering education with farming, smart identity, international showcases and the professional habits developed through competition.",
+    "category": "Engineering",
+    "storyIds": [
+      "apu-story-11529",
+      "apu-story-11500",
+      "apu-story-11523",
+      "apu-story-11207",
+      "apu-story-11097",
+      "apu-story-11184"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11529",
+      "apu-story-11500",
+      "apu-story-11523",
+      "apu-story-11207"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11529", "apu-source-11500"]
+    },
+    "recommendationReason": "For readers following project-based engineering and innovation",
+    "heroImageId": "apu-topic-cover-engineering-applied-innovation"
+  },
+  {
+    "id": "apu-topic-careers-credentials-global-skills",
+    "slug": "careers-credentials-global-skills",
+    "title": "Careers, Credentials & Global Skills",
+    "framingHeadline": "Language, certification and industry exposure widen routes beyond the classroom",
+    "description": "This folio brings together career exploration, professional credentials, global language learning, alumni connections and regional industry immersion.",
+    "category": "Careers",
+    "storyIds": [
+      "apu-story-11703",
+      "apu-story-11631",
+      "apu-story-11463",
+      "apu-story-11457",
+      "apu-story-11256",
+      "apu-story-11199"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11703",
+      "apu-story-11631",
+      "apu-story-11463",
+      "apu-story-11457"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11703", "apu-source-11631"]
+    },
+    "recommendationReason": "For readers planning professional and international pathways",
+    "heroImageId": "apu-topic-cover-careers-credentials-global-skills"
+  },
+  {
+    "id": "apu-topic-research-academic-leadership",
+    "slug": "research-academic-leadership",
+    "title": "Research & Academic Leadership",
+    "framingHeadline": "Recognition, policy work and research networks extend APU's academic footprint",
+    "description": "The six records cover academic recognition, working groups, sustainable agriculture, higher-education policy, robotics research and access to scholarly resources.",
+    "category": "Academic",
+    "storyIds": [
+      "apu-story-11718",
+      "apu-story-11595",
+      "apu-story-11572",
+      "apu-story-11372",
+      "apu-story-11369",
+      "apu-story-11107"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11718",
+      "apu-story-11595",
+      "apu-story-11572",
+      "apu-story-11372"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11718", "apu-source-11595"]
+    },
+    "recommendationReason": "For readers following research, scholarship and academic leadership",
+    "heroImageId": "apu-topic-cover-research-academic-leadership"
+  },
+  {
+    "id": "apu-topic-partnerships-global-pathways",
+    "slug": "partnerships-global-pathways",
+    "title": "Partnerships & Global Pathways",
+    "framingHeadline": "Alliances connect students with industry, sport, sustainability and international study",
+    "description": "This folio examines the university's partnership announcements as starting points for placements, projects, professional networks and mobility.",
+    "category": "Partnerships",
+    "storyIds": [
+      "apu-story-11651",
+      "apu-story-11598",
+      "apu-story-11531",
+      "apu-story-11301",
+      "apu-story-11210",
+      "apu-story-11233"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11651",
+      "apu-story-11598",
+      "apu-story-11531",
+      "apu-story-11301"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11651", "apu-source-11598"]
+    },
+    "recommendationReason": "For readers tracking APU's external collaborations",
+    "heroImageId": "apu-topic-cover-partnerships-global-pathways"
+  },
+  {
+    "id": "apu-topic-sustainability-community",
+    "slug": "sustainability-community",
+    "title": "Sustainability & Community",
+    "framingHeadline": "Student projects link environmental responsibility with practical community care",
+    "description": "Food rescue, volunteering, sustainability challenges and compassionate innovation show how campus activity reaches beyond academic assessment.",
+    "category": "Community",
+    "storyIds": [
+      "apu-story-11648",
+      "apu-story-11643",
+      "apu-story-11615",
+      "apu-story-11472",
+      "apu-story-11150",
+      "apu-story-259"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11648",
+      "apu-story-11643",
+      "apu-story-11615",
+      "apu-story-11472"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11648", "apu-source-11643"]
+    },
+    "recommendationReason": "For readers following sustainability and social impact",
+    "heroImageId": "apu-topic-cover-sustainability-community"
+  },
+  {
+    "id": "apu-topic-culture-sport-campus-life",
+    "slug": "culture-sport-campus-life",
+    "title": "Culture, Sport & Campus Life",
+    "framingHeadline": "Performance, heritage, ideas and competition shape life around the university",
+    "description": "This selection moves across dance, orchestra, Malaysian heritage, public ideas and student athletes without flattening them into one generic events feed.",
+    "category": "Culture",
+    "storyIds": [
+      "apu-story-11706",
+      "apu-story-11699",
+      "apu-story-11636",
+      "apu-story-11561",
+      "apu-story-11520",
+      "apu-story-11437"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11706",
+      "apu-story-11699",
+      "apu-story-11636",
+      "apu-story-11561"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11706", "apu-source-11699"]
+    },
+    "recommendationReason": "For readers exploring campus culture, sport and shared experiences",
+    "heroImageId": "apu-topic-cover-culture-sport-campus-life"
+  },
+  {
+    "id": "apu-topic-business-accounting-success",
+    "slug": "business-accounting-success",
+    "title": "Business, Accounting & Professional Success",
+    "framingHeadline": "Teams translate accounting, sales and operational disciplines into recognised results",
+    "description": "National competitions and professional certifications show how business-facing programmes are tested through analysis, teamwork and external standards.",
+    "category": "Business",
+    "storyIds": [
+      "apu-story-11612",
+      "apu-story-11592",
+      "apu-story-11589",
+      "apu-story-11134",
+      "apu-story-11129",
+      "apu-story-11747"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11612",
+      "apu-story-11592",
+      "apu-story-11589",
+      "apu-story-11134"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11612", "apu-source-11592"]
+    },
+    "recommendationReason": "For readers following accounting and professional achievement",
+    "heroImageId": "apu-topic-cover-business-accounting-success"
+  },
+  {
+    "id": "apu-topic-university-student-recognition",
+    "slug": "university-student-recognition",
+    "title": "University & Student Recognition",
+    "framingHeadline": "Awards recognise students, educators and institutional contributions across disciplines",
+    "description": "This folio keeps recognition stories in context: each result is presented as APU reported it, with the original record available for verification.",
+    "category": "Recognition",
+    "storyIds": [
+      "apu-story-11526",
+      "apu-story-11454",
+      "apu-story-11440",
+      "apu-story-11427",
+      "apu-story-11401",
+      "apu-story-11671"
+    ],
+    "featuredStoryIds": [
+      "apu-story-11526",
+      "apu-story-11454",
+      "apu-story-11440",
+      "apu-story-11427"
+    ],
+    "keyContext": {
+      "label": "Editorial context",
+      "points": [
+        "APU is the source of record for these announcements.",
+        "Dates, registration and programme details can change after publication."
+      ],
+      "sourceIds": ["apu-source-11526", "apu-source-11454"]
+    },
+    "recommendationReason": "For readers following notable people and institutional milestones",
+    "heroImageId": "apu-topic-cover-university-student-recognition"
   }
 ]

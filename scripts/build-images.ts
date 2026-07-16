@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
@@ -31,6 +31,12 @@ const universityAssets = JSON.parse(await readFile(universityManifestPath, "utf8
 const allAssets = [...manifest.assets, ...referenceAssets, ...universityAssets];
 
 await mkdir(outputDir, { recursive: true });
+
+for (const filename of await readdir(outputDir)) {
+  if (/^(?:apu-image-|apu-topic-cover-).+\.(?:avif|webp)$/.test(filename)) {
+    await unlink(path.join(outputDir, filename));
+  }
+}
 
 for (const asset of allAssets) {
   const source = path.join(root, asset.sourceFile);

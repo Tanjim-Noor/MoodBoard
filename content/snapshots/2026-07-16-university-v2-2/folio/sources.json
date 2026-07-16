@@ -1,32 +1,602 @@
 [
   {
-    "id": "apu-source-11759",
+    "id": "apu-source-11097",
     "publisher": "Asia Pacific University (APU)",
-    "title": "🚀 Prompt to Pipeline: Building Agentic Data Science Workflows with Google Cloud",
-    "url": "https://apspace.sites.apiit.edu.my/2026/07/16/%f0%9f%9a%80-prompt-to-pipeline-building-agentic-data-science-workflows-with-google-cloud/",
+    "title": "Forged in Competition: How APU Engineers Are Built for the Real World",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/03/forged-in-competition-how-apu-engineers-are-built-for-the-real-world/",
     "sourceRole": "official",
-    "publishedAt": "2026-07-16T00:23:59.000Z",
-    "updatedAt": "2026-07-16T00:24:22.000Z",
+    "publishedAt": "2026-03-02T19:14:48.000Z",
+    "updatedAt": "2026-03-02T19:14:48.000Z",
     "accessedAt": "2026-07-16T16:00:00Z"
   },
   {
-    "id": "apu-source-11750",
+    "id": "apu-source-11107",
     "publisher": "Asia Pacific University (APU)",
-    "title": "ACCA Accelerate Programme 2026 Briefing",
-    "url": "https://apspace.sites.apiit.edu.my/2026/07/15/acca-accelerate-programme-2026-briefing-2/",
+    "title": "Unlock a world of knowledge with ICE Publishing e-Journals!",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/10/%f0%9f%9a%a7-unlock-a-world-of-knowledge-with-ice-publishing-e-journals-%f0%9f%9a%a7/",
     "sourceRole": "official",
-    "publishedAt": "2026-07-15T00:49:50.000Z",
-    "updatedAt": "2026-07-15T00:49:50.000Z",
+    "publishedAt": "2026-03-09T17:54:43.000Z",
+    "updatedAt": "2026-03-09T18:02:32.000Z",
     "accessedAt": "2026-07-16T16:00:00Z"
   },
   {
-    "id": "apu-source-11729",
+    "id": "apu-source-11126",
     "publisher": "Asia Pacific University (APU)",
-    "title": "APU Students crowned Champions at National AI Competition 2026",
-    "url": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-students-crowned-champions-at-national-ai-competition-2026/",
+    "title": "APU Claims 1st and 2nd Runner-Up at Curtin Malaysia’s National CTF Hackathon 2025",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/11/apu-claims-1st-and-2nd-runner-up-at-curtin-malaysias-national-ctf-hackathon-2025/",
     "sourceRole": "official",
-    "publishedAt": "2026-07-13T00:49:00.000Z",
-    "updatedAt": "2026-07-13T00:49:00.000Z",
+    "publishedAt": "2026-03-10T23:42:11.000Z",
+    "updatedAt": "2026-03-10T23:42:11.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11129",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU’s SoE Makes History with First IADC WSU Driller’s Certification",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/11/apus-soe-makes-history-with-first-iadc-wsu-drillers-certification/",
+    "sourceRole": "official",
+    "publishedAt": "2026-03-10T23:47:15.000Z",
+    "updatedAt": "2026-03-10T23:47:15.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11134",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Pioneers CSSC-Accredited Lean Six Sigma Green Belt Certification",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/11/apu-pioneers-cssc-accredited-lean-six-sigma-green-belt-certification/",
+    "sourceRole": "official",
+    "publishedAt": "2026-03-10T23:49:35.000Z",
+    "updatedAt": "2026-03-11T01:27:53.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11147",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU’s Cyber Champs Take 1st and 2nd Place at Intervarsity Cyber Forensics Challenge 2025",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/12/apus-cyber-champs-take-1st-and-2nd-place-at-intervarsity-cyber-forensics-challenge-2025/",
+    "sourceRole": "official",
+    "publishedAt": "2026-03-11T22:15:18.000Z",
+    "updatedAt": "2026-03-11T22:15:18.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11150",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Community Champions Compassion Through Meaningful Pet Care Volunteering",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/12/apu-community-champions-compassion-through-meaningful-pet-care-volunteering/",
+    "sourceRole": "official",
+    "publishedAt": "2026-03-11T22:24:28.000Z",
+    "updatedAt": "2026-03-11T22:24:28.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11162",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Roars onto the International Stage with Robotics and AI Triumph at RoboRoarZ Singapore 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/12/apu-roars-onto-the-international-stage-with-robotics-and-ai-triumph-at-roboroarz-singapore-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-03-11T22:33:54.000Z",
+    "updatedAt": "2026-03-11T22:33:54.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11184",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Students Lead Malaysia’s Smart Identity Future with National Hackathon Victory",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/25/apu-students-lead-malaysias-smart-identity-future-with-national-hackathon-victory/",
+    "sourceRole": "official",
+    "publishedAt": "2026-03-24T18:23:39.000Z",
+    "updatedAt": "2026-03-24T18:23:39.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11199",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Students Explore Regional Career Pathways Through Singapore Industry Immersion",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-students-explore-regional-career-pathways-through-singapore-industry-immersion/",
+    "sourceRole": "official",
+    "publishedAt": "2026-03-30T18:33:11.000Z",
+    "updatedAt": "2026-03-30T18:33:11.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11207",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Engineering Undergraduates at APU Transform Classroom Ideas into Award-Winning Innovations on the International Stage",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/31/engineering-undergraduates-at-apu-transform-classroom-ideas-into-award-winning-innovations-on-the-international-stage/",
+    "sourceRole": "official",
+    "publishedAt": "2026-03-30T18:38:43.000Z",
+    "updatedAt": "2026-03-30T18:38:43.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11210",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Ignites Malaysia’s AI Future with Launch of Google for Education Centre of Excellence and Strategic Alliance with CloudMile",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-ignites-malaysias-ai-future-with-launch-of-google-for-education-centre-of-excellence-and-strategic-alliance-with-cloudmile/",
+    "sourceRole": "official",
+    "publishedAt": "2026-03-30T19:11:49.000Z",
+    "updatedAt": "2026-04-02T19:01:17.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11227",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Research Breakthrough Drives Autonomous Robotics Innovation into Industry",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-research-breakthrough-drives-autonomous-robotics-innovation-into-industry/",
+    "sourceRole": "official",
+    "publishedAt": "2026-03-31T02:10:46.000Z",
+    "updatedAt": "2026-03-31T02:10:46.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11233",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Strengthened Global Alumni Bonds with First Singapore Alumni Gathering",
+    "url": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-strengthened-global-alumni-bonds-with-first-singapore-alumni-gathering/",
+    "sourceRole": "official",
+    "publishedAt": "2026-03-31T02:16:39.000Z",
+    "updatedAt": "2026-03-31T02:16:39.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11256",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Student Receives APU ACCA Accelerate Student Excellence Award as He Advances Toward Global Accounting Credentials",
+    "url": "https://apspace.sites.apiit.edu.my/2026/04/06/apu-student-receives-apu-acca-accelerate-student-excellence-award-as-he-advances-toward-global-accounting-credentials/",
+    "sourceRole": "official",
+    "publishedAt": "2026-04-06T01:43:04.000Z",
+    "updatedAt": "2026-04-06T01:43:04.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11298",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Celebrates a Remarkable Triple Triumph at MIFF Furniture Design Competition 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-celebrates-a-remarkable-triple-triumph-at-miff-furniture-design-competition-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-04-15T21:19:09.000Z",
+    "updatedAt": "2026-04-15T21:19:09.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11301",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Strengthens US Partnership with UCM to Expand Global Pathways for Students",
+    "url": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-strengthens-us-partnership-with-ucm-to-expand-global-pathways-for-students/",
+    "sourceRole": "official",
+    "publishedAt": "2026-04-15T21:26:41.000Z",
+    "updatedAt": "2026-04-15T21:26:41.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11337",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Students Win Big at Indie Jam 2026, Heading to Hong Kong Next",
+    "url": "https://apspace.sites.apiit.edu.my/2026/04/23/students-win-big-at-indie-jam-2026-heading-to-hong-kong-next/",
+    "sourceRole": "official",
+    "publishedAt": "2026-04-23T02:15:45.000Z",
+    "updatedAt": "2026-04-23T02:15:45.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11369",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Advances Regional Higher Education Recognition Through EU–ASEAN Policy Initiative",
+    "url": "https://apspace.sites.apiit.edu.my/2026/04/29/apu-advances-regional-higher-education-recognition-through-eu-asean-policy-initiative/",
+    "sourceRole": "official",
+    "publishedAt": "2026-04-28T18:20:48.000Z",
+    "updatedAt": "2026-04-28T18:20:48.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11372",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU’s Professor Ts Dr Murali Raman is recognised as a winner of the SoftwareVerdict ITL Awards 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/04/29/apus-professor-ts-dr-murali-raman-is-recognised-as-a-winner-of-the-softwareverdict-itl-awards-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-04-28T18:25:05.000Z",
+    "updatedAt": "2026-04-28T18:25:05.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11401",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Won the Employers’ Choice of University 2026 for Delivering Future-Ready Graduates",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/07/apu-won-the-employers-choice-of-university-2026-for-delivering-future-ready-graduates/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-06T18:42:34.000Z",
+    "updatedAt": "2026-05-06T18:43:27.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11427",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Raif Izudin, APU’s First National Student Council",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/13/raif-izudin-apus-first-national-student-council/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-12T18:40:12.000Z",
+    "updatedAt": "2026-05-12T18:47:00.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11437",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "TEDxAsia Pacific U 2026 IS BACK",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/15/%f0%9f%9a%a8-tedxasia-pacific-u-2026-is-back-%f0%9f%9a%a8/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-14T23:54:36.000Z",
+    "updatedAt": "2026-05-14T23:54:36.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11440",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Gold Medal Glory and Presidential Honour",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/18/gold-medal-glory-and-presidential-honour/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-18T00:50:58.000Z",
+    "updatedAt": "2026-05-18T00:50:58.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11443",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU’s Bright Minds Excel in National Mathematics Quest with Championship Win",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/18/apus-bright-minds-excel-in-national-mathematics-quest-with-championship-win/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-18T00:54:03.000Z",
+    "updatedAt": "2026-05-18T00:54:03.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11454",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "A Lifelong Mission in Education Culminates in National Recognition for Datuk Parmjit Singh",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/20/a-lifelong-mission-in-education-culminates-in-national-recognition-for-datuk-parmjit-singh/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-19T22:42:23.000Z",
+    "updatedAt": "2026-05-19T22:42:23.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11457",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Elevates Digital Marketing Education with Globally Recognised Certified Digital Marketing Professional (CDMP)",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/20/elevates-digital-marketing-education-with-globally-recognised-certified-digital-marketing-professional-cdmp/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-19T22:44:22.000Z",
+    "updatedAt": "2026-05-19T22:44:22.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11460",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU’s Student-Led AI Rover Wins Global Gold While Training the Next Generation of Innovators",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/20/apus-student-led-ai-rover-wins-global-gold-while-training-the-next-generation-of-innovators/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-19T22:47:11.000Z",
+    "updatedAt": "2026-05-19T22:47:11.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11463",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "1st Batch of APU & Asianhotelier.Org Professional Certificate Graduates Celebrated",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/20/1st-batch-of-apu-asianhotelier-org-professional-certificate-graduates-celebrated/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-19T23:28:11.000Z",
+    "updatedAt": "2026-05-19T23:28:11.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11472",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Students driving Positive Community Impact",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/21/apu-students-driving-positive-community-impact/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-20T19:18:53.000Z",
+    "updatedAt": "2026-05-20T19:18:53.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11500",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Student Engineers Earn International Recognition for Advancing Engineering with Purpose",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/26/apu-student-engineers-earn-international-recognition-for-advancing-engineering-with-purpose/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-25T20:07:37.000Z",
+    "updatedAt": "2026-05-25T20:07:37.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11510",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Malaysian Team Achieves 2nd Place at Eschaton CTF 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/05/29/malaysian-team-achieves-2nd-place-at-eschaton-ctf-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-05-28T18:20:30.000Z",
+    "updatedAt": "2026-05-28T18:20:30.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11520",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Jiu-Jitsu Club Secures Four Medals at ADCC Malaysia Open 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/03/apu-jiu-jitsu-club-secures-four-medals-at-adcc-malaysia-open-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-03T02:37:31.000Z",
+    "updatedAt": "2026-06-03T02:37:31.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11523",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Teams Excel at Malaysia–Japan International Conference 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-teams-excel-at-malaysia-japan-international-conference-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-03T18:09:25.000Z",
+    "updatedAt": "2026-06-03T18:09:25.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11526",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Lecturer receives Readers’ Choice Recognition at PNM Book Award 2025/2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-lecturer-receives-readers-choice-recognition-at-pnm-book-award-2025-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-03T18:11:32.000Z",
+    "updatedAt": "2026-06-03T18:11:32.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11529",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Artificial Intelligence Students Strike Gold with Sustainable Farming Innovation at InnoVEX 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/11/apu-artificial-intelligence-students-strike-gold-with-sustainable-farming-innovation-at-innovex-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-11T01:15:43.000Z",
+    "updatedAt": "2026-06-11T01:15:43.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11531",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU and JM Hockey Academy Forge Partnership to Advance Hockey Development and Sports Innovation",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-and-jm-hockey-academy-forge-partnership-to-advance-hockey-development-and-sports-innovation/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-03T18:21:14.000Z",
+    "updatedAt": "2026-06-03T18:21:14.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11561",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU National Gymnast, Ng Chun Chen Won Gold at FIG World Challenge Cup 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/11/apu-national-gymnast-ng-chun-chen-won-gold-at-fig-world-challenge-cup-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-11T01:43:57.000Z",
+    "updatedAt": "2026-06-11T01:43:57.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11572",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Advancing Sustainable Agriculture through Innovation at the Third International Conference on Digital Technologies for Sustainable Agriculture",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/16/advancing-sustainable-agriculture-through-innovation-at-the-third-international-conference-on-digital-technologies-for-sustainable-agriculture/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-16T01:51:40.000Z",
+    "updatedAt": "2026-06-16T01:51:40.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11589",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Accounting & Finance Students Rise to the Challenge at National Accountancy Competition",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-accounting-finance-students-rise-to-the-challenge-at-national-accountancy-competition/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-21T18:28:46.000Z",
+    "updatedAt": "2026-06-21T18:28:46.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11592",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU FinTech Student Shines Through Teamwork and Innovation at Huawei Sales Elite Challenge 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-fintech-student-shines-through-teamwork-and-innovation-at-huawei-sales-elite-challenge-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-21T18:31:49.000Z",
+    "updatedAt": "2026-06-21T18:31:49.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11595",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Academics Appointed to UNODC Integrity Engine Working Group",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-academics-appointed-to-unodc-integrity-engine-working-group/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-21T18:34:41.000Z",
+    "updatedAt": "2026-06-21T18:34:41.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11598",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU and PMI Malaysia Strengthen Alliance to Shape Future-Ready Project Leaders",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-and-pmi-malaysia-strengthen-alliance-to-shape-future-ready-project-leaders/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-21T18:40:24.000Z",
+    "updatedAt": "2026-06-21T18:40:24.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11605",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Secured Hat-Trick of Podium Finishes at Hack@10 CTF 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-secured-hat-trick-of-podium-finishes-at-hack10-ctf-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-21T18:42:23.000Z",
+    "updatedAt": "2026-06-21T18:42:23.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11608",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU–ACCA AI Intervarsity Audit Analytics & Assurance Challenge (AIICHA) 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/22/fromsubjectreceivedsizecategories-janet-lee-pei-linre-apu-acca-ai-intervarsity-audit-analytics-assurance-challenge-aiicha-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-21T18:45:27.000Z",
+    "updatedAt": "2026-06-21T23:49:02.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11612",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Accounting Team Sweeps National Audit Competition with Four Major Wins",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-accounting-team-sweeps-national-audit-competition-with-four-major-wins/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-21T18:55:36.000Z",
+    "updatedAt": "2026-06-21T18:55:36.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11615",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Sustainability Hackathon 2026 Empowers Students to Innovate for a Greener Future",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-sustainability-hackathon-2026-empowers-students-to-innovate-for-a-greener-future/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-21T19:00:49.000Z",
+    "updatedAt": "2026-06-21T19:00:49.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11628",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Cyber Trihack Challenge 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/25/cyber-trihack-challenge-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-25T00:19:01.000Z",
+    "updatedAt": "2026-06-25T00:19:01.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11631",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Career Exploration Programme- Penang Edition 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/06/26/career-exploration-programme-penang-edition-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-06-25T19:26:16.000Z",
+    "updatedAt": "2026-06-25T19:26:16.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11636",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Exploring Malaysia’s Heritage and Tourism Landscape at MaTiC",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/01/exploring-malaysias-heritage-and-tourism-landscape-at-matic/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-01T01:34:32.000Z",
+    "updatedAt": "2026-07-01T01:52:20.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11643",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Every Grain Matters — The Lost Food Project",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/01/every-grain-matters-the-lost-food-project/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-01T01:37:49.000Z",
+    "updatedAt": "2026-07-01T01:37:49.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11648",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Cultivating Innovation with Compassion",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/01/cultivating-innovation-with-compassion/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-01T01:39:27.000Z",
+    "updatedAt": "2026-07-01T01:39:27.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11651",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU and Cyberview Strengthen ESG Partnership to Shape a Greener Cyberjaya",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/01/apu-and-cyberview-strengthen-esg-partnership-to-shape-a-greener-cyberjaya/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-01T01:49:34.000Z",
+    "updatedAt": "2026-07-01T01:49:34.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11671",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Psychology Students Shine at Inaugural Malaysia Cyberpsychology Symposium 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/04/apu-psychology-students-shine-at-inaugural-malaysia-cyberpsychology-symposium-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-04T01:45:22.000Z",
+    "updatedAt": "2026-07-04T01:45:22.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11674",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "AutoPilot Asia Hackathon",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/04/autopilot-asia-hackathon/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-04T01:47:05.000Z",
+    "updatedAt": "2026-07-04T01:47:05.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11677",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Explore the Future of AI-Powered Design with Figma Sandbox",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/06/%f0%9f%9a%80-explore-the-future-of-ai-powered-design-with-figma-sandbox/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-05T18:23:31.000Z",
+    "updatedAt": "2026-07-05T18:23:31.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11680",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Ready to elevate your cybersecurity skills?",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/06/%f0%9f%9a%80-ready-to-elevate-your-cybersecurity-skills/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-05T18:25:14.000Z",
+    "updatedAt": "2026-07-05T18:25:14.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11699",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Instrumental Guide to the Chinese Orchestra",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/13/instrumental-guide-to-the-chinese-orchestra/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-12T21:58:18.000Z",
+    "updatedAt": "2026-07-12T21:58:46.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11703",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Unlock New Opportunities with Japanese Language Skills",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/13/unlock-new-opportunities-with-japanese-language-skills-%e2%9c%a8/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-12T23:01:45.000Z",
+    "updatedAt": "2026-07-12T23:01:45.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11706",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "A Meaningful Debut for Rentak Tari at FESCO 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/13/a-meaningful-debut-for-rentak-tari-at-fesco-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-13T00:36:27.000Z",
+    "updatedAt": "2026-07-13T00:36:27.000Z",
     "accessedAt": "2026-07-16T16:00:00Z"
   },
   {
@@ -40,13 +610,23 @@
     "accessedAt": "2026-07-16T16:00:00Z"
   },
   {
-    "id": "apu-source-11755",
+    "id": "apu-source-11718",
     "publisher": "Asia Pacific University (APU)",
-    "title": "MUBA Blockchain Hackathon 2026 🌐",
-    "url": "https://apspace.sites.apiit.edu.my/2026/07/16/muba-blockchain-hackathon-2026-%f0%9f%8c%90/",
+    "title": "APU Academic’s Global Sustainability Recognition Strengthens University’s Standing on the World Stage",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-academics-global-sustainability-recognition-strengthens-universitys-standing-on-the-world-stage/",
     "sourceRole": "official",
-    "publishedAt": "2026-07-15T18:55:40.000Z",
-    "updatedAt": "2026-07-15T18:55:40.000Z",
+    "publishedAt": "2026-07-13T00:41:37.000Z",
+    "updatedAt": "2026-07-13T00:41:37.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11729",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "APU Students crowned Champions at National AI Competition 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-students-crowned-champions-at-national-ai-competition-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-13T00:49:00.000Z",
+    "updatedAt": "2026-07-13T00:49:00.000Z",
     "accessedAt": "2026-07-16T16:00:00Z"
   },
   {
@@ -57,6 +637,66 @@
     "sourceRole": "official",
     "publishedAt": "2026-07-14T21:52:20.000Z",
     "updatedAt": "2026-07-14T21:52:20.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11744",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Ready to Build the Future? Your AI x Blockchain Journey Starts Here",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/15/ready-to-build-the-future-your-ai-x-blockchain-journey-starts-here/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-14T21:57:50.000Z",
+    "updatedAt": "2026-07-15T17:52:19.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11747",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Power of Love Crowned Champion at AlphaSights Asia Case Competition 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/15/power-of-love-crowned-champion-at-alphasights-asia-case-competition-2026/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-14T23:10:39.000Z",
+    "updatedAt": "2026-07-14T23:10:39.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11750",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "ACCA Accelerate Programme 2026 Briefing",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/15/acca-accelerate-programme-2026-briefing-2/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-15T00:49:50.000Z",
+    "updatedAt": "2026-07-15T00:49:50.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11755",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "MUBA Blockchain Hackathon 2026",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/16/muba-blockchain-hackathon-2026-%f0%9f%8c%90/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-15T18:55:40.000Z",
+    "updatedAt": "2026-07-15T18:55:40.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-11759",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Prompt to Pipeline: Building Agentic Data Science Workflows with Google Cloud",
+    "url": "https://apspace.sites.apiit.edu.my/2026/07/16/%f0%9f%9a%80-prompt-to-pipeline-building-agentic-data-science-workflows-with-google-cloud/",
+    "sourceRole": "official",
+    "publishedAt": "2026-07-16T00:23:59.000Z",
+    "updatedAt": "2026-07-16T00:24:22.000Z",
+    "accessedAt": "2026-07-16T16:00:00Z"
+  },
+  {
+    "id": "apu-source-259",
+    "publisher": "Asia Pacific University (APU)",
+    "title": "Champion of Sustainable Design",
+    "url": "https://apspace.sites.apiit.edu.my/2020/12/22/champion-of-sustainable-design/",
+    "sourceRole": "official",
+    "publishedAt": "2020-12-21T22:49:32.000Z",
+    "updatedAt": "2020-12-21T22:49:32.000Z",
     "accessedAt": "2026-07-16T16:00:00Z"
   }
 ]

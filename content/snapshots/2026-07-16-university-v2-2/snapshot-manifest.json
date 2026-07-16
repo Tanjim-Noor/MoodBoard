@@ -2,9 +2,26 @@
   "snapshotId": "2026-07-16-university-v2-2",
   "baseSnapshotId": "2026-07-16-v2-1",
   "productionEditionId": "edition-2026-07-16-university-v2-2-022",
+  "campusEditionIds": [
+    "edition-2026-07-16-university-v2-2-022",
+    "edition-2026-07-16-university-v2-2-023",
+    "edition-2026-07-16-university-v2-2-024",
+    "edition-2026-07-16-university-v2-2-025",
+    "edition-2026-07-16-university-v2-2-026",
+    "edition-2026-07-16-university-v2-2-027",
+    "edition-2026-07-16-university-v2-2-028",
+    "edition-2026-07-16-university-v2-2-029",
+    "edition-2026-07-16-university-v2-2-030",
+    "edition-2026-07-16-university-v2-2-031",
+    "edition-2026-07-16-university-v2-2-032",
+    "edition-2026-07-16-university-v2-2-033"
+  ],
   "folioPackage": "content/snapshots/2026-07-16-university-v2-2/folio",
   "createdAt": "2026-07-16T16:00:00Z",
   "immutable": true,
   "campusRoute": "/campus",
-  "imageApproval": "Six selected APSpace originals approved by the repository owner for Campus use."
+  "campusTopicRoute": "/campus/:topicSlug",
+  "storyCount": 70,
+  "topicCount": 12,
+  "imageApproval": "All 70 extracted APSpace originals approved by the repository owner for this Campus collection."
 }

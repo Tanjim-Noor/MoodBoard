@@ -13,30 +13,27 @@
     "apu-story-national-ai-champions",
     "apu-story-jet-partnership"
   ],
-  "supportingStoryIds": [
-    "apu-story-muba-hackathon",
-    "apu-story-tedx-room-to-breathe"
-  ],
+  "supportingStoryIds": ["apu-story-muba-hackathon", "apu-story-tedx-room-to-breathe"],
   "interlude": {
     "type": "key-context",
     "label": "Key context",
     "points": [
       {
-        "statement": "Registration details are time-sensitive.",
-        "context": "Check the organiser's link before making travel, payment, or scheduling decisions.",
+        "statement": "Read announcements in their source context.",
+        "context": "MoodBoard provides a concise synthesis and direct Reader; APU's linked record remains authoritative for full names, claims and updates.",
         "sourceId": "apu-source-11759"
       },
       {
-        "statement": "Announcements are starting points, not independent evaluations.",
-        "context": "Awards, grants, and project claims are presented as reported by APU; performance evidence may follow later.",
-        "sourceId": "apu-source-11729"
+        "statement": "Time-sensitive details may change.",
+        "context": "Check organiser and registration links before relying on a date, place, price, eligibility rule or remaining availability.",
+        "sourceId": "apu-source-11750"
       }
     ]
   },
   "colophon": {
-    "heading": "End of campus edition 022",
+    "heading": "End of campus folio 022",
     "storyCount": 6,
     "updateLabel": "Verified 16 July 2026",
-    "refreshNote": "This finite edition changes only after source and rights review."
+    "refreshNote": "This finite folio changes only after source and editorial review."
   }
 }

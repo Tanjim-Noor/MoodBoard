@@ -1,52 +1,2152 @@
 [
   {
-    "id": "apu-image-topic-cover",
-    "roles": ["topic-cover"],
-    "topicId": "apu-topic-opportunities-innovation",
+    "id": "apu-image-11097",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11097",
+    "sourceFile": "assets/source/university-v2-2/11097-11098.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/03/forged-in-competition-how-apu-engineers-are-built-for-the-real-world/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/03/forged-in-competition-how-apu-engineers-are-built-for-the-real-world/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Forged in Competition: How APU Engineers Are Built for the Real World”.",
+    "caption": "Original image published with APU's “Forged in Competition: How APU Engineers Are Built for the Real World” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11097-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11097-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11097-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11097-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11107",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11107",
+    "sourceFile": "assets/source/university-v2-2/11107-11109.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/10/%f0%9f%9a%a7-unlock-a-world-of-knowledge-with-ice-publishing-e-journals-%f0%9f%9a%a7/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/10/%f0%9f%9a%a7-unlock-a-world-of-knowledge-with-ice-publishing-e-journals-%f0%9f%9a%a7/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Unlock a world of knowledge with ICE Publishing e-Journals!”.",
+    "caption": "Original image published with APU's “Unlock a world of knowledge with ICE Publishing e-Journals!” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11107-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11107-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11107-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11107-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11126",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11126",
+    "sourceFile": "assets/source/university-v2-2/11126-11127.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/11/apu-claims-1st-and-2nd-runner-up-at-curtin-malaysias-national-ctf-hackathon-2025/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/11/apu-claims-1st-and-2nd-runner-up-at-curtin-malaysias-national-ctf-hackathon-2025/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Claims 1st and 2nd Runner-Up at Curtin Malaysia’s National CTF Hackathon 2025”.",
+    "caption": "Original image published with APU's “APU Claims 1st and 2nd Runner-Up at Curtin Malaysia’s National CTF Hackathon 2025” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11126-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11126-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11126-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11126-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11129",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11129",
+    "sourceFile": "assets/source/university-v2-2/11129-11130.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/11/apus-soe-makes-history-with-first-iadc-wsu-drillers-certification/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/11/apus-soe-makes-history-with-first-iadc-wsu-drillers-certification/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU’s SoE Makes History with First IADC WSU Driller’s Certification”.",
+    "caption": "Original image published with APU's “APU’s SoE Makes History with First IADC WSU Driller’s Certification” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11129-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11129-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11129-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11129-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11134",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11134",
+    "sourceFile": "assets/source/university-v2-2/11134-11141.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/11/apu-pioneers-cssc-accredited-lean-six-sigma-green-belt-certification/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/11/apu-pioneers-cssc-accredited-lean-six-sigma-green-belt-certification/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Pioneers CSSC-Accredited Lean Six Sigma Green Belt Certification”.",
+    "caption": "Original image published with APU's “APU Pioneers CSSC-Accredited Lean Six Sigma Green Belt Certification” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11134-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11134-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11134-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11134-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11147",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11147",
+    "sourceFile": "assets/source/university-v2-2/11147-11148.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/12/apus-cyber-champs-take-1st-and-2nd-place-at-intervarsity-cyber-forensics-challenge-2025/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/12/apus-cyber-champs-take-1st-and-2nd-place-at-intervarsity-cyber-forensics-challenge-2025/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU’s Cyber Champs Take 1st and 2nd Place at Intervarsity Cyber Forensics Challenge 2025”.",
+    "caption": "Original image published with APU's “APU’s Cyber Champs Take 1st and 2nd Place at Intervarsity Cyber Forensics Challenge 2025” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11147-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11147-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11147-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11147-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11150",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11150",
+    "sourceFile": "assets/source/university-v2-2/11150-11151.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/12/apu-community-champions-compassion-through-meaningful-pet-care-volunteering/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/12/apu-community-champions-compassion-through-meaningful-pet-care-volunteering/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Community Champions Compassion Through Meaningful Pet Care Volunteering”.",
+    "caption": "Original image published with APU's “APU Community Champions Compassion Through Meaningful Pet Care Volunteering” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11150-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11150-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11150-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11150-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11162",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11162",
+    "sourceFile": "assets/source/university-v2-2/11162-11163.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/12/apu-roars-onto-the-international-stage-with-robotics-and-ai-triumph-at-roboroarz-singapore-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/12/apu-roars-onto-the-international-stage-with-robotics-and-ai-triumph-at-roboroarz-singapore-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Roars onto the International Stage with Robotics and AI Triumph at RoboRoarZ Singapore 2026”.",
+    "caption": "Original image published with APU's “APU Roars onto the International Stage with Robotics and AI Triumph at RoboRoarZ Singapore 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11162-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11162-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11162-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11162-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11184",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11184",
+    "sourceFile": "assets/source/university-v2-2/11184-11185.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/25/apu-students-lead-malaysias-smart-identity-future-with-national-hackathon-victory/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/25/apu-students-lead-malaysias-smart-identity-future-with-national-hackathon-victory/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Students Lead Malaysia’s Smart Identity Future with National Hackathon Victory”.",
+    "caption": "Original image published with APU's “APU Students Lead Malaysia’s Smart Identity Future with National Hackathon Victory” announcement.",
+    "width": 905,
+    "height": 548,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11184-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11184-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11184-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11184-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11199",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11199",
+    "sourceFile": "assets/source/university-v2-2/11199-11200.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-students-explore-regional-career-pathways-through-singapore-industry-immersion/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-students-explore-regional-career-pathways-through-singapore-industry-immersion/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Students Explore Regional Career Pathways Through Singapore Industry Immersion”.",
+    "caption": "Original image published with APU's “APU Students Explore Regional Career Pathways Through Singapore Industry Immersion” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11199-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11199-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11199-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11199-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11207",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11207",
+    "sourceFile": "assets/source/university-v2-2/11207-11208.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/engineering-undergraduates-at-apu-transform-classroom-ideas-into-award-winning-innovations-on-the-international-stage/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/engineering-undergraduates-at-apu-transform-classroom-ideas-into-award-winning-innovations-on-the-international-stage/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Engineering Undergraduates at APU Transform Classroom Ideas into Award-Winning Innovations on the International Stage”.",
+    "caption": "Original image published with APU's “Engineering Undergraduates at APU Transform Classroom Ideas into Award-Winning Innovations on the International Stage” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11207-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11207-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11207-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11207-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11210",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11210",
+    "sourceFile": "assets/source/university-v2-2/11210-11245.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-ignites-malaysias-ai-future-with-launch-of-google-for-education-centre-of-excellence-and-strategic-alliance-with-cloudmile/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-ignites-malaysias-ai-future-with-launch-of-google-for-education-centre-of-excellence-and-strategic-alliance-with-cloudmile/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Ignites Malaysia’s AI Future with Launch of Google for Education Centre of Excellence and Strategic Alliance with CloudMile”.",
+    "caption": "Original image published with APU's “APU Ignites Malaysia’s AI Future with Launch of Google for Education Centre of Excellence and Strategic Alliance with CloudMile” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11210-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11210-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11210-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11210-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11227",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11227",
+    "sourceFile": "assets/source/university-v2-2/11227-11231.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-research-breakthrough-drives-autonomous-robotics-innovation-into-industry/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-research-breakthrough-drives-autonomous-robotics-innovation-into-industry/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Research Breakthrough Drives Autonomous Robotics Innovation into Industry”.",
+    "caption": "Original image published with APU's “APU Research Breakthrough Drives Autonomous Robotics Innovation into Industry” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11227-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11227-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11227-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11227-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11233",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11233",
+    "sourceFile": "assets/source/university-v2-2/11233-11234.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-strengthened-global-alumni-bonds-with-first-singapore-alumni-gathering/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-strengthened-global-alumni-bonds-with-first-singapore-alumni-gathering/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Strengthened Global Alumni Bonds with First Singapore Alumni Gathering”.",
+    "caption": "Original image published with APU's “APU Strengthened Global Alumni Bonds with First Singapore Alumni Gathering” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11233-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11233-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11233-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11233-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11256",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11256",
+    "sourceFile": "assets/source/university-v2-2/11256-11257.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/04/06/apu-student-receives-apu-acca-accelerate-student-excellence-award-as-he-advances-toward-global-accounting-credentials/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/04/06/apu-student-receives-apu-acca-accelerate-student-excellence-award-as-he-advances-toward-global-accounting-credentials/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Student Receives APU ACCA Accelerate Student Excellence Award as He Advances Toward Global Accounting Credentials”.",
+    "caption": "Original image published with APU's “APU Student Receives APU ACCA Accelerate Student Excellence Award as He Advances Toward Global Accounting Credentials” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11256-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11256-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11256-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11256-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11298",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11298",
+    "sourceFile": "assets/source/university-v2-2/11298-11299.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-celebrates-a-remarkable-triple-triumph-at-miff-furniture-design-competition-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-celebrates-a-remarkable-triple-triumph-at-miff-furniture-design-competition-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Celebrates a Remarkable Triple Triumph at MIFF Furniture Design Competition 2026”.",
+    "caption": "Original image published with APU's “APU Celebrates a Remarkable Triple Triumph at MIFF Furniture Design Competition 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11298-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11298-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11298-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11298-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11301",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11301",
+    "sourceFile": "assets/source/university-v2-2/11301-11303.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-strengthens-us-partnership-with-ucm-to-expand-global-pathways-for-students/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-strengthens-us-partnership-with-ucm-to-expand-global-pathways-for-students/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Strengthens US Partnership with UCM to Expand Global Pathways for Students”.",
+    "caption": "Original image published with APU's “APU Strengthens US Partnership with UCM to Expand Global Pathways for Students” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11301-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11301-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11301-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11301-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11337",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11337",
+    "sourceFile": "assets/source/university-v2-2/11337-11338.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/04/23/students-win-big-at-indie-jam-2026-heading-to-hong-kong-next/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/04/23/students-win-big-at-indie-jam-2026-heading-to-hong-kong-next/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Students Win Big at Indie Jam 2026, Heading to Hong Kong Next”.",
+    "caption": "Original image published with APU's “Students Win Big at Indie Jam 2026, Heading to Hong Kong Next” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11337-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11337-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11337-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11337-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11369",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11369",
+    "sourceFile": "assets/source/university-v2-2/11369-11370.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/04/29/apu-advances-regional-higher-education-recognition-through-eu-asean-policy-initiative/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/04/29/apu-advances-regional-higher-education-recognition-through-eu-asean-policy-initiative/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Advances Regional Higher Education Recognition Through EU–ASEAN Policy Initiative”.",
+    "caption": "Original image published with APU's “APU Advances Regional Higher Education Recognition Through EU–ASEAN Policy Initiative” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11369-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11369-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11369-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11369-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11372",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11372",
+    "sourceFile": "assets/source/university-v2-2/11372-11373.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/04/29/apus-professor-ts-dr-murali-raman-is-recognised-as-a-winner-of-the-softwareverdict-itl-awards-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/04/29/apus-professor-ts-dr-murali-raman-is-recognised-as-a-winner-of-the-softwareverdict-itl-awards-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU’s Professor Ts Dr Murali Raman is recognised as a winner of the SoftwareVerdict ITL Awards 2026”.",
+    "caption": "Original image published with APU's “APU’s Professor Ts Dr Murali Raman is recognised as a winner of the SoftwareVerdict ITL Awards 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11372-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11372-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11372-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11372-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11401",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11401",
+    "sourceFile": "assets/source/university-v2-2/11401-11402.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/07/apu-won-the-employers-choice-of-university-2026-for-delivering-future-ready-graduates/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/07/apu-won-the-employers-choice-of-university-2026-for-delivering-future-ready-graduates/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Won the Employers’ Choice of University 2026 for Delivering Future-Ready Graduates”.",
+    "caption": "Original image published with APU's “APU Won the Employers’ Choice of University 2026 for Delivering Future-Ready Graduates” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11401-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11401-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11401-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11401-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11427",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11427",
+    "sourceFile": "assets/source/university-v2-2/11427-11428.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/13/raif-izudin-apus-first-national-student-council/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/13/raif-izudin-apus-first-national-student-council/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Raif Izudin, APU’s First National Student Council”.",
+    "caption": "Original image published with APU's “Raif Izudin, APU’s First National Student Council” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11427-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11427-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11427-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11427-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11437",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11437",
+    "sourceFile": "assets/source/university-v2-2/11437-11438.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/15/%f0%9f%9a%a8-tedxasia-pacific-u-2026-is-back-%f0%9f%9a%a8/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/15/%f0%9f%9a%a8-tedxasia-pacific-u-2026-is-back-%f0%9f%9a%a8/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “TEDxAsia Pacific U 2026 IS BACK”.",
+    "caption": "Original image published with APU's “TEDxAsia Pacific U 2026 IS BACK” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11437-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11437-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11437-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11437-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11440",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11440",
+    "sourceFile": "assets/source/university-v2-2/11440-11441.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/18/gold-medal-glory-and-presidential-honour/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/18/gold-medal-glory-and-presidential-honour/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Gold Medal Glory and Presidential Honour”.",
+    "caption": "Original image published with APU's “Gold Medal Glory and Presidential Honour” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11440-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11440-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11440-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11440-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11443",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11443",
+    "sourceFile": "assets/source/university-v2-2/11443-11444.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/18/apus-bright-minds-excel-in-national-mathematics-quest-with-championship-win/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/18/apus-bright-minds-excel-in-national-mathematics-quest-with-championship-win/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU’s Bright Minds Excel in National Mathematics Quest with Championship Win”.",
+    "caption": "Original image published with APU's “APU’s Bright Minds Excel in National Mathematics Quest with Championship Win” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11443-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11443-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11443-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11443-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11454",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11454",
+    "sourceFile": "assets/source/university-v2-2/11454-11455.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/a-lifelong-mission-in-education-culminates-in-national-recognition-for-datuk-parmjit-singh/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/a-lifelong-mission-in-education-culminates-in-national-recognition-for-datuk-parmjit-singh/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “A Lifelong Mission in Education Culminates in National Recognition for Datuk Parmjit Singh”.",
+    "caption": "Original image published with APU's “A Lifelong Mission in Education Culminates in National Recognition for Datuk Parmjit Singh” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11454-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11454-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11454-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11454-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11457",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11457",
+    "sourceFile": "assets/source/university-v2-2/11457-11458.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/elevates-digital-marketing-education-with-globally-recognised-certified-digital-marketing-professional-cdmp/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/elevates-digital-marketing-education-with-globally-recognised-certified-digital-marketing-professional-cdmp/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Elevates Digital Marketing Education with Globally Recognised Certified Digital Marketing Professional (CDMP)”.",
+    "caption": "Original image published with APU's “Elevates Digital Marketing Education with Globally Recognised Certified Digital Marketing Professional (CDMP)” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11457-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11457-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11457-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11457-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11460",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11460",
+    "sourceFile": "assets/source/university-v2-2/11460-11461.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/apus-student-led-ai-rover-wins-global-gold-while-training-the-next-generation-of-innovators/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/apus-student-led-ai-rover-wins-global-gold-while-training-the-next-generation-of-innovators/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU’s Student-Led AI Rover Wins Global Gold While Training the Next Generation of Innovators”.",
+    "caption": "Original image published with APU's “APU’s Student-Led AI Rover Wins Global Gold While Training the Next Generation of Innovators” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11460-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11460-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11460-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11460-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11463",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11463",
+    "sourceFile": "assets/source/university-v2-2/11463-11464.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/1st-batch-of-apu-asianhotelier-org-professional-certificate-graduates-celebrated/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/20/1st-batch-of-apu-asianhotelier-org-professional-certificate-graduates-celebrated/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “1st Batch of APU & Asianhotelier.Org Professional Certificate Graduates Celebrated”.",
+    "caption": "Original image published with APU's “1st Batch of APU & Asianhotelier.Org Professional Certificate Graduates Celebrated” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11463-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11463-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11463-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11463-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11472",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11472",
+    "sourceFile": "assets/source/university-v2-2/11472-11473.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/21/apu-students-driving-positive-community-impact/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/21/apu-students-driving-positive-community-impact/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Students driving Positive Community Impact”.",
+    "caption": "Original image published with APU's “APU Students driving Positive Community Impact” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11472-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11472-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11472-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11472-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11500",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11500",
+    "sourceFile": "assets/source/university-v2-2/11500-11501.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/26/apu-student-engineers-earn-international-recognition-for-advancing-engineering-with-purpose/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/26/apu-student-engineers-earn-international-recognition-for-advancing-engineering-with-purpose/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Student Engineers Earn International Recognition for Advancing Engineering with Purpose”.",
+    "caption": "Original image published with APU's “APU Student Engineers Earn International Recognition for Advancing Engineering with Purpose” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11500-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11500-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11500-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11500-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11510",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11510",
+    "sourceFile": "assets/source/university-v2-2/11510-11511.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/29/malaysian-team-achieves-2nd-place-at-eschaton-ctf-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/29/malaysian-team-achieves-2nd-place-at-eschaton-ctf-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Malaysian Team Achieves 2nd Place at Eschaton CTF 2026”.",
+    "caption": "Original image published with APU's “Malaysian Team Achieves 2nd Place at Eschaton CTF 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11510-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11510-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11510-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11510-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11520",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11520",
+    "sourceFile": "assets/source/university-v2-2/11520-11521.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/03/apu-jiu-jitsu-club-secures-four-medals-at-adcc-malaysia-open-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/03/apu-jiu-jitsu-club-secures-four-medals-at-adcc-malaysia-open-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Jiu-Jitsu Club Secures Four Medals at ADCC Malaysia Open 2026”.",
+    "caption": "Original image published with APU's “APU Jiu-Jitsu Club Secures Four Medals at ADCC Malaysia Open 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11520-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11520-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11520-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11520-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11523",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11523",
+    "sourceFile": "assets/source/university-v2-2/11523-11524.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-teams-excel-at-malaysia-japan-international-conference-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-teams-excel-at-malaysia-japan-international-conference-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Teams Excel at Malaysia–Japan International Conference 2026”.",
+    "caption": "Original image published with APU's “APU Teams Excel at Malaysia–Japan International Conference 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11523-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11523-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11523-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11523-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11526",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11526",
+    "sourceFile": "assets/source/university-v2-2/11526-11527.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-lecturer-receives-readers-choice-recognition-at-pnm-book-award-2025-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-lecturer-receives-readers-choice-recognition-at-pnm-book-award-2025-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Lecturer receives Readers’ Choice Recognition at PNM Book Award 2025/2026”.",
+    "caption": "Original image published with APU's “APU Lecturer receives Readers’ Choice Recognition at PNM Book Award 2025/2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11526-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11526-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11526-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11526-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11529",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11529",
+    "sourceFile": "assets/source/university-v2-2/11529-11559.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/11/apu-artificial-intelligence-students-strike-gold-with-sustainable-farming-innovation-at-innovex-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/11/apu-artificial-intelligence-students-strike-gold-with-sustainable-farming-innovation-at-innovex-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Artificial Intelligence Students Strike Gold with Sustainable Farming Innovation at InnoVEX 2026”.",
+    "caption": "Original image published with APU's “APU Artificial Intelligence Students Strike Gold with Sustainable Farming Innovation at InnoVEX 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11529-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11529-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11529-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11529-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11531",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11531",
+    "sourceFile": "assets/source/university-v2-2/11531-11532.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-and-jm-hockey-academy-forge-partnership-to-advance-hockey-development-and-sports-innovation/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/04/apu-and-jm-hockey-academy-forge-partnership-to-advance-hockey-development-and-sports-innovation/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU and JM Hockey Academy Forge Partnership to Advance Hockey Development and Sports Innovation”.",
+    "caption": "Original image published with APU's “APU and JM Hockey Academy Forge Partnership to Advance Hockey Development and Sports Innovation” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11531-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11531-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11531-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11531-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11561",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11561",
+    "sourceFile": "assets/source/university-v2-2/11561-11562.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/11/apu-national-gymnast-ng-chun-chen-won-gold-at-fig-world-challenge-cup-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/11/apu-national-gymnast-ng-chun-chen-won-gold-at-fig-world-challenge-cup-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU National Gymnast, Ng Chun Chen Won Gold at FIG World Challenge Cup 2026”.",
+    "caption": "Original image published with APU's “APU National Gymnast, Ng Chun Chen Won Gold at FIG World Challenge Cup 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11561-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11561-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11561-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11561-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11572",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11572",
+    "sourceFile": "assets/source/university-v2-2/11572-11573.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/16/advancing-sustainable-agriculture-through-innovation-at-the-third-international-conference-on-digital-technologies-for-sustainable-agriculture/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/16/advancing-sustainable-agriculture-through-innovation-at-the-third-international-conference-on-digital-technologies-for-sustainable-agriculture/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Advancing Sustainable Agriculture through Innovation at the Third International Conference on Digital Technologies for Sustainable Agriculture”.",
+    "caption": "Original image published with APU's “Advancing Sustainable Agriculture through Innovation at the Third International Conference on Digital Technologies for Sustainable Agriculture” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11572-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11572-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11572-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11572-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11589",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11589",
+    "sourceFile": "assets/source/university-v2-2/11589-11590.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-accounting-finance-students-rise-to-the-challenge-at-national-accountancy-competition/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-accounting-finance-students-rise-to-the-challenge-at-national-accountancy-competition/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Accounting & Finance Students Rise to the Challenge at National Accountancy Competition”.",
+    "caption": "Original image published with APU's “APU Accounting & Finance Students Rise to the Challenge at National Accountancy Competition” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11589-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11589-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11589-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11589-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11592",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11592",
+    "sourceFile": "assets/source/university-v2-2/11592-11593.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-fintech-student-shines-through-teamwork-and-innovation-at-huawei-sales-elite-challenge-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-fintech-student-shines-through-teamwork-and-innovation-at-huawei-sales-elite-challenge-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU FinTech Student Shines Through Teamwork and Innovation at Huawei Sales Elite Challenge 2026”.",
+    "caption": "Original image published with APU's “APU FinTech Student Shines Through Teamwork and Innovation at Huawei Sales Elite Challenge 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11592-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11592-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11592-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11592-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11595",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11595",
+    "sourceFile": "assets/source/university-v2-2/11595-11596.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-academics-appointed-to-unodc-integrity-engine-working-group/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-academics-appointed-to-unodc-integrity-engine-working-group/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Academics Appointed to UNODC Integrity Engine Working Group”.",
+    "caption": "Original image published with APU's “APU Academics Appointed to UNODC Integrity Engine Working Group” announcement.",
+    "width": 905,
+    "height": 548,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11595-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11595-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11595-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11595-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11598",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11598",
+    "sourceFile": "assets/source/university-v2-2/11598-11599.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-and-pmi-malaysia-strengthen-alliance-to-shape-future-ready-project-leaders/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-and-pmi-malaysia-strengthen-alliance-to-shape-future-ready-project-leaders/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU and PMI Malaysia Strengthen Alliance to Shape Future-Ready Project Leaders”.",
+    "caption": "Original image published with APU's “APU and PMI Malaysia Strengthen Alliance to Shape Future-Ready Project Leaders” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11598-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11598-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11598-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11598-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11605",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11605",
+    "sourceFile": "assets/source/university-v2-2/11605-11606.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-secured-hat-trick-of-podium-finishes-at-hack10-ctf-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-secured-hat-trick-of-podium-finishes-at-hack10-ctf-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Secured Hat-Trick of Podium Finishes at Hack@10 CTF 2026”.",
+    "caption": "Original image published with APU's “APU Secured Hat-Trick of Podium Finishes at Hack@10 CTF 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11605-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11605-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11605-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11605-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11608",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11608",
+    "sourceFile": "assets/source/university-v2-2/11608-11624.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/fromsubjectreceivedsizecategories-janet-lee-pei-linre-apu-acca-ai-intervarsity-audit-analytics-assurance-challenge-aiicha-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/fromsubjectreceivedsizecategories-janet-lee-pei-linre-apu-acca-ai-intervarsity-audit-analytics-assurance-challenge-aiicha-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU–ACCA AI Intervarsity Audit Analytics & Assurance Challenge (AIICHA) 2026”.",
+    "caption": "Original image published with APU's “APU–ACCA AI Intervarsity Audit Analytics & Assurance Challenge (AIICHA) 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11608-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11608-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11608-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11608-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11612",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11612",
+    "sourceFile": "assets/source/university-v2-2/11612-11613.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-accounting-team-sweeps-national-audit-competition-with-four-major-wins/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-accounting-team-sweeps-national-audit-competition-with-four-major-wins/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Accounting Team Sweeps National Audit Competition with Four Major Wins”.",
+    "caption": "Original image published with APU's “APU Accounting Team Sweeps National Audit Competition with Four Major Wins” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11612-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11612-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11612-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11612-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11615",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11615",
+    "sourceFile": "assets/source/university-v2-2/11615-11616.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-sustainability-hackathon-2026-empowers-students-to-innovate-for-a-greener-future/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-sustainability-hackathon-2026-empowers-students-to-innovate-for-a-greener-future/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Sustainability Hackathon 2026 Empowers Students to Innovate for a Greener Future”.",
+    "caption": "Original image published with APU's “APU Sustainability Hackathon 2026 Empowers Students to Innovate for a Greener Future” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11615-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11615-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11615-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11615-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11628",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11628",
+    "sourceFile": "assets/source/university-v2-2/11628-11629.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/25/cyber-trihack-challenge-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/25/cyber-trihack-challenge-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Cyber Trihack Challenge 2026”.",
+    "caption": "Original image published with APU's “Cyber Trihack Challenge 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11628-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11628-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11628-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11628-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11631",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11631",
+    "sourceFile": "assets/source/university-v2-2/11631-11632.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/26/career-exploration-programme-penang-edition-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/26/career-exploration-programme-penang-edition-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Career Exploration Programme- Penang Edition 2026”.",
+    "caption": "Original image published with APU's “Career Exploration Programme- Penang Edition 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11631-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11631-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11631-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11631-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11636",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11636",
+    "sourceFile": "assets/source/university-v2-2/11636-11637.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/exploring-malaysias-heritage-and-tourism-landscape-at-matic/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/exploring-malaysias-heritage-and-tourism-landscape-at-matic/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Exploring Malaysia’s Heritage and Tourism Landscape at MaTiC”.",
+    "caption": "Original image published with APU's “Exploring Malaysia’s Heritage and Tourism Landscape at MaTiC” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11636-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11636-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11636-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11636-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11643",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11643",
+    "sourceFile": "assets/source/university-v2-2/11643-11644.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/every-grain-matters-the-lost-food-project/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/every-grain-matters-the-lost-food-project/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Every Grain Matters — The Lost Food Project”.",
+    "caption": "Original image published with APU's “Every Grain Matters — The Lost Food Project” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11643-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11643-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11643-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11643-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11648",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11648",
+    "sourceFile": "assets/source/university-v2-2/11648-11649.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/cultivating-innovation-with-compassion/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/cultivating-innovation-with-compassion/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Cultivating Innovation with Compassion”.",
+    "caption": "Original image published with APU's “Cultivating Innovation with Compassion” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11648-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11648-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11648-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11648-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11651",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11651",
+    "sourceFile": "assets/source/university-v2-2/11651-11652.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/apu-and-cyberview-strengthen-esg-partnership-to-shape-a-greener-cyberjaya/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/apu-and-cyberview-strengthen-esg-partnership-to-shape-a-greener-cyberjaya/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU and Cyberview Strengthen ESG Partnership to Shape a Greener Cyberjaya”.",
+    "caption": "Original image published with APU's “APU and Cyberview Strengthen ESG Partnership to Shape a Greener Cyberjaya” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11651-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11651-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11651-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11651-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11671",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11671",
+    "sourceFile": "assets/source/university-v2-2/11671-11672.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/04/apu-psychology-students-shine-at-inaugural-malaysia-cyberpsychology-symposium-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/04/apu-psychology-students-shine-at-inaugural-malaysia-cyberpsychology-symposium-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Psychology Students Shine at Inaugural Malaysia Cyberpsychology Symposium 2026”.",
+    "caption": "Original image published with APU's “APU Psychology Students Shine at Inaugural Malaysia Cyberpsychology Symposium 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11671-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11671-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11671-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11671-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11674",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11674",
+    "sourceFile": "assets/source/university-v2-2/11674-11675.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/04/autopilot-asia-hackathon/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/04/autopilot-asia-hackathon/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “AutoPilot Asia Hackathon”.",
+    "caption": "Original image published with APU's “AutoPilot Asia Hackathon” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11674-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11674-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11674-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11674-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11677",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11677",
+    "sourceFile": "assets/source/university-v2-2/11677-11678.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/06/%f0%9f%9a%80-explore-the-future-of-ai-powered-design-with-figma-sandbox/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/06/%f0%9f%9a%80-explore-the-future-of-ai-powered-design-with-figma-sandbox/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Explore the Future of AI-Powered Design with Figma Sandbox”.",
+    "caption": "Original image published with APU's “Explore the Future of AI-Powered Design with Figma Sandbox” announcement.",
+    "width": 1810,
+    "height": 1094,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11677-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11677-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11677-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11677-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11680",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11680",
+    "sourceFile": "assets/source/university-v2-2/11680-11681.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/06/%f0%9f%9a%80-ready-to-elevate-your-cybersecurity-skills/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/06/%f0%9f%9a%80-ready-to-elevate-your-cybersecurity-skills/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Ready to elevate your cybersecurity skills?”.",
+    "caption": "Original image published with APU's “Ready to elevate your cybersecurity skills?” announcement.",
+    "width": 1810,
+    "height": 1094,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11680-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11680-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11680-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11680-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11699",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11699",
+    "sourceFile": "assets/source/university-v2-2/11699-11700.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/instrumental-guide-to-the-chinese-orchestra/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/instrumental-guide-to-the-chinese-orchestra/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Instrumental Guide to the Chinese Orchestra”.",
+    "caption": "Original image published with APU's “Instrumental Guide to the Chinese Orchestra” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11699-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11699-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11699-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11699-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11703",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11703",
+    "sourceFile": "assets/source/university-v2-2/11703-11704.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/unlock-new-opportunities-with-japanese-language-skills-%e2%9c%a8/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/unlock-new-opportunities-with-japanese-language-skills-%e2%9c%a8/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Unlock New Opportunities with Japanese Language Skills”.",
+    "caption": "Original image published with APU's “Unlock New Opportunities with Japanese Language Skills” announcement.",
+    "width": 1328,
+    "height": 800,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11703-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11703-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11703-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11703-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11706",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11706",
+    "sourceFile": "assets/source/university-v2-2/11706-11707.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/a-meaningful-debut-for-rentak-tari-at-fesco-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/a-meaningful-debut-for-rentak-tari-at-fesco-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “A Meaningful Debut for Rentak Tari at FESCO 2026”.",
+    "caption": "Original image published with APU's “A Meaningful Debut for Rentak Tari at FESCO 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11706-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11706-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11706-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11706-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-partnership",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-jet-partnership",
     "sourceFile": "assets/source/university-v2-2/apu-jet-partnership.png",
     "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/",
-    "creator": "Asia Pacific University (APU)",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
     "sourceType": "publisher-provided-media",
-    "derivativeFit": "cover",
-    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
     "license": "Publisher media used with repository-owner authorization",
     "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/",
     "attribution": "Source: Asia Pacific University (APU) via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
       "stored locally",
-      "attention-cropped for the tall topic cover",
+      "resized without content cropping",
       "converted to AVIF and WebP"
     ],
-    "crop": "attention crop from the full signing photograph",
+    "crop": "full source image retained inside responsive 4:3 derivatives",
     "focalPoint": {
       "x": 50,
       "y": 50
     },
     "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
-    "caption": "The APU and JET Engineering Solutions memorandum signing.",
+    "caption": "Original image published with APU's “APU and JET Engineering Solutions Forge Smart Engineering Partnership with Seed Industry Grant” announcement.",
     "width": 905,
     "height": 547,
     "derivatives": {
-      "webp640": "/assets/editorial/apu-image-topic-cover-640.webp",
-      "webp1280": "/assets/editorial/apu-image-topic-cover-1280.webp",
-      "avif640": "/assets/editorial/apu-image-topic-cover-640.avif",
-      "avif1280": "/assets/editorial/apu-image-topic-cover-1280.avif"
+      "webp640": "/assets/editorial/apu-image-partnership-640.webp",
+      "webp1280": "/assets/editorial/apu-image-partnership-1280.webp",
+      "avif640": "/assets/editorial/apu-image-partnership-640.avif",
+      "avif1280": "/assets/editorial/apu-image-partnership-1280.avif"
     }
   },
   {
-    "id": "apu-image-prompt",
+    "id": "apu-image-11718",
     "roles": ["story-card", "reader-hero"],
-    "storyId": "apu-story-prompt-to-pipeline",
-    "sourceFile": "assets/source/university-v2-2/prompt-to-pipeline.jpg",
-    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/%f0%9f%9a%80-prompt-to-pipeline-building-agentic-data-science-workflows-with-google-cloud/",
-    "creator": "Asia Pacific Analytics Club (APAC) and Asia Pacific University (APU)",
+    "storyId": "apu-story-11718",
+    "sourceFile": "assets/source/university-v2-2/11718-11719.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-academics-global-sustainability-recognition-strengthens-universitys-standing-on-the-world-stage/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
     "sourceType": "publisher-provided-media",
     "derivativeFit": "contain",
-    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
     "license": "Publisher media used with repository-owner authorization",
-    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/%f0%9f%9a%80-prompt-to-pipeline-building-agentic-data-science-workflows-with-google-cloud/",
-    "attribution": "Source: Asia Pacific Analytics Club (APAC) and Asia Pacific University (APU) via APSpace",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-academics-global-sustainability-recognition-strengthens-universitys-standing-on-the-world-stage/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
       "stored locally",
@@ -58,50 +2158,15 @@
       "x": 50,
       "y": 50
     },
-    "alt": "Blue-and-white Prompt to Pipeline workshop poster with the date, time, Auditorium 2 location, registration QR code, and speaker Christine Tee holding a microphone",
-    "caption": "The official Prompt to Pipeline workshop poster.",
+    "alt": "Official APU announcement image for “APU Academic’s Global Sustainability Recognition Strengthens University’s Standing on the World Stage”.",
+    "caption": "Original image published with APU's “APU Academic’s Global Sustainability Recognition Strengthens University’s Standing on the World Stage” announcement.",
     "width": 905,
     "height": 547,
     "derivatives": {
-      "webp640": "/assets/editorial/apu-image-prompt-640.webp",
-      "webp1280": "/assets/editorial/apu-image-prompt-1280.webp",
-      "avif640": "/assets/editorial/apu-image-prompt-640.avif",
-      "avif1280": "/assets/editorial/apu-image-prompt-1280.avif"
-    }
-  },
-  {
-    "id": "apu-image-acca",
-    "roles": ["story-card", "reader-hero"],
-    "storyId": "apu-story-acca-accelerate",
-    "sourceFile": "assets/source/university-v2-2/acca-accelerate.jpg",
-    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/acca-accelerate-programme-2026-briefing-2/",
-    "creator": "Asia Pacific University (APU) and ACCA",
-    "sourceType": "publisher-provided-media",
-    "derivativeFit": "contain",
-    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
-    "license": "Publisher media used with repository-owner authorization",
-    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/acca-accelerate-programme-2026-briefing-2/",
-    "attribution": "Source: Asia Pacific University (APU) and ACCA via APSpace",
-    "retrievedAt": "2026-07-16",
-    "modifications": [
-      "stored locally",
-      "resized without content cropping",
-      "converted to AVIF and WebP"
-    ],
-    "crop": "full source image retained inside responsive 4:3 derivatives",
-    "focalPoint": {
-      "x": 50,
-      "y": 50
-    },
-    "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
-    "caption": "The official ACCA Accelerate Programme 2026 briefing poster.",
-    "width": 905,
-    "height": 547,
-    "derivatives": {
-      "webp640": "/assets/editorial/apu-image-acca-640.webp",
-      "webp1280": "/assets/editorial/apu-image-acca-1280.webp",
-      "avif640": "/assets/editorial/apu-image-acca-640.avif",
-      "avif1280": "/assets/editorial/apu-image-acca-1280.avif"
+      "webp640": "/assets/editorial/apu-image-11718-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11718-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11718-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11718-1280.avif"
     }
   },
   {
@@ -110,10 +2175,10 @@
     "storyId": "apu-story-national-ai-champions",
     "sourceFile": "assets/source/university-v2-2/national-ai-champions.jpg",
     "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-students-crowned-champions-at-national-ai-competition-2026/",
-    "creator": "Asia Pacific University (APU)",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
     "sourceType": "publisher-provided-media",
     "derivativeFit": "contain",
-    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
     "license": "Publisher media used with repository-owner authorization",
     "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-students-crowned-champions-at-national-ai-competition-2026/",
     "attribution": "Source: Asia Pacific University (APU) via APSpace",
@@ -129,7 +2194,7 @@
       "y": 50
     },
     "alt": "Blue congratulatory graphic showing four APU student champions holding medals and awards beside National AI Competition 2026 Engineering Category B signage",
-    "caption": "APU's four National AI Competition 2026 Engineering Category B champions.",
+    "caption": "Original image published with APU's “APU Students crowned Champions at National AI Competition 2026” announcement.",
     "width": 905,
     "height": 548,
     "derivatives": {
@@ -140,17 +2205,17 @@
     }
   },
   {
-    "id": "apu-image-partnership",
+    "id": "apu-image-tedx",
     "roles": ["story-card", "reader-hero"],
-    "storyId": "apu-story-jet-partnership",
-    "sourceFile": "assets/source/university-v2-2/apu-jet-partnership.png",
-    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/",
-    "creator": "Asia Pacific University (APU)",
+    "storyId": "apu-story-tedx-room-to-breathe",
+    "sourceFile": "assets/source/university-v2-2/tedx-room-to-breathe.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/room-to-breathe-tedxasia-pacific-u-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
     "sourceType": "publisher-provided-media",
     "derivativeFit": "contain",
-    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
     "license": "Publisher media used with repository-owner authorization",
-    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/room-to-breathe-tedxasia-pacific-u-2026/",
     "attribution": "Source: Asia Pacific University (APU) via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
@@ -163,15 +2228,120 @@
       "x": 50,
       "y": 50
     },
-    "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
-    "caption": "Representatives mark the APU and JET Engineering Solutions memorandum signing.",
+    "alt": "Black-and-red TEDxAsia Pacific U Room to Breathe poster with portraits of 12 speakers, event details for 1 August 2026, and a registration QR code",
+    "caption": "Original image published with APU's “ROOM TO BREATHE | TEDxAsia Pacific U 2026” announcement.",
     "width": 905,
     "height": 547,
     "derivatives": {
-      "webp640": "/assets/editorial/apu-image-partnership-640.webp",
-      "webp1280": "/assets/editorial/apu-image-partnership-1280.webp",
-      "avif640": "/assets/editorial/apu-image-partnership-640.avif",
-      "avif1280": "/assets/editorial/apu-image-partnership-1280.avif"
+      "webp640": "/assets/editorial/apu-image-tedx-640.webp",
+      "webp1280": "/assets/editorial/apu-image-tedx-1280.webp",
+      "avif640": "/assets/editorial/apu-image-tedx-640.avif",
+      "avif1280": "/assets/editorial/apu-image-tedx-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11744",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11744",
+    "sourceFile": "assets/source/university-v2-2/11744-11753.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/ready-to-build-the-future-your-ai-x-blockchain-journey-starts-here/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/ready-to-build-the-future-your-ai-x-blockchain-journey-starts-here/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Ready to Build the Future? Your AI x Blockchain Journey Starts Here”.",
+    "caption": "Original image published with APU's “Ready to Build the Future? Your AI x Blockchain Journey Starts Here” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11744-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11744-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11744-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11744-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-11747",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-11747",
+    "sourceFile": "assets/source/university-v2-2/11747-11748.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/power-of-love-crowned-champion-at-alphasights-asia-case-competition-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/power-of-love-crowned-champion-at-alphasights-asia-case-competition-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Power of Love Crowned Champion at AlphaSights Asia Case Competition 2026”.",
+    "caption": "Original image published with APU's “Power of Love Crowned Champion at AlphaSights Asia Case Competition 2026” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-11747-640.webp",
+      "webp1280": "/assets/editorial/apu-image-11747-1280.webp",
+      "avif640": "/assets/editorial/apu-image-11747-640.avif",
+      "avif1280": "/assets/editorial/apu-image-11747-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-acca",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-acca-accelerate",
+    "sourceFile": "assets/source/university-v2-2/acca-accelerate.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/acca-accelerate-programme-2026-briefing-2/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/acca-accelerate-programme-2026-briefing-2/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+    "caption": "Original image published with APU's “ACCA Accelerate Programme 2026 Briefing” announcement.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-acca-640.webp",
+      "webp1280": "/assets/editorial/apu-image-acca-1280.webp",
+      "avif640": "/assets/editorial/apu-image-acca-640.avif",
+      "avif1280": "/assets/editorial/apu-image-acca-1280.avif"
     }
   },
   {
@@ -180,13 +2350,13 @@
     "storyId": "apu-story-muba-hackathon",
     "sourceFile": "assets/source/university-v2-2/muba-hackathon.png",
     "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/muba-blockchain-hackathon-2026-%f0%9f%8c%90/",
-    "creator": "MUBA and Asia Pacific University (APU)",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
     "sourceType": "publisher-provided-media",
     "derivativeFit": "contain",
-    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
     "license": "Publisher media used with repository-owner authorization",
     "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/muba-blockchain-hackathon-2026-%f0%9f%8c%90/",
-    "attribution": "Source: MUBA and Asia Pacific University (APU) via APSpace",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
       "stored locally",
@@ -199,7 +2369,7 @@
       "y": 50
     },
     "alt": "Green MUBA Blockchain Hackathon poster listing an online event from 26 August to 6 September, a finalist pitch at APU, a prize pool up to USD 7,000, and a registration QR code",
-    "caption": "The official MUBA Blockchain Hackathon 2026 poster.",
+    "caption": "Original image published with APU's “MUBA Blockchain Hackathon 2026” announcement.",
     "width": 905,
     "height": 547,
     "derivatives": {
@@ -210,18 +2380,18 @@
     }
   },
   {
-    "id": "apu-image-tedx",
+    "id": "apu-image-prompt",
     "roles": ["story-card", "reader-hero"],
-    "storyId": "apu-story-tedx-room-to-breathe",
-    "sourceFile": "assets/source/university-v2-2/tedx-room-to-breathe.png",
-    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/room-to-breathe-tedxasia-pacific-u-2026/",
-    "creator": "TEDxAsia Pacific U",
+    "storyId": "apu-story-prompt-to-pipeline",
+    "sourceFile": "assets/source/university-v2-2/prompt-to-pipeline.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/%f0%9f%9a%80-prompt-to-pipeline-building-agentic-data-science-workflows-with-google-cloud/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
     "sourceType": "publisher-provided-media",
     "derivativeFit": "contain",
-    "ownership": "Public APSpace announcement media approved by the repository owner for this university Campus edition",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
     "license": "Publisher media used with repository-owner authorization",
-    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/15/room-to-breathe-tedxasia-pacific-u-2026/",
-    "attribution": "Source: TEDxAsia Pacific U via APSpace",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/16/%f0%9f%9a%80-prompt-to-pipeline-building-agentic-data-science-workflows-with-google-cloud/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
     "retrievedAt": "2026-07-16",
     "modifications": [
       "stored locally",
@@ -233,15 +2403,470 @@
       "x": 50,
       "y": 50
     },
-    "alt": "Black-and-red TEDxAsia Pacific U Room to Breathe poster with portraits of 12 speakers, event details for 1 August 2026, and a registration QR code",
-    "caption": "The official TEDxAsia Pacific U Room to Breathe event poster.",
+    "alt": "Blue-and-white Prompt to Pipeline workshop poster with the date, time, Auditorium 2 location, registration QR code, and speaker Christine Tee holding a microphone",
+    "caption": "Original image published with APU's “Prompt to Pipeline: Building Agentic Data Science Workflows with Google Cloud” announcement.",
     "width": 905,
     "height": 547,
     "derivatives": {
-      "webp640": "/assets/editorial/apu-image-tedx-640.webp",
-      "webp1280": "/assets/editorial/apu-image-tedx-1280.webp",
-      "avif640": "/assets/editorial/apu-image-tedx-640.avif",
-      "avif1280": "/assets/editorial/apu-image-tedx-1280.avif"
+      "webp640": "/assets/editorial/apu-image-prompt-640.webp",
+      "webp1280": "/assets/editorial/apu-image-prompt-1280.webp",
+      "avif640": "/assets/editorial/apu-image-prompt-640.avif",
+      "avif1280": "/assets/editorial/apu-image-prompt-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-259",
+    "roles": ["story-card", "reader-hero"],
+    "storyId": "apu-story-259",
+    "sourceFile": "assets/source/university-v2-2/259-260.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2020/12/22/champion-of-sustainable-design/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "contain",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2020/12/22/champion-of-sustainable-design/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "resized without content cropping",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "full source image retained inside responsive 4:3 derivatives",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Champion of Sustainable Design”.",
+    "caption": "Original image published with APU's “Champion of Sustainable Design” announcement.",
+    "width": 960,
+    "height": 360,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-259-640.webp",
+      "webp1280": "/assets/editorial/apu-image-259-1280.webp",
+      "avif640": "/assets/editorial/apu-image-259-640.avif",
+      "avif1280": "/assets/editorial/apu-image-259-1280.avif"
+    }
+  },
+  {
+    "id": "apu-image-topic-cover",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-opportunities-innovation",
+    "sourceFile": "assets/source/university-v2-2/apu-jet-partnership.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+    "caption": "Topic-cover treatment using original APU media from “APU and JET Engineering Solutions Forge Smart Engineering Partnership with Seed Industry Grant”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-image-topic-cover-640.webp",
+      "webp1280": "/assets/editorial/apu-image-topic-cover-1280.webp",
+      "avif640": "/assets/editorial/apu-image-topic-cover-640.avif",
+      "avif1280": "/assets/editorial/apu-image-topic-cover-1280.avif"
+    }
+  },
+  {
+    "id": "apu-topic-cover-ai-digital-futures",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-ai-digital-futures",
+    "sourceFile": "assets/source/university-v2-2/11210-11245.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-ignites-malaysias-ai-future-with-launch-of-google-for-education-centre-of-excellence-and-strategic-alliance-with-cloudmile/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-ignites-malaysias-ai-future-with-launch-of-google-for-education-centre-of-excellence-and-strategic-alliance-with-cloudmile/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Ignites Malaysia’s AI Future with Launch of Google for Education Centre of Excellence and Strategic Alliance with CloudMile”.",
+    "caption": "Topic-cover treatment using original APU media from “APU Ignites Malaysia’s AI Future with Launch of Google for Education Centre of Excellence and Strategic Alliance with CloudMile”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-topic-cover-ai-digital-futures-640.webp",
+      "webp1280": "/assets/editorial/apu-topic-cover-ai-digital-futures-1280.webp",
+      "avif640": "/assets/editorial/apu-topic-cover-ai-digital-futures-640.avif",
+      "avif1280": "/assets/editorial/apu-topic-cover-ai-digital-futures-1280.avif"
+    }
+  },
+  {
+    "id": "apu-topic-cover-cybersecurity-technical-excellence",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-cybersecurity-technical-excellence",
+    "sourceFile": "assets/source/university-v2-2/11147-11148.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/12/apus-cyber-champs-take-1st-and-2nd-place-at-intervarsity-cyber-forensics-challenge-2025/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/12/apus-cyber-champs-take-1st-and-2nd-place-at-intervarsity-cyber-forensics-challenge-2025/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU’s Cyber Champs Take 1st and 2nd Place at Intervarsity Cyber Forensics Challenge 2025”.",
+    "caption": "Topic-cover treatment using original APU media from “APU’s Cyber Champs Take 1st and 2nd Place at Intervarsity Cyber Forensics Challenge 2025”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-topic-cover-cybersecurity-technical-excellence-640.webp",
+      "webp1280": "/assets/editorial/apu-topic-cover-cybersecurity-technical-excellence-1280.webp",
+      "avif640": "/assets/editorial/apu-topic-cover-cybersecurity-technical-excellence-640.avif",
+      "avif1280": "/assets/editorial/apu-topic-cover-cybersecurity-technical-excellence-1280.avif"
+    }
+  },
+  {
+    "id": "apu-topic-cover-competitions-creative-challenges",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-competitions-creative-challenges",
+    "sourceFile": "assets/source/university-v2-2/11298-11299.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-celebrates-a-remarkable-triple-triumph-at-miff-furniture-design-competition-2026/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-celebrates-a-remarkable-triple-triumph-at-miff-furniture-design-competition-2026/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Celebrates a Remarkable Triple Triumph at MIFF Furniture Design Competition 2026”.",
+    "caption": "Topic-cover treatment using original APU media from “APU Celebrates a Remarkable Triple Triumph at MIFF Furniture Design Competition 2026”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-topic-cover-competitions-creative-challenges-640.webp",
+      "webp1280": "/assets/editorial/apu-topic-cover-competitions-creative-challenges-1280.webp",
+      "avif640": "/assets/editorial/apu-topic-cover-competitions-creative-challenges-640.avif",
+      "avif1280": "/assets/editorial/apu-topic-cover-competitions-creative-challenges-1280.avif"
+    }
+  },
+  {
+    "id": "apu-topic-cover-engineering-applied-innovation",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-engineering-applied-innovation",
+    "sourceFile": "assets/source/university-v2-2/11500-11501.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/26/apu-student-engineers-earn-international-recognition-for-advancing-engineering-with-purpose/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/26/apu-student-engineers-earn-international-recognition-for-advancing-engineering-with-purpose/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Student Engineers Earn International Recognition for Advancing Engineering with Purpose”.",
+    "caption": "Topic-cover treatment using original APU media from “APU Student Engineers Earn International Recognition for Advancing Engineering with Purpose”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-topic-cover-engineering-applied-innovation-640.webp",
+      "webp1280": "/assets/editorial/apu-topic-cover-engineering-applied-innovation-1280.webp",
+      "avif640": "/assets/editorial/apu-topic-cover-engineering-applied-innovation-640.avif",
+      "avif1280": "/assets/editorial/apu-topic-cover-engineering-applied-innovation-1280.avif"
+    }
+  },
+  {
+    "id": "apu-topic-cover-careers-credentials-global-skills",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-careers-credentials-global-skills",
+    "sourceFile": "assets/source/university-v2-2/11199-11200.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-students-explore-regional-career-pathways-through-singapore-industry-immersion/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/03/31/apu-students-explore-regional-career-pathways-through-singapore-industry-immersion/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Students Explore Regional Career Pathways Through Singapore Industry Immersion”.",
+    "caption": "Topic-cover treatment using original APU media from “APU Students Explore Regional Career Pathways Through Singapore Industry Immersion”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-topic-cover-careers-credentials-global-skills-640.webp",
+      "webp1280": "/assets/editorial/apu-topic-cover-careers-credentials-global-skills-1280.webp",
+      "avif640": "/assets/editorial/apu-topic-cover-careers-credentials-global-skills-640.avif",
+      "avif1280": "/assets/editorial/apu-topic-cover-careers-credentials-global-skills-1280.avif"
+    }
+  },
+  {
+    "id": "apu-topic-cover-research-academic-leadership",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-research-academic-leadership",
+    "sourceFile": "assets/source/university-v2-2/11572-11573.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/16/advancing-sustainable-agriculture-through-innovation-at-the-third-international-conference-on-digital-technologies-for-sustainable-agriculture/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/16/advancing-sustainable-agriculture-through-innovation-at-the-third-international-conference-on-digital-technologies-for-sustainable-agriculture/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Advancing Sustainable Agriculture through Innovation at the Third International Conference on Digital Technologies for Sustainable Agriculture”.",
+    "caption": "Topic-cover treatment using original APU media from “Advancing Sustainable Agriculture through Innovation at the Third International Conference on Digital Technologies for Sustainable Agriculture”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-topic-cover-research-academic-leadership-640.webp",
+      "webp1280": "/assets/editorial/apu-topic-cover-research-academic-leadership-1280.webp",
+      "avif640": "/assets/editorial/apu-topic-cover-research-academic-leadership-640.avif",
+      "avif1280": "/assets/editorial/apu-topic-cover-research-academic-leadership-1280.avif"
+    }
+  },
+  {
+    "id": "apu-topic-cover-partnerships-global-pathways",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-partnerships-global-pathways",
+    "sourceFile": "assets/source/university-v2-2/11301-11303.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-strengthens-us-partnership-with-ucm-to-expand-global-pathways-for-students/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/04/16/apu-strengthens-us-partnership-with-ucm-to-expand-global-pathways-for-students/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Strengthens US Partnership with UCM to Expand Global Pathways for Students”.",
+    "caption": "Topic-cover treatment using original APU media from “APU Strengthens US Partnership with UCM to Expand Global Pathways for Students”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-topic-cover-partnerships-global-pathways-640.webp",
+      "webp1280": "/assets/editorial/apu-topic-cover-partnerships-global-pathways-1280.webp",
+      "avif640": "/assets/editorial/apu-topic-cover-partnerships-global-pathways-640.avif",
+      "avif1280": "/assets/editorial/apu-topic-cover-partnerships-global-pathways-1280.avif"
+    }
+  },
+  {
+    "id": "apu-topic-cover-sustainability-community",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-sustainability-community",
+    "sourceFile": "assets/source/university-v2-2/11472-11473.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/21/apu-students-driving-positive-community-impact/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/21/apu-students-driving-positive-community-impact/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Students driving Positive Community Impact”.",
+    "caption": "Topic-cover treatment using original APU media from “APU Students driving Positive Community Impact”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-topic-cover-sustainability-community-640.webp",
+      "webp1280": "/assets/editorial/apu-topic-cover-sustainability-community-1280.webp",
+      "avif640": "/assets/editorial/apu-topic-cover-sustainability-community-640.avif",
+      "avif1280": "/assets/editorial/apu-topic-cover-sustainability-community-1280.avif"
+    }
+  },
+  {
+    "id": "apu-topic-cover-culture-sport-campus-life",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-culture-sport-campus-life",
+    "sourceFile": "assets/source/university-v2-2/11636-11637.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/exploring-malaysias-heritage-and-tourism-landscape-at-matic/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/07/01/exploring-malaysias-heritage-and-tourism-landscape-at-matic/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “Exploring Malaysia’s Heritage and Tourism Landscape at MaTiC”.",
+    "caption": "Topic-cover treatment using original APU media from “Exploring Malaysia’s Heritage and Tourism Landscape at MaTiC”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-topic-cover-culture-sport-campus-life-640.webp",
+      "webp1280": "/assets/editorial/apu-topic-cover-culture-sport-campus-life-1280.webp",
+      "avif640": "/assets/editorial/apu-topic-cover-culture-sport-campus-life-640.avif",
+      "avif1280": "/assets/editorial/apu-topic-cover-culture-sport-campus-life-1280.avif"
+    }
+  },
+  {
+    "id": "apu-topic-cover-business-accounting-success",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-business-accounting-success",
+    "sourceFile": "assets/source/university-v2-2/11612-11613.jpg",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-accounting-team-sweeps-national-audit-competition-with-four-major-wins/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/06/22/apu-accounting-team-sweeps-national-audit-competition-with-four-major-wins/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Accounting Team Sweeps National Audit Competition with Four Major Wins”.",
+    "caption": "Topic-cover treatment using original APU media from “APU Accounting Team Sweeps National Audit Competition with Four Major Wins”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-topic-cover-business-accounting-success-640.webp",
+      "webp1280": "/assets/editorial/apu-topic-cover-business-accounting-success-1280.webp",
+      "avif640": "/assets/editorial/apu-topic-cover-business-accounting-success-640.avif",
+      "avif1280": "/assets/editorial/apu-topic-cover-business-accounting-success-1280.avif"
+    }
+  },
+  {
+    "id": "apu-topic-cover-university-student-recognition",
+    "roles": ["topic-cover"],
+    "topicId": "apu-topic-university-student-recognition",
+    "sourceFile": "assets/source/university-v2-2/11401-11402.png",
+    "sourcePageUrl": "https://apspace.sites.apiit.edu.my/2026/05/07/apu-won-the-employers-choice-of-university-2026-for-delivering-future-ready-graduates/",
+    "creator": "Asia Pacific University (APU) and credited announcement partners",
+    "sourceType": "publisher-provided-media",
+    "derivativeFit": "cover",
+    "ownership": "Public APSpace announcement media approved by the repository owner for this Campus collection",
+    "license": "Publisher media used with repository-owner authorization",
+    "licenseUrl": "https://apspace.sites.apiit.edu.my/2026/05/07/apu-won-the-employers-choice-of-university-2026-for-delivering-future-ready-graduates/",
+    "attribution": "Source: Asia Pacific University (APU) via APSpace",
+    "retrievedAt": "2026-07-16",
+    "modifications": [
+      "stored locally",
+      "attention-cropped for the topic-cover role",
+      "converted to AVIF and WebP"
+    ],
+    "crop": "attention crop from the full announcement image",
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "alt": "Official APU announcement image for “APU Won the Employers’ Choice of University 2026 for Delivering Future-Ready Graduates”.",
+    "caption": "Topic-cover treatment using original APU media from “APU Won the Employers’ Choice of University 2026 for Delivering Future-Ready Graduates”.",
+    "width": 905,
+    "height": 547,
+    "derivatives": {
+      "webp640": "/assets/editorial/apu-topic-cover-university-student-recognition-640.webp",
+      "webp1280": "/assets/editorial/apu-topic-cover-university-student-recognition-1280.webp",
+      "avif640": "/assets/editorial/apu-topic-cover-university-student-recognition-640.avif",
+      "avif1280": "/assets/editorial/apu-topic-cover-university-student-recognition-1280.avif"
     }
   }
 ]
