@@ -45,6 +45,7 @@ export default defineConfig({
           /^\/$/,
           /^\/story\//,
           /^\/campus$/,
+          /^\/campus\/[a-z0-9]+(?:-[a-z0-9]+)*$/,
           /^\/campus\/story\//,
           /^\/reference\/v2-1$/,
           /^\/reference\/v2-1\/story\//,

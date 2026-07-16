@@ -168,9 +168,15 @@ function SupportingStory({
 export function ReferenceMosaicPage({
   routeBase = "/reference/v2-1",
   repository = referenceRepository,
+  homePathOverride,
+  editionLinks = [],
+  activeEditionSlug,
 }: {
   routeBase?: string;
   repository?: FolioRepository;
+  homePathOverride?: string;
+  editionLinks?: Array<{ editionNumber: number; slug: string; title: string; path: string }>;
+  activeEditionSlug?: string;
 }) {
   const edition = repository.edition;
   const maps = createFolioMaps(repository);
@@ -178,10 +184,11 @@ export function ReferenceMosaicPage({
   const primaryStories = edition.primaryStoryIds.map((id) => maps.storyById.get(id)!);
   const supportingStories = edition.supportingStoryIds.map((id) => maps.storyById.get(id)!);
   const cover = maps.imageById.get(topic.heroImageId!)!;
-  const homePath = routeBase || "/";
+  const homePath = homePathOverride ?? (routeBase || "/");
   const categoryLinks = [
     { label: edition.section, to: homePath },
     ...(routeBase === "/campus" ? [{ label: "For You", to: "/" }] : []),
+    ...(routeBase === "" ? [{ label: "Campus", to: "/campus" }] : []),
     ...secondaryCategoryLinks,
   ];
   const isCampus = routeBase === "/campus";
@@ -203,7 +210,7 @@ export function ReferenceMosaicPage({
     return () => {
       document.title = "MoodBoard";
     };
-  }, [isCampus, isProduction]);
+  }, [isCampus, isProduction, edition.title]);
 
   return (
     <div className="v21-shell">
@@ -219,6 +226,21 @@ export function ReferenceMosaicPage({
             </Link>
           ))}
         </nav>
+
+        {isCampus && editionLinks.length > 0 && (
+          <nav className="v21-campus-topic-nav" aria-label="Campus topics">
+            {editionLinks.map((link) => (
+              <Link
+                key={link.slug}
+                to={link.path}
+                aria-current={link.slug === activeEditionSlug ? "page" : undefined}
+              >
+                <span>{String(link.editionNumber).padStart(3, "0")}</span>
+                {link.title}
+              </Link>
+            ))}
+          </nav>
+        )}
 
         <section className="v21-recommendation" aria-label="Recommendation reason">
           <Sparkles aria-hidden="true" size={18} />

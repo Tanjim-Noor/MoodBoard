@@ -3,7 +3,6 @@ import { Route, Routes, useParams } from "react-router-dom";
 import { NetworkStatus, PwaStatus } from "./components/PwaStatus";
 import { PreferencesEffect } from "./components/PreferencesEffect";
 import { referenceRepository, referenceStoryBySlug } from "./content/reference-data";
-import { universityRepository, universityStoryBySlug } from "./content/university-data";
 import { ReferenceMosaicPage } from "./pages/ReferenceMosaicPage";
 import { ReferenceReaderPage } from "./pages/ReferenceReaderPage";
 
@@ -30,6 +29,12 @@ const SavedPage = lazy(() =>
 const TopicsPage = lazy(() =>
   import("./pages/TopicsPage").then(({ TopicsPage }) => ({ default: TopicsPage })),
 );
+const CampusMosaicPage = lazy(() =>
+  import("./pages/CampusPages").then(({ CampusMosaicPage }) => ({ default: CampusMosaicPage })),
+);
+const CampusStoryPage = lazy(() =>
+  import("./pages/CampusPages").then(({ CampusStoryPage }) => ({ default: CampusStoryPage })),
+);
 
 function RouteFallback() {
   return (
@@ -48,15 +53,6 @@ function ProductionStoryPage() {
   );
 }
 
-function CampusStoryPage() {
-  const { slug = "" } = useParams();
-  return universityStoryBySlug.has(slug) ? (
-    <ReferenceReaderPage routeBase="/campus" repository={universityRepository} />
-  ) : (
-    <NotFoundPage />
-  );
-}
-
 export function App() {
   return (
     <>
@@ -67,10 +63,8 @@ export function App() {
         <Routes>
           <Route path="/" element={<ReferenceMosaicPage routeBase="" />} />
           <Route path="/story/:slug" element={<ProductionStoryPage />} />
-          <Route
-            path="/campus"
-            element={<ReferenceMosaicPage routeBase="/campus" repository={universityRepository} />}
-          />
+          <Route path="/campus" element={<CampusMosaicPage />} />
+          <Route path="/campus/:topicSlug" element={<CampusMosaicPage />} />
           <Route path="/campus/story/:slug" element={<CampusStoryPage />} />
           <Route path="/reference/v2-1" element={<ReferenceMosaicPage />} />
           <Route path="/reference/v2-1/story/:slug" element={<ReferenceReaderPage />} />

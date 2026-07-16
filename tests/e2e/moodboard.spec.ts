@@ -61,6 +61,10 @@ test("Root remains the finite V2.1 production edition", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "APU Opportunities & Innovation" })).toHaveCount(
     0,
   );
+  await expect(page.getByRole("link", { name: "Campus", exact: true })).toHaveAttribute(
+    "href",
+    "/campus",
+  );
 });
 
 test("Campus is the separate university Edition 022 with original local media", async ({
@@ -70,6 +74,9 @@ test("Campus is the separate university Edition 022 with original local media", 
   await expect(page.getByRole("heading", { name: "APU Opportunities & Innovation" })).toBeVisible();
   await expect(page.locator(".v21-primary-grid article")).toHaveCount(4);
   await expect(page.locator(".v21-support-grid article")).toHaveCount(2);
+  await expect(
+    page.getByRole("navigation", { name: "Campus topics" }).getByRole("link"),
+  ).toHaveCount(12);
   await settleLocalImages(page);
   const imageSources = await page
     .locator(".v21-mosaic img")
@@ -78,6 +85,36 @@ test("Campus is the separate university Edition 022 with original local media", 
   expect(imageSources.every((source) => source.includes("/assets/editorial/apu-image-"))).toBe(
     true,
   );
+});
+
+test("all twelve Campus folios keep finite composition and direct Readers", async ({ page }) => {
+  await page.goto("/campus");
+  const topicLinks = page.getByRole("navigation", { name: "Campus topics" }).getByRole("link");
+  await expect(topicLinks).toHaveCount(12);
+  const topicPaths = await topicLinks.evaluateAll((links) =>
+    links.map((link) => new URL((link as HTMLAnchorElement).href).pathname),
+  );
+
+  expect(new Set(topicPaths).size).toBe(12);
+  for (const topicPath of topicPaths) {
+    await page.goto(topicPath);
+    await expect(page.locator(".v21-primary-grid article")).toHaveCount(4);
+    await expect(page.locator(".v21-support-grid article")).toHaveCount(2);
+    await expect(
+      page.getByRole("navigation", { name: "Campus topics" }).locator('a[aria-current="page"]'),
+    ).toHaveCount(1);
+  }
+
+  await page.goto("/campus/ai-digital-futures");
+  await expect(page.getByRole("heading", { name: "AI & Digital Futures" })).toBeVisible();
+  await page
+    .getByRole("link", {
+      name: "Ready to Build the Future? Your AI x Blockchain Journey Starts Here",
+    })
+    .click();
+  await expect(page).toHaveURL(/\/campus\/story\/ready-to-build-the-future/);
+  await page.getByRole("button", { name: "Back to Mosaic" }).click();
+  await expect(page).toHaveURL(/\/campus\/ai-digital-futures$/);
 });
 
 test("Reader, source, save, share, scroll restoration, persistence, and offline flow", async ({
@@ -126,6 +163,11 @@ test("Reader, source, save, share, scroll restoration, persistence, and offline 
 
   await page.goto(campusStoryUrl);
   await page.waitForLoadState("networkidle");
+  await expect
+    .poll(() => page.evaluate(() => Boolean(navigator.serviceWorker.controller)), {
+      timeout: 60_000,
+    })
+    .toBe(true);
   await context.setOffline(true);
   try {
     await page.reload();
@@ -204,6 +246,7 @@ const axeRoutes = [
   "/",
   rootStoryUrl,
   "/campus",
+  "/campus/ai-digital-futures",
   campusStoryUrl,
   legacyStoryUrl,
   "/topics",
@@ -309,6 +352,9 @@ for (const viewport of [
   test(`@visual responsive folio ${viewport.width}x${viewport.height}`, async ({ page }) => {
     await page.setViewportSize(viewport);
     await page.goto("/campus");
+    await expect(
+      page.getByRole("heading", { name: "APU Opportunities & Innovation" }),
+    ).toBeVisible();
     await settleLocalImages(page);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
       viewport.width,
@@ -325,6 +371,7 @@ for (const viewport of [
     });
 
     await page.goto(campusStoryUrl);
+    await expect(page.getByRole("heading", { name: campusStoryHeadline })).toBeVisible();
     await settleLocalImages(page);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
       viewport.width,

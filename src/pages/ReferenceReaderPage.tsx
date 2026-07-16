@@ -97,9 +97,11 @@ function ReferenceReaderHeader({
 export function ReferenceReaderPage({
   routeBase = "/reference/v2-1",
   repository = referenceRepository,
+  homePathOverride,
 }: {
   routeBase?: string;
   repository?: FolioRepository;
+  homePathOverride?: string;
 }) {
   const { slug = "" } = useParams();
   const maps = useMemo(() => createFolioMaps(repository), [repository]);
@@ -137,7 +139,7 @@ export function ReferenceReaderPage({
     return () => window.removeEventListener("scroll", updateProgress);
   }, []);
 
-  const homePath = routeBase || "/";
+  const homePath = homePathOverride ?? (routeBase || "/");
   const isProduction = routeBase === "" || routeBase === "/campus";
 
   if (!story) return <ReferenceReaderNotFound homePath={homePath} isProduction={isProduction} />;
