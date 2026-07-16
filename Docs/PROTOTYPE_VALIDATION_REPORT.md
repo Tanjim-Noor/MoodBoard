@@ -94,3 +94,22 @@ Published at `https://moodboard-editorial-folio.noor-tanjim2000.chatgpt.site` wi
 - Manifest and service-worker files return 200 with appropriate content types.
 - The production service worker reaches ready state and controls the page.
 - Reader source links retain HTTPS URLs, `_blank`, and `noopener noreferrer`.
+
+## V2.1 protected reference validation
+
+The `codex/v2-1-visual-parity` branch adds protected Mosaic and Reader routes without replacing the production experience.
+
+| Check | Reference result |
+| --- | --- |
+| Content validation | Pass: 36 production stories plus 6 reference stories and 7 local reference images |
+| Unit/component tests | Pass: 11/11 |
+| Playwright end-to-end | Pass: 28/28 after final 430px visual coverage |
+| Axe route scans | Pass on production routes plus both V2.1 reference routes |
+| Responsive reflow | Pass at 320, 360, 375, 390, 412, 430, and 768px widths |
+| Visual captures | Mosaic and Reader top/full-page evidence at 360, 390, and 430px widths |
+| TypeScript and ESLint | Pass |
+| Frozen snapshot | Verified byte-unchanged against the pre-implementation hash ledger |
+
+The final build precaches 89 same-origin entries totalling about 5.58 MiB. Client JavaScript is 501.48 kB raw / 148.29 kB gzip and CSS is 48.52 kB raw / 10.08 kB gzip. Vite reports the client chunk above its 500 kB advisory threshold; route-level splitting is a documented performance refinement, not a functional or accessibility blocker for the protected review build.
+
+Production promotion remains intentionally blocked. Manual physical-device screen-reader, native cross-browser 200% zoom, forced-colour, and install-prompt checks remain release gates. See the V2.1 parity reviews and migration notes in `Docs/`.

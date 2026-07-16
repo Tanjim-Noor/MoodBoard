@@ -5,6 +5,9 @@ import path from "node:path";
 const storySlug = "gpt-5-6-shifts-ai-toward-finished-work";
 const storyHeadline = "GPT-5.6 shifts the AI contest toward finished work";
 const storyUrl = `/story/${storySlug}`;
+const referenceStorySlug = "microsoft-small-model-agents-everyday-tasks";
+const referenceStoryHeadline = "Microsoft builds small AI agents for everyday computer tasks";
+const referenceStoryUrl = `/reference/v2-1/story/${referenceStorySlug}`;
 
 async function settleLocalImages(page: Page) {
   for (const image of await page.locator("img").all()) {
@@ -17,8 +20,33 @@ async function settleLocalImages(page: Page) {
 
 const cleanFullPageCapture = `
   .skip-link, .pwa-toast { display: none !important; }
-  .bottom-nav, .reader-header { position: static !important; }
+  .bottom-nav, .reader-header, .v21-bottom-nav, .v21-reader-header { position: static !important; }
 `;
+
+test("V2.1 protected Mosaic and Reader preserve finite navigation and saved state", async ({
+  page,
+}) => {
+  await page.goto("/reference/v2-1");
+  await expect(page.getByRole("heading", { name: "AI & The Future of Work" })).toBeVisible();
+  await expect(page.locator(".v21-primary-grid article")).toHaveCount(4);
+  await expect(page.locator(".v21-support-grid article")).toHaveCount(2);
+  await expect(page.getByRole("heading", { name: "End of today’s edition" })).toBeVisible();
+
+  const firstStory = page.getByRole("link", { name: referenceStoryHeadline });
+  await firstStory.scrollIntoViewIfNeeded();
+  await firstStory.click();
+  await expect(page).toHaveURL(new RegExp(`${referenceStorySlug}$`));
+  await expect(page.getByRole("heading", { name: referenceStoryHeadline })).toBeVisible();
+  await expect(page.locator(".v21-bottom-nav")).toHaveCount(0);
+  await expect(page.locator("blockquote")).toHaveCount(1);
+  await expect(page.getByText("Key fact", { exact: true })).toHaveCount(1);
+  await expect(page.getByRole("heading", { name: "Read the record yourself." })).toBeVisible();
+
+  await page.getByRole("button", { name: "Save story" }).click();
+  await page.getByRole("button", { name: "Back to V2.1 Mosaic" }).click();
+  await page.goto("/saved");
+  await expect(page.getByRole("heading", { name: referenceStoryHeadline })).toBeVisible();
+});
 
 test("Mosaic category and finite story structure", async ({ page }) => {
   await page.goto("/");
@@ -129,7 +157,85 @@ const axeRoutes = [
   "/about-sources",
   "/offline",
   "/not-a-real-route",
+  "/reference/v2-1",
+  referenceStoryUrl,
 ];
+
+for (const viewport of [
+  { width: 320, height: 568 },
+  { width: 360, height: 800 },
+  { width: 375, height: 812 },
+  { width: 390, height: 844 },
+  { width: 412, height: 915 },
+  { width: 430, height: 932 },
+  { width: 768, height: 1024 },
+]) {
+  test(`V2.1 responsive reflow ${viewport.width}x${viewport.height}`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    await page.goto("/reference/v2-1");
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+      viewport.width,
+    );
+    await page.goto(referenceStoryUrl);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+      viewport.width,
+    );
+  });
+}
+
+for (const viewport of [
+  { width: 360, height: 800 },
+  { width: 390, height: 844 },
+  { width: 430, height: 932 },
+]) {
+  test(`@visual V2.1 reference ${viewport.width}x${viewport.height}`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    await page.goto("/reference/v2-1");
+    await settleLocalImages(page);
+    await page.screenshot({
+      fullPage: false,
+      path: path.join(
+        "artifacts",
+        "v2-1-parity",
+        "final",
+        `mosaic-top-${viewport.width}x${viewport.height}.png`,
+      ),
+      style: ".skip-link, .pwa-toast { display: none !important; }",
+    });
+    await page.screenshot({
+      fullPage: true,
+      path: path.join(
+        "artifacts",
+        "v2-1-parity",
+        "final",
+        `mosaic-full-${viewport.width}x${viewport.height}.png`,
+      ),
+      style: cleanFullPageCapture,
+    });
+    await page.goto(referenceStoryUrl);
+    await settleLocalImages(page);
+    await page.screenshot({
+      fullPage: false,
+      path: path.join(
+        "artifacts",
+        "v2-1-parity",
+        "final",
+        `reader-top-${viewport.width}x${viewport.height}.png`,
+      ),
+      style: ".skip-link, .pwa-toast { display: none !important; }",
+    });
+    await page.screenshot({
+      fullPage: true,
+      path: path.join(
+        "artifacts",
+        "v2-1-parity",
+        "final",
+        `reader-full-${viewport.width}x${viewport.height}.png`,
+      ),
+      style: cleanFullPageCapture,
+    });
+  });
+}
 
 for (const route of axeRoutes) {
   test(`@a11y axe has no violations on ${route}`, async ({ page }) => {

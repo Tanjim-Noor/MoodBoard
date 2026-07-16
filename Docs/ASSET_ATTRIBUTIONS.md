@@ -8,4 +8,3 @@
 - Technology, Work, Explainer, and Culture plates: original MoodBoard assets created for this repository with OpenAI image generation. Project-owned; reuse requires project-owner permission.
 
 Complete per-file metadata is maintained in `content/reference-v2-1/images.json`. Responsive derivatives are mechanical crops/encodes of these local sources.
-

@@ -22,4 +22,3 @@ Verified: 2026-07-16. Production files are local; the application never hotlinks
 - CC BY and CC BY-SA attribution remains visible in the Reader caption or the attribution documentation.
 - The public-domain World image is explicitly historical and is not presented as a current photograph.
 - Inspiration screenshots are not shipped.
-
