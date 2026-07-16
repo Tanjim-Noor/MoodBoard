@@ -286,6 +286,38 @@
   font-weight: 750;
 }
 
+.offline-options {
+  display: grid;
+  gap: 0;
+}
+
+.offline-options a {
+  display: grid;
+  padding-block: var(--space-5);
+  grid-template-columns: 2rem 1fr;
+  gap: 1rem;
+  border-bottom: 1px solid var(--ink);
+  text-decoration: none;
+}
+
+.offline-options a:hover strong {
+  color: var(--cobalt);
+}
+
+.offline-options span {
+  display: grid;
+  gap: 0.3rem;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+
+.offline-options strong {
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+
 @media (min-width: 48rem) {
   .topic-index,
   .saved-grid,

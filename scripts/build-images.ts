@@ -49,6 +49,27 @@ await writeFile(
   "utf8",
 );
 
+const iconSource = path.join(root, "assets/source/ai-everyday.svg");
+const iconDir = path.join(root, "public/icons");
+await mkdir(iconDir, { recursive: true });
+await sharp(iconSource)
+  .resize(192, 192, { fit: "cover" })
+  .png()
+  .toFile(path.join(iconDir, "icon-192.png"));
+await sharp(iconSource)
+  .resize(512, 512, { fit: "cover" })
+  .png()
+  .toFile(path.join(iconDir, "icon-512.png"));
+await sharp(iconSource)
+  .resize(180, 180, { fit: "cover" })
+  .png()
+  .toFile(path.join(iconDir, "icon-180.png"));
+await sharp(iconSource)
+  .resize(410, 410, { fit: "cover" })
+  .extend({ top: 51, right: 51, bottom: 51, left: 51, background: "#0b43d8" })
+  .png()
+  .toFile(path.join(iconDir, "icon-maskable-512.png"));
+
 console.log(
-  `Generated ${manifest.assets.length * 4} responsive derivatives from ${manifest.assets.length} original SVG plates.`,
+  `Generated ${manifest.assets.length * 4} responsive derivatives and 4 app icons from ${manifest.assets.length} original SVG plates.`,
 );
