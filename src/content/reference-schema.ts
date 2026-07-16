@@ -7,6 +7,7 @@ export const mosaicVariantSchema = z.enum([
   "education",
   "explainer",
   "world-support",
+  "opportunity-support",
   "culture-support",
 ]);
 
@@ -29,6 +30,7 @@ const presentationFields = {
   storyCardAssetId: z.string().min(1),
   readerAssetId: z.string().min(1).optional(),
   accent: z.string().min(1).optional(),
+  statusLabel: z.string().min(1).optional(),
   imageTreatment: imageTreatmentSchema,
 };
 
@@ -38,6 +40,7 @@ export const storyPresentationSchema = z.discriminatedUnion("mosaicVariant", [
   z.object({ mosaicVariant: z.literal("education"), ...presentationFields }),
   z.object({ mosaicVariant: z.literal("explainer"), ...presentationFields }),
   z.object({ mosaicVariant: z.literal("world-support"), ...presentationFields }),
+  z.object({ mosaicVariant: z.literal("opportunity-support"), ...presentationFields }),
   z.object({ mosaicVariant: z.literal("culture-support"), ...presentationFields }),
 ]);
 
@@ -53,28 +56,63 @@ const disagreementPositionSchema = z.object({
   sourceId: z.string().min(1),
 });
 
-export const referenceEditionSchema = z.object({
-  id: z.string().min(1),
-  editionNumber: z.number().int().positive(),
-  section: z.string().min(1),
-  date: z.string().date(),
-  updatedAt: z.string().datetime({ offset: true }),
-  featuredTopicId: z.string().min(1),
-  title: z.string().min(1),
-  framingHeadline: z.string().min(1),
-  primaryStoryIds: z.array(z.string().min(1)).length(4),
-  supportingStoryIds: z.array(z.string().min(1)).length(2),
-  disagreement: z.object({
+const interludeSchema = z.discriminatedUnion("type", [
+  z.object({
+    type: z.literal("disagreement"),
     label: z.string().min(1),
     positions: z.array(disagreementPositionSchema).length(2),
   }),
-  colophon: z.object({
-    heading: z.string().min(1),
-    storyCount: z.number().int().positive(),
-    updateLabel: z.string().min(1),
-    refreshNote: z.string().min(1),
+  z.object({
+    type: z.literal("key-context"),
+    label: z.string().min(1),
+    points: z
+      .array(
+        z.object({
+          statement: z.string().min(1),
+          context: z.string().min(1),
+          sourceId: z.string().min(1),
+        }),
+      )
+      .min(2),
   }),
-});
+]);
+
+export const referenceEditionSchema = z
+  .object({
+    id: z.string().min(1),
+    editionNumber: z.number().int().positive(),
+    section: z.string().min(1),
+    date: z.string().date(),
+    updatedAt: z.string().datetime({ offset: true }),
+    featuredTopicId: z.string().min(1),
+    title: z.string().min(1),
+    framingHeadline: z.string().min(1),
+    primaryStoryIds: z.array(z.string().min(1)).length(4),
+    supportingStoryIds: z.array(z.string().min(1)).length(2),
+    interlude: interludeSchema.optional(),
+    disagreement: z
+      .object({
+        label: z.string().min(1),
+        positions: z.array(disagreementPositionSchema).length(2),
+      })
+      .optional(),
+    colophon: z.object({
+      heading: z.string().min(1),
+      storyCount: z.number().int().positive(),
+      updateLabel: z.string().min(1),
+      refreshNote: z.string().min(1),
+    }),
+  })
+  .transform((edition) => ({
+    ...edition,
+    interlude:
+      edition.interlude ??
+      (edition.disagreement
+        ? { type: "disagreement" as const, ...edition.disagreement }
+        : (() => {
+            throw new Error("Edition requires an interlude or legacy disagreement block.");
+          })()),
+  }));
 
 const derivativesSchema = z.object({
   webp640: z.string().min(1),

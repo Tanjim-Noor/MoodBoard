@@ -1,11 +1,11 @@
 import { z } from "zod";
 import assetManifestJson from "../../assets/manifest.json";
 import currentJson from "../../content/current.json";
-import correctionsJson from "../../content/snapshots/2026-07-16-v2-1/corrections.json";
-import editionsJson from "../../content/snapshots/2026-07-16-v2-1/editions.json";
-import sourcesJson from "../../content/snapshots/2026-07-16-v2-1/sources.json";
-import storiesJson from "../../content/snapshots/2026-07-16-v2-1/stories.json";
-import topicsJson from "../../content/snapshots/2026-07-16-v2-1/topics.json";
+import correctionsJson from "../../content/snapshots/2026-07-16-university-v2-2/corrections.json";
+import editionsJson from "../../content/snapshots/2026-07-16-university-v2-2/editions.json";
+import sourcesJson from "../../content/snapshots/2026-07-16-university-v2-2/sources.json";
+import storiesJson from "../../content/snapshots/2026-07-16-university-v2-2/stories.json";
+import topicsJson from "../../content/snapshots/2026-07-16-university-v2-2/topics.json";
 import {
   correctionSchema,
   currentSnapshotSchema,

@@ -2,7 +2,8 @@ import { lazy, Suspense } from "react";
 import { Route, Routes, useParams } from "react-router-dom";
 import { NetworkStatus, PwaStatus } from "./components/PwaStatus";
 import { PreferencesEffect } from "./components/PreferencesEffect";
-import { referenceStoryBySlug } from "./content/reference-data";
+import { referenceRepository, referenceStoryBySlug } from "./content/reference-data";
+import { universityRepository, universityStoryBySlug } from "./content/university-data";
 import { ReferenceMosaicPage } from "./pages/ReferenceMosaicPage";
 import { ReferenceReaderPage } from "./pages/ReferenceReaderPage";
 
@@ -40,8 +41,10 @@ function RouteFallback() {
 
 function ProductionStoryPage() {
   const { slug = "" } = useParams();
-  return referenceStoryBySlug.has(slug) ? (
-    <ReferenceReaderPage routeBase="" />
+  return universityStoryBySlug.has(slug) ? (
+    <ReferenceReaderPage routeBase="" repository={universityRepository} />
+  ) : referenceStoryBySlug.has(slug) ? (
+    <ReferenceReaderPage routeBase="" repository={referenceRepository} />
   ) : (
     <LegacyReaderPage />
   );
@@ -55,7 +58,10 @@ export function App() {
       <PwaStatus />
       <Suspense fallback={<RouteFallback />}>
         <Routes>
-          <Route path="/" element={<ReferenceMosaicPage routeBase="" />} />
+          <Route
+            path="/"
+            element={<ReferenceMosaicPage routeBase="" repository={universityRepository} />}
+          />
           <Route path="/story/:slug" element={<ProductionStoryPage />} />
           <Route path="/reference/v2-1" element={<ReferenceMosaicPage />} />
           <Route path="/reference/v2-1/story/:slug" element={<ReferenceReaderPage />} />

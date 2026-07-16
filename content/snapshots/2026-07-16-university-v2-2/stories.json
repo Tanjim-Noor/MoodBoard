@@ -1,0 +1,2579 @@
+[
+  {
+    "id": "story-gpt56",
+    "slug": "gpt-5-6-shifts-ai-toward-finished-work",
+    "status": "published",
+    "contentType": "deep-dive",
+    "category": "Technology & AI",
+    "topicIds": [
+      "topic-ai-everyday"
+    ],
+    "headline": "GPT-5.6 shifts the AI contest toward finished work",
+    "standfirst": "OpenAI's July release makes a broader claim than another model upgrade: useful AI should carry complex work further with less supervision.",
+    "scanSummary": "The release centres practical completion, but real-world value still depends on evaluation, cost, and responsible use.",
+    "body": [
+      {
+        "id": "gpt56-1",
+        "type": "paragraph",
+        "text": "OpenAI introduced GPT-5.6 on 9 July as its newest general-purpose model release. The product framing puts emphasis on completing complex work, not merely producing a stronger first answer."
+      },
+      {
+        "id": "gpt56-2",
+        "type": "subheading",
+        "text": "Why the framing matters"
+      },
+      {
+        "id": "gpt56-3",
+        "type": "paragraph",
+        "text": "For students and knowledge workers, the useful comparison is no longer just benchmark performance. It is whether a system can keep context, use tools, recover from mistakes, and deliver something that still holds up when checked."
+      },
+      {
+        "id": "gpt56-4",
+        "type": "paragraph",
+        "text": "That does not remove the need for human judgement. Vendor claims describe intended capability; teams still need their own tests for accuracy, privacy, accessibility, cost, and failure modes before relying on the model in consequential work."
+      },
+      {
+        "id": "gpt56-5",
+        "type": "subheading",
+        "text": "The wider signal"
+      },
+      {
+        "id": "gpt56-6",
+        "type": "paragraph",
+        "text": "The launch sits beside a wider shift toward AI embedded in work surfaces and specialised infrastructure. The competitive question is becoming how reliably models turn intent into completed, reviewable outcomes."
+      }
+    ],
+    "keyFact": {
+      "text": "OpenAI announced GPT-5.6 on 9 July 2026 as a general-purpose model release.",
+      "sourceIds": [
+        "src-openai-gpt56"
+      ]
+    },
+    "whatsNext": [
+      "Independent evaluations and workplace trials will show where the model's reliability gains are material."
+    ],
+    "uncertainties": [
+      "This snapshot records the vendor's launch claims; it does not independently benchmark the model."
+    ],
+    "publishedAt": "2026-07-09T00:00:00Z",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "You follow practical AI and the future of knowledge work."
+    ],
+    "sourceIds": [
+      "src-openai-gpt56"
+    ],
+    "readerReady": true
+  },
+  {
+    "id": "story-inference-chip",
+    "slug": "openai-broadcom-chip-brings-inference-closer-to-the-metal",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Technology & AI",
+    "topicIds": [
+      "topic-ai-everyday"
+    ],
+    "headline": "OpenAI's Broadcom chip brings inference closer to the metal",
+    "standfirst": "A purpose-built inference chip signals that the next AI advantage may come as much from infrastructure efficiency as from model design.",
+    "scanSummary": "The Jalapeno announcement links model growth to custom hardware, supply, and operating cost.",
+    "body": [
+      {
+        "id": "chip-1",
+        "type": "paragraph",
+        "text": "OpenAI and Broadcom announced a purpose-built inference chip called Jalapeno. The move reflects a broader push to optimise the hardware used when trained models answer users at scale."
+      },
+      {
+        "id": "chip-2",
+        "type": "paragraph",
+        "text": "Custom silicon can improve control over performance and energy use, but the announcement alone does not establish the chip's real-world economics. Deployment scale, software support, and manufacturing capacity will decide its impact."
+      }
+    ],
+    "whatsNext": [
+      "Watch for deployment milestones and independently comparable performance data."
+    ],
+    "uncertainties": [
+      "Public launch material does not yet provide a neutral total-cost comparison."
+    ],
+    "publishedAt": "2026-06-24T00:00:00Z",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow the infrastructure behind everyday AI products."
+    ],
+    "sourceIds": [
+      "src-openai-chip"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-facebook-ai",
+    "slug": "facebook-ai-tools-move-from-posts-to-plans",
+    "status": "published",
+    "contentType": "quick-update",
+    "category": "Technology & AI",
+    "topicIds": [
+      "topic-ai-everyday"
+    ],
+    "headline": "Facebook's AI tools move from making posts to making plans",
+    "standfirst": "Meta is positioning AI inside familiar social routines, where usefulness and manipulation risk can sit unusually close together.",
+    "scanSummary": "New tools promise more assistance inside Facebook while raising familiar questions about consent, context, and control.",
+    "body": [
+      {
+        "id": "fbai-1",
+        "type": "paragraph",
+        "text": "Meta's June update described new AI tools intended to help people create and organise activity on Facebook. The product direction treats the social network as a place where an assistant can turn conversation into action."
+      },
+      {
+        "id": "fbai-2",
+        "type": "paragraph",
+        "text": "The useful test will be whether people can understand when AI is acting, what information it uses, and how to reverse a poor suggestion without losing control of the original social context."
+      }
+    ],
+    "whatsNext": [
+      "Look for rollout details, labelling, and user controls as the features reach more accounts."
+    ],
+    "uncertainties": [
+      "Feature availability and behaviour may vary by country and account."
+    ],
+    "publishedAt": "2026-06-15T00:00:00Z",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow how AI changes ordinary digital products."
+    ],
+    "sourceIds": [
+      "src-meta-facebook-ai"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-google-ai",
+    "slug": "google-june-ai-recap-shows-the-assistant-everywhere-strategy",
+    "status": "published",
+    "contentType": "trend-analysis",
+    "category": "Technology & AI",
+    "topicIds": [
+      "topic-ai-everyday"
+    ],
+    "headline": "Google's June recap shows the assistant-everywhere strategy",
+    "standfirst": "A month of distributed product updates shows how AI is becoming a layer across search, creation, devices, and work.",
+    "scanSummary": "The strategic story is distribution: many small integrations can matter more than one dramatic demo.",
+    "body": [
+      {
+        "id": "google-1",
+        "type": "paragraph",
+        "text": "Google's June roundup gathers AI updates across its product portfolio. Read together, the releases show a strategy built on repeated integration rather than a single destination app."
+      },
+      {
+        "id": "google-2",
+        "type": "paragraph",
+        "text": "That distribution can make assistance feel ordinary, but it also makes evaluation harder. Users need to notice when an AI layer changes a search result, a creative choice, or a workplace decision."
+      }
+    ],
+    "whatsNext": [
+      "Product-level controls and clear provenance will become more important as the AI layer spreads."
+    ],
+    "uncertainties": [
+      "A vendor roundup describes availability, not independent quality or adoption."
+    ],
+    "publishedAt": "2026-07-01T00:00:00Z",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow product ecosystems and human-computer interaction."
+    ],
+    "sourceIds": [
+      "src-google-ai-june"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-oecd-jobs",
+    "slug": "oecd-employment-outlook-finds-an-uneven-labour-transition",
+    "status": "published",
+    "contentType": "deep-dive",
+    "category": "Work & Careers",
+    "topicIds": [
+      "topic-career-signals"
+    ],
+    "headline": "The OECD sees an uneven labour transition, not one future of work",
+    "standfirst": "The 2026 employment outlook treats technology, ageing, and skills as connected pressures that will land differently across workers and countries.",
+    "scanSummary": "The headline is uneven adjustment: skills, institutions, and worker bargaining power shape who benefits from change.",
+    "body": [
+      {
+        "id": "oecd-1",
+        "type": "paragraph",
+        "text": "The OECD's 2026 Employment Outlook examines labour markets facing technological change alongside demographic and economic pressure. Its value is the comparative frame: there is no single automation story shared by every job or country."
+      },
+      {
+        "id": "oecd-2",
+        "type": "subheading",
+        "text": "A transition shaped by institutions"
+      },
+      {
+        "id": "oecd-3",
+        "type": "paragraph",
+        "text": "Whether a new tool improves a job or fragments it depends on training access, job design, worker voice, and the pace at which organisations adapt. Exposure to change is not the same as inevitable displacement."
+      },
+      {
+        "id": "oecd-4",
+        "type": "paragraph",
+        "text": "For an individual, that argues for building transferable skills without chasing every short-lived tool. For institutions, it argues for measuring job quality and access, not only aggregate productivity."
+      },
+      {
+        "id": "oecd-5",
+        "type": "subheading",
+        "text": "What to watch"
+      },
+      {
+        "id": "oecd-6",
+        "type": "paragraph",
+        "text": "The next useful evidence will come from sector-level adoption, wage movement, training outcomes, and whether productivity gains are shared. National averages can hide the groups absorbing the steepest adjustment costs."
+      }
+    ],
+    "keyFact": {
+      "text": "The OECD's annual outlook compares employment conditions and policy responses across member economies.",
+      "sourceIds": [
+        "src-oecd-employment"
+      ]
+    },
+    "whatsNext": [
+      "Track sector-level job quality, training participation, and wage outcomes rather than relying on aggregate AI forecasts."
+    ],
+    "uncertainties": [
+      "Country outcomes depend on policy and adoption choices that are still changing."
+    ],
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "You follow career planning, skills, and the practical future of work."
+    ],
+    "sourceIds": [
+      "src-oecd-employment"
+    ],
+    "readerReady": true
+  },
+  {
+    "id": "story-us-jobs",
+    "slug": "june-jobs-report-adds-a-cooler-signal",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Work & Careers",
+    "topicIds": [
+      "topic-career-signals"
+    ],
+    "headline": "The June jobs report adds a cooler signal to the labour picture",
+    "standfirst": "One monthly release cannot define the market, but it gives jobseekers a grounded counterweight to broad claims about work and AI.",
+    "scanSummary": "Official labour data is most useful as a trend line, not a verdict from one month.",
+    "body": [
+      {
+        "id": "jobs-1",
+        "type": "paragraph",
+        "text": "The U.S. Bureau of Labor Statistics released its June employment report on 2 July. The document provides the standard monthly view of payrolls, unemployment, hours, and earnings."
+      },
+      {
+        "id": "jobs-2",
+        "type": "paragraph",
+        "text": "For readers, the careful approach is to compare revisions and several months of movement. Hiring conditions can cool unevenly by industry even when a national headline looks stable."
+      }
+    ],
+    "whatsNext": [
+      "Compare the next revisions and sector details before treating June as a lasting turn."
+    ],
+    "uncertainties": [
+      "Monthly labour estimates are revised and can be volatile."
+    ],
+    "publishedAt": "2026-07-02T00:00:00-04:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow grounded indicators behind career headlines."
+    ],
+    "sourceIds": [
+      "src-bls-jobs"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-legal-ai",
+    "slug": "government-lawyers-adopt-ai-faster-than-governance",
+    "status": "published",
+    "contentType": "comparison",
+    "category": "Work & Careers",
+    "topicIds": [
+      "topic-career-signals"
+    ],
+    "headline": "Government lawyers are adopting AI faster than governance",
+    "standfirst": "A survey of 200 government legal professionals shows rising AI use alongside persistent staffing pressure and incomplete policy coverage.",
+    "scanSummary": "AI is becoming a capacity tool in public legal work, but one in five surveyed organisations still lacked an AI policy.",
+    "body": [
+      {
+        "id": "legal-1",
+        "type": "paragraph",
+        "text": "The Thomson Reuters Institute reports that more than one-quarter of surveyed government legal departments now use AI tools, up from 5% in the prior year's survey. Workload and staffing pressure are central reasons."
+      },
+      {
+        "id": "legal-2",
+        "type": "paragraph",
+        "text": "The governance gap matters: the report says one in five surveyed agencies had no AI-use policy. Adoption without clear data, review, and accountability rules can turn a capacity fix into a new source of risk."
+      }
+    ],
+    "keyFact": {
+      "text": "The report surveyed 200 government legal department professionals.",
+      "sourceIds": [
+        "src-tr-legal-ai"
+      ]
+    },
+    "whatsNext": [
+      "Agencies need role-specific policies, training, and audit trails before scaling use."
+    ],
+    "uncertainties": [
+      "The survey describes its respondent group and should not be treated as a census of all agencies."
+    ],
+    "publishedAt": "2026-07-15T00:00:00Z",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "You follow the gap between AI adoption and responsible practice."
+    ],
+    "sourceIds": [
+      "src-tr-legal-ai"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-workforce-academy",
+    "slug": "meta-connects-ai-infrastructure-to-skilled-trades",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Work & Careers",
+    "topicIds": [
+      "topic-career-signals"
+    ],
+    "headline": "Meta connects the AI build-out to skilled-trade careers",
+    "standfirst": "America's Workforce Academy frames data-centre growth as a demand story for electricians, fibre technicians, and other trades.",
+    "scanSummary": "The programme pairs cost-free training with credentials and a job guarantee for graduates in its pilot.",
+    "body": [
+      {
+        "id": "awa-1",
+        "type": "paragraph",
+        "text": "Meta announced an initial $115 million first-year investment in America's Workforce Academy. The pilot is planned for Louisiana, Ohio, Indiana, and Texas, with training tied to skilled trades needed for infrastructure."
+      },
+      {
+        "id": "awa-2",
+        "type": "paragraph",
+        "text": "The programme is a reminder that AI's labour footprint is not limited to model developers. It also includes construction, electrical work, cooling, networking, maintenance, and the communities hosting new facilities."
+      }
+    ],
+    "whatsNext": [
+      "Completion, placement, retention, and worker-pay data will show whether the model travels beyond the pilot."
+    ],
+    "uncertainties": [
+      "The job guarantee and programme outcomes are launch commitments that still require delivery evidence."
+    ],
+    "publishedAt": "2026-06-08T00:00:00Z",
+    "updatedAt": "2026-06-10T00:00:00Z",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow practical routes into the infrastructure economy."
+    ],
+    "sourceIds": [
+      "src-meta-workforce"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-australia-students",
+    "slug": "australias-student-data-tests-the-new-mobility-settings",
+    "status": "updated",
+    "contentType": "deep-dive",
+    "category": "Education",
+    "topicIds": [
+      "topic-learning-systems"
+    ],
+    "headline": "Australia's student data tests the new mobility settings",
+    "standfirst": "The latest official monthly summary gives international students a clearer view of enrolment movement than the surrounding political argument alone.",
+    "scanSummary": "Official data shows where international education is moving, but enrolments, commencements, and visa decisions answer different questions.",
+    "body": [
+      {
+        "id": "aus-1",
+        "type": "paragraph",
+        "text": "Australia's Department of Education updated its international student monthly summary on 3 July. The dataset tracks enrolments and commencements across sectors and nationalities."
+      },
+      {
+        "id": "aus-2",
+        "type": "subheading",
+        "text": "Read the measure before the headline"
+      },
+      {
+        "id": "aus-3",
+        "type": "paragraph",
+        "text": "An enrolment count is not the same as a new student arrival, and a commencement is not the same as a visa grant. Comparing like with like matters when policy changes are moving through the system at different speeds."
+      },
+      {
+        "id": "aus-4",
+        "type": "paragraph",
+        "text": "For prospective students, national totals are only a first layer. Course demand, provider capacity, housing, work rights, and post-study pathways can diverge sharply from the aggregate trend."
+      },
+      {
+        "id": "aus-5",
+        "type": "subheading",
+        "text": "A policy feedback loop"
+      },
+      {
+        "id": "aus-6",
+        "type": "paragraph",
+        "text": "Monthly data will be watched as evidence of whether new settings reduce pressure without weakening quality or access. The result will matter across the Asia-Pacific education market."
+      }
+    ],
+    "whatsNext": [
+      "Compare later monthly summaries and provider-level context as the policy effects mature."
+    ],
+    "uncertainties": [
+      "Monthly administrative data can be revised and does not by itself explain why a student did or did not enrol."
+    ],
+    "publishedAt": "2026-07-03T00:00:00+10:00",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "You follow international study pathways and regional education policy."
+    ],
+    "sourceIds": [
+      "src-australia-students"
+    ],
+    "readerReady": true
+  },
+  {
+    "id": "story-student-tech",
+    "slug": "students-want-technology-that-reduces-friction",
+    "status": "published",
+    "contentType": "trend-analysis",
+    "category": "Education",
+    "topicIds": [
+      "topic-learning-systems"
+    ],
+    "headline": "Students want technology that reduces friction, not more portals",
+    "standfirst": "EDUCAUSE's 2026 student report is a useful reminder that digital maturity is experienced through access, clarity, and support.",
+    "scanSummary": "The student experience depends less on novelty than on whether systems work together and remain accessible.",
+    "body": [
+      {
+        "id": "edtech-1",
+        "type": "paragraph",
+        "text": "EDUCAUSE's 2026 report examines how students experience technology in higher education. The practical theme is that digital tools become educational infrastructure when they reduce friction rather than add another place to manage."
+      },
+      {
+        "id": "edtech-2",
+        "type": "paragraph",
+        "text": "Institutions should read technology satisfaction alongside accessibility, device and connectivity constraints, support quality, privacy, and the extra cognitive load created by fragmented systems."
+      }
+    ],
+    "whatsNext": [
+      "Universities can map the full student journey and remove duplicated steps before adding new AI features."
+    ],
+    "uncertainties": [
+      "Survey findings reflect the report's sample and institutional context."
+    ],
+    "publishedAt": "2026-06-30T00:00:00Z",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow better digital learning experiences."
+    ],
+    "sourceIds": [
+      "src-educause-students"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-malaysia-blueprint",
+    "slug": "malaysias-higher-education-blueprint-sets-a-ten-year-test",
+    "status": "published",
+    "contentType": "deep-dive",
+    "category": "Malaysia & Southeast Asia",
+    "topicIds": [
+      "topic-learning-systems"
+    ],
+    "headline": "Malaysia's higher-education blueprint sets a ten-year test",
+    "standfirst": "The 2026–2035 plan links talent, research, digital change, and international standing; delivery will depend on measurable institutional follow-through.",
+    "scanSummary": "The blueprint supplies national direction, while outcomes will depend on funding, governance, and student-level evidence.",
+    "body": [
+      {
+        "id": "myhe-1",
+        "type": "paragraph",
+        "text": "Malaysia's Higher Education Blueprint 2026–2035 establishes a decade-long policy frame for the sector. It places universities inside a wider national agenda for talent, innovation, and social development."
+      },
+      {
+        "id": "myhe-2",
+        "type": "subheading",
+        "text": "Strategy becomes real at the student level"
+      },
+      {
+        "id": "myhe-3",
+        "type": "paragraph",
+        "text": "For learners, the meaningful questions are concrete: whether curricula adapt, credentials remain legible to employers, support reaches diverse students, and international ambition improves rather than distracts from teaching quality."
+      },
+      {
+        "id": "myhe-4",
+        "type": "paragraph",
+        "text": "For institutions, the tension is between coordinated national direction and room for local experimentation. Clear outcome measures can keep the plan from becoming a collection of disconnected initiatives."
+      },
+      {
+        "id": "myhe-5",
+        "type": "subheading",
+        "text": "A delivery story"
+      },
+      {
+        "id": "myhe-6",
+        "type": "paragraph",
+        "text": "The blueprint is a starting point, not evidence of completed change. Annual implementation data, transparent baselines, and student experience will determine whether the strategy compounds over ten years."
+      }
+    ],
+    "whatsNext": [
+      "Watch for implementation milestones, funding decisions, and public indicators tied to the blueprint."
+    ],
+    "uncertainties": [
+      "Long-term outcomes depend on future budgets and institutional implementation not fixed by the strategy document."
+    ],
+    "publishedAt": "2026-01-01T00:00:00+08:00",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "This directly affects Malaysia's student and innovation ecosystem."
+    ],
+    "sourceIds": [
+      "src-malaysia-he-blueprint"
+    ],
+    "readerReady": true
+  },
+  {
+    "id": "story-uk-student-loans",
+    "slug": "uk-universities-press-for-clearer-student-finance",
+    "status": "published",
+    "contentType": "conversation-topic",
+    "category": "Education",
+    "topicIds": [
+      "topic-learning-systems"
+    ],
+    "headline": "UK universities press for clearer and fairer student finance",
+    "standfirst": "Universities UK backs a more balanced split between graduates and the state while warning that teaching resources have eroded.",
+    "scanSummary": "The sector response ties repayment transparency to the less visible question of what universities receive to teach each student.",
+    "body": [
+      {
+        "id": "uuk-1",
+        "type": "paragraph",
+        "text": "Universities UK responded to a parliamentary report on student loans by supporting a fairer sharing of higher-education costs between graduates and the state."
+      },
+      {
+        "id": "uuk-2",
+        "type": "paragraph",
+        "text": "Its statement also argued for clear repayment guidance and warned about the real-terms erosion of teaching grants. The position is sector advocacy, so it should be read alongside government and student perspectives."
+      }
+    ],
+    "whatsNext": [
+      "Policy detail on fees, grants, and repayment communication will determine the practical effect for students."
+    ],
+    "uncertainties": [
+      "This source represents the university sector's stated position, not a neutral settlement of the funding debate."
+    ],
+    "publishedAt": "2026-07-07T00:00:00+01:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow the cost and fairness of higher education."
+    ],
+    "sourceIds": [
+      "src-uuk-loans"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-women-aid",
+    "slug": "funding-cuts-hit-women-led-humanitarian-work-first",
+    "status": "developing",
+    "contentType": "deep-dive",
+    "category": "World",
+    "topicIds": [
+      "topic-world-fractures"
+    ],
+    "headline": "Funding cuts are hitting women-led humanitarian work first",
+    "standfirst": "Reporting on shrinking aid budgets shows how a headline funding decision travels into protection, local knowledge, and services for women and girls.",
+    "scanSummary": "When local women's organisations lose flexible funding, humanitarian systems also lose trusted access and early warning capacity.",
+    "body": [
+      {
+        "id": "women-1",
+        "type": "paragraph",
+        "text": "Associated Press reporting describes how cuts to humanitarian funding are disrupting organisations that support women and girls in crisis settings. These groups often operate close to communities and provide services that larger systems struggle to reach."
+      },
+      {
+        "id": "women-2",
+        "type": "subheading",
+        "text": "The hidden infrastructure of response"
+      },
+      {
+        "id": "women-3",
+        "type": "paragraph",
+        "text": "A local organisation may combine protection, health referrals, safe spaces, documentation, and trusted communication. Removing one grant can therefore weaken several layers of response at once."
+      },
+      {
+        "id": "women-4",
+        "type": "paragraph",
+        "text": "The impact is also hard to measure quickly. Programmes may close before formal data captures the people who stop seeking help, the cases no longer documented, or the early warnings no longer shared."
+      },
+      {
+        "id": "women-5",
+        "type": "subheading",
+        "text": "A budget choice with distributional effects"
+      },
+      {
+        "id": "women-6",
+        "type": "paragraph",
+        "text": "Aid reductions do not fall evenly. Funding rules, contract size, and administrative burden can push risk toward smaller local groups even when those groups hold the strongest relationships with affected communities."
+      }
+    ],
+    "whatsNext": [
+      "Track which services close, whether donors protect local partners, and how replacement funding is allocated."
+    ],
+    "uncertainties": [
+      "Needs and funding decisions are changing rapidly across different crises."
+    ],
+    "publishedAt": "2026-07-10T00:00:00Z",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "You follow how international policy choices affect people on the ground."
+    ],
+    "sourceIds": [
+      "src-ap-women-aid"
+    ],
+    "sensitiveContent": {
+      "hasWarning": true,
+      "warningText": "Discusses humanitarian crises and gender-based protection needs."
+    },
+    "readerReady": true
+  },
+  {
+    "id": "story-gaza-aid",
+    "slug": "gaza-aid-restrictions-deepen-civilian-risk",
+    "status": "developing",
+    "contentType": "developing-story",
+    "category": "World",
+    "topicIds": [
+      "topic-world-fractures"
+    ],
+    "headline": "Gaza aid restrictions deepen the risk to civilians",
+    "standfirst": "A UN update connects constrained access with preventable harm, while conditions and verified totals continue to change.",
+    "scanSummary": "The durable point is operational: humanitarian aid cannot substitute for access when supplies and movement remain restricted.",
+    "body": [
+      {
+        "id": "gaza-1",
+        "type": "paragraph",
+        "text": "The United Nations in Palestine reported that restrictions on aid access were contributing to severe civilian harm in Gaza, including risks to infants and families."
+      },
+      {
+        "id": "gaza-2",
+        "type": "paragraph",
+        "text": "This is a developing conflict story. MoodBoard preserves the dated UN account and avoids presenting rapidly changing casualty or access figures as fixed beyond that source window."
+      }
+    ],
+    "whatsNext": [
+      "Watch verified access changes, delivery volumes, and independent humanitarian reporting."
+    ],
+    "uncertainties": [
+      "Conditions, access routes, and casualty information change rapidly and can be difficult to verify in real time."
+    ],
+    "publishedAt": "2026-07-07T00:00:00Z",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow humanitarian access and civilian protection."
+    ],
+    "sourceIds": [
+      "src-un-gaza"
+    ],
+    "sensitiveContent": {
+      "hasWarning": true,
+      "warningText": "Discusses conflict, infant deaths, and civilian harm."
+    },
+    "readerReady": false
+  },
+  {
+    "id": "story-yemen",
+    "slug": "yemen-diplomacy-depends-on-local-de-escalation",
+    "status": "developing",
+    "contentType": "context",
+    "category": "World",
+    "topicIds": [
+      "topic-world-fractures"
+    ],
+    "headline": "Yemen diplomacy still depends on local de-escalation",
+    "standfirst": "A UN briefing shows why diplomatic movement is fragile when humanitarian access and local security remain unsettled.",
+    "scanSummary": "High-level talks matter, but local incidents and access conditions decide whether de-escalation holds.",
+    "body": [
+      {
+        "id": "yemen-1",
+        "type": "paragraph",
+        "text": "A United Nations briefing on 7 July included updates on ongoing diplomatic and humanitarian work around Yemen. The account places de-escalation inside a wider operational picture rather than treating it as a single negotiation."
+      },
+      {
+        "id": "yemen-2",
+        "type": "paragraph",
+        "text": "Progress remains vulnerable to events on the ground, regional tensions, and the practical ability of humanitarian teams to reach people."
+      }
+    ],
+    "whatsNext": [
+      "Look for sustained local calm and concrete improvements in access, not only diplomatic statements."
+    ],
+    "uncertainties": [
+      "Negotiations and security conditions remain fluid."
+    ],
+    "publishedAt": "2026-07-07T00:00:00-04:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow how diplomacy translates into lived conditions."
+    ],
+    "sourceIds": [
+      "src-un-briefing"
+    ],
+    "sensitiveContent": {
+      "hasWarning": true,
+      "warningText": "Discusses conflict and humanitarian conditions."
+    },
+    "readerReady": false
+  },
+  {
+    "id": "story-russia-asean",
+    "slug": "russia-asean-ties-show-a-region-keeping-options-open",
+    "status": "published",
+    "contentType": "trend-analysis",
+    "category": "Malaysia & Southeast Asia",
+    "topicIds": [
+      "topic-world-fractures"
+    ],
+    "headline": "Russia–ASEAN ties show a region keeping options open",
+    "standfirst": "Southeast Asian engagement with Moscow illustrates the region's preference for multiple partnerships amid sharper geopolitical rivalry.",
+    "scanSummary": "The meeting is less a simple alignment than another expression of ASEAN states' varied, interest-led diplomacy.",
+    "body": [
+      {
+        "id": "rasean-1",
+        "type": "paragraph",
+        "text": "Associated Press reporting on Russia's engagement with Southeast Asian leaders highlights a region maintaining diverse diplomatic and economic relationships despite pressure from larger geopolitical blocs."
+      },
+      {
+        "id": "rasean-2",
+        "type": "paragraph",
+        "text": "ASEAN is not a single foreign-policy actor. Member states weigh security, trade, energy, domestic politics, and international law differently, so summit symbolism can exceed the practical convergence beneath it."
+      }
+    ],
+    "whatsNext": [
+      "Compare summit language with trade, defence, and voting behaviour across individual ASEAN states."
+    ],
+    "uncertainties": [
+      "Public summit positions do not fully reveal private negotiations or country-level differences."
+    ],
+    "publishedAt": "2026-06-29T00:00:00Z",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "This directly concerns Southeast Asia's room for manoeuvre."
+    ],
+    "sourceIds": [
+      "src-ap-russia-asean"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-imf-outlook",
+    "slug": "imf-outlook-finds-growth-with-a-thin-margin-for-error",
+    "status": "updated",
+    "contentType": "deep-dive",
+    "category": "Business & Money",
+    "topicIds": [
+      "topic-economy-enterprise"
+    ],
+    "headline": "The IMF sees growth, but with a thin margin for error",
+    "standfirst": "The July update presents an economy still expanding while trade tension, policy shifts, and financial conditions leave the outlook unusually exposed.",
+    "scanSummary": "Resilience in the baseline should not be confused with certainty; the downside risks remain strongly policy-driven.",
+    "body": [
+      {
+        "id": "imf-1",
+        "type": "paragraph",
+        "text": "The International Monetary Fund's July World Economic Outlook update sets out a revised global baseline using the latest growth, inflation, trade, and financial information."
+      },
+      {
+        "id": "imf-2",
+        "type": "subheading",
+        "text": "A baseline, not a promise"
+      },
+      {
+        "id": "imf-3",
+        "type": "paragraph",
+        "text": "Forecasts are conditional stories. They assume a path for policy, energy, trade, investment, and financial conditions; a disruption in any of those can change the result quickly."
+      },
+      {
+        "id": "imf-4",
+        "type": "paragraph",
+        "text": "For households and small businesses, the global number matters through local channels: borrowing costs, currencies, food and energy prices, export demand, and hiring. Those channels can move in different directions at the same time."
+      },
+      {
+        "id": "imf-5",
+        "type": "subheading",
+        "text": "Why regional coordination matters"
+      },
+      {
+        "id": "imf-6",
+        "type": "paragraph",
+        "text": "The update lands as APEC business leaders call for openness and investment in digital and energy capacity. Together, the sources show how much the growth path depends on choices governments and firms have not yet completed."
+      }
+    ],
+    "whatsNext": [
+      "Watch trade policy, inflation revisions, and investment conditions in the next forecast round."
+    ],
+    "uncertainties": [
+      "Economic forecasts are revised as data and policy assumptions change."
+    ],
+    "publishedAt": "2026-07-14T00:00:00Z",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "You follow the global signals behind regional jobs and investment."
+    ],
+    "sourceIds": [
+      "src-imf-weo",
+      "src-apec-abac"
+    ],
+    "readerReady": true
+  },
+  {
+    "id": "story-apec-business",
+    "slug": "apec-business-leaders-link-openness-to-ai-and-energy",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Malaysia & Southeast Asia",
+    "topicIds": [
+      "topic-economy-enterprise"
+    ],
+    "headline": "APEC business leaders link openness to AI and energy readiness",
+    "standfirst": "The regional business agenda treats trade, digital capability, and energy security as one connected competitiveness problem.",
+    "scanSummary": "The message is that AI investment needs open markets, reliable energy, and skills—not software alone.",
+    "body": [
+      {
+        "id": "apec-1",
+        "type": "paragraph",
+        "text": "The APEC Business Advisory Council used its July meeting to call for economic openness alongside stronger AI readiness and energy security."
+      },
+      {
+        "id": "apec-2",
+        "type": "paragraph",
+        "text": "The source reflects a business advisory position. Its practical value is the systems view: digital growth depends on physical infrastructure, regional rules, capital, and workforce capability."
+      }
+    ],
+    "whatsNext": [
+      "Look for which recommendations enter APEC leaders' commitments and domestic investment plans."
+    ],
+    "uncertainties": [
+      "Advisory recommendations are not binding policy."
+    ],
+    "publishedAt": "2026-07-10T00:00:00+08:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "This connects regional business policy to practical AI capacity."
+    ],
+    "sourceIds": [
+      "src-apec-abac"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-malaysia-thailand",
+    "slug": "malaysia-and-thailand-push-for-connected-value-chains",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Malaysia & Southeast Asia",
+    "topicIds": [
+      "topic-economy-enterprise"
+    ],
+    "headline": "Malaysia and Thailand push for more connected value chains",
+    "standfirst": "A joint leaders' statement frames the border as an economic connector, with cooperation spanning trade, infrastructure, and security.",
+    "scanSummary": "The ambition is integrated growth; delivery depends on projects, timelines, and coordination beyond summit language.",
+    "body": [
+      {
+        "id": "myth-1",
+        "type": "paragraph",
+        "text": "The prime ministers of Malaysia and Thailand issued a joint statement following an official visit in July. It sets out cooperation across economic, connectivity, and bilateral priorities."
+      },
+      {
+        "id": "myth-2",
+        "type": "paragraph",
+        "text": "For border regions and firms, the meaningful outcomes will be shorter processes, reliable infrastructure, and compatible rules. A joint statement establishes direction but does not itself deliver those changes."
+      }
+    ],
+    "whatsNext": [
+      "Track named projects, implementation bodies, and border-level performance measures."
+    ],
+    "uncertainties": [
+      "Timelines and funding for individual commitments may evolve."
+    ],
+    "publishedAt": "2026-07-10T00:00:00+08:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "This directly concerns Malaysia's regional economy and connectivity."
+    ],
+    "sourceIds": [
+      "src-malaysia-thailand"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-malaysia-investment",
+    "slug": "malaysias-q1-investment-mix-puts-digital-capacity-in-focus",
+    "status": "published",
+    "contentType": "context",
+    "category": "Malaysia & Southeast Asia",
+    "topicIds": [
+      "topic-economy-enterprise"
+    ],
+    "headline": "Malaysia's Q1 investment mix puts digital capacity in focus",
+    "standfirst": "MIDA's first-quarter release shows how data infrastructure and manufacturing ambitions are entering the same national investment story.",
+    "scanSummary": "Approved investment is a forward indicator; jobs, completion, energy use, and local supplier gains need separate tracking.",
+    "body": [
+      {
+        "id": "mida-1",
+        "type": "paragraph",
+        "text": "MIDA's first-quarter 2026 investment release describes approved projects across Malaysia's services and manufacturing economy, including the country's expanding digital infrastructure position."
+      },
+      {
+        "id": "mida-2",
+        "type": "paragraph",
+        "text": "Approval totals are not the same as completed projects. A balanced reading follows implementation, job quality, local supplier participation, energy demand, and the geographic distribution of benefits."
+      }
+    ],
+    "whatsNext": [
+      "Compare approved investment with realised projects and sector-level employment outcomes."
+    ],
+    "uncertainties": [
+      "Approved projects can change scope, timing, or completion status."
+    ],
+    "publishedAt": "2026-06-08T00:00:00+08:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "This shapes Malaysia's digital and industrial opportunity."
+    ],
+    "sourceIds": [
+      "src-mida-q1"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-euclid-quasars",
+    "slug": "euclid-finds-quasars-from-the-universes-infancy",
+    "status": "published",
+    "contentType": "deep-dive",
+    "category": "Science",
+    "topicIds": [
+      "topic-science-watch"
+    ],
+    "headline": "Euclid finds quasars from the universe's infancy",
+    "standfirst": "Thirty-one ancient quasars, including two record-old examples, offer a new route into how early galaxies and black holes formed.",
+    "scanSummary": "The discovery extends the early-universe record and prepares a richer target set for follow-up observations.",
+    "body": [
+      {
+        "id": "euclid-1",
+        "type": "paragraph",
+        "text": "The European Space Agency's Euclid telescope, with NASA contributions, has identified 31 exceptionally old quasars. NASA reports that 12 date to the universe's first 770 million years and two to its first 670 million years."
+      },
+      {
+        "id": "euclid-2",
+        "type": "subheading",
+        "text": "Why quasars are useful"
+      },
+      {
+        "id": "euclid-3",
+        "type": "paragraph",
+        "text": "A quasar is powered as material falls toward a supermassive black hole, producing enough energy to be visible across enormous distances. Finding these objects early in cosmic history helps scientists test how quickly black holes and galaxies assembled."
+      },
+      {
+        "id": "euclid-4",
+        "type": "paragraph",
+        "text": "The achievement also demonstrates survey power. Euclid is designed to image billions of galaxies, so it can find rare objects that narrower observations might miss."
+      },
+      {
+        "id": "euclid-5",
+        "type": "subheading",
+        "text": "A discovery becomes a target list"
+      },
+      {
+        "id": "euclid-6",
+        "type": "paragraph",
+        "text": "Follow-up spectroscopy and comparison with other telescopes can refine distances, environments, and growth histories. The catalogue is therefore a beginning rather than a final explanation."
+      }
+    ],
+    "keyFact": {
+      "text": "Euclid identified 31 ancient quasars; two formed within the universe's first 670 million years.",
+      "sourceIds": [
+        "src-nasa-euclid"
+      ]
+    },
+    "whatsNext": [
+      "Follow-up observations will test how the earliest black holes grew so quickly."
+    ],
+    "uncertainties": [
+      "Interpretations of early black-hole growth will evolve as the candidates receive more detailed observations."
+    ],
+    "publishedAt": "2026-07-06T13:29:00-04:00",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "You follow discoveries where better instruments change the possible questions."
+    ],
+    "sourceIds": [
+      "src-nasa-euclid"
+    ],
+    "readerReady": true
+  },
+  {
+    "id": "story-solar-tachocline",
+    "slug": "a-thin-solar-layer-may-help-explain-space-weather",
+    "status": "updated",
+    "contentType": "explainer",
+    "category": "Science",
+    "topicIds": [
+      "topic-science-watch"
+    ],
+    "headline": "A thin solar layer may help explain space weather",
+    "standfirst": "Refined modelling offers a route to understanding the Sun's tachocline, a layer central to magnetic activity and forecasting.",
+    "scanSummary": "The breakthrough is a plausible model of why the tachocline stays thin, not a complete forecast system.",
+    "body": [
+      {
+        "id": "sun-1",
+        "type": "paragraph",
+        "text": "NASA's COFFIES centre reports progress on a long-standing problem: why the Sun's tachocline remains extremely thin. The layer sits between radiative and convective zones and is important to the solar dynamo."
+      },
+      {
+        "id": "sun-2",
+        "type": "paragraph",
+        "text": "The team refined computer models in which fluctuating magnetic fields help contain the layer. Better physical understanding can improve future space-weather models, but the result still needs continued observational and modelling tests."
+      }
+    ],
+    "whatsNext": [
+      "Researchers will compare the model's predictions with observations across solar cycles."
+    ],
+    "uncertainties": [
+      "A successful model scenario does not establish that all relevant solar mechanisms are resolved."
+    ],
+    "publishedAt": "2026-07-07T11:23:00-04:00",
+    "updatedAt": "2026-07-10T00:00:00-04:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow the science behind systems that affect satellites and communications."
+    ],
+    "sourceIds": [
+      "src-nasa-solar"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-webb-planet",
+    "slug": "webb-finds-a-hidden-planet-around-beta-pictoris",
+    "status": "published",
+    "contentType": "quick-update",
+    "category": "Science",
+    "topicIds": [
+      "topic-science-watch"
+    ],
+    "headline": "Webb finds a hidden planet around Beta Pictoris",
+    "standfirst": "A newly reported giant exoplanet in a heavily studied system shows that familiar targets can still hold surprises.",
+    "scanSummary": "The discovery demonstrates how new observing modes can reveal objects missed in well-known systems.",
+    "body": [
+      {
+        "id": "webb-1",
+        "type": "paragraph",
+        "text": "NASA reports that the James Webb Space Telescope has discovered a giant exoplanet, Beta Pictoris d, in one of the Milky Way's most intensively studied nearby planetary systems."
+      },
+      {
+        "id": "webb-2",
+        "type": "paragraph",
+        "text": "The result is notable not only for the planet, but for the method: improved spectral and imaging capability can expose structure that earlier observations did not resolve."
+      }
+    ],
+    "whatsNext": [
+      "Further observations can constrain the planet's atmosphere, orbit, and relationship to the system's other planets."
+    ],
+    "uncertainties": [
+      "Planet properties will be refined as additional observations are analysed."
+    ],
+    "publishedAt": "2026-07-15T00:00:00-04:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow discoveries enabled by new instruments."
+    ],
+    "sourceIds": [
+      "src-nasa-webb"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-world-cup-air",
+    "slug": "nasa-and-cdc-turn-air-quality-data-into-event-planning",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Science",
+    "topicIds": [
+      "topic-science-watch"
+    ],
+    "headline": "NASA and CDC turn air-quality data into event planning",
+    "standfirst": "World Cup monitoring shows how Earth-observation models can move from research infrastructure into public-health decisions.",
+    "scanSummary": "NASA forecasts and CDC systems are helping local organisations understand particle and ozone conditions around tournament sites.",
+    "body": [
+      {
+        "id": "air-1",
+        "type": "paragraph",
+        "text": "NASA says state and local health organisations are using its air-quality data through the CDC during the 2026 World Cup. The information includes fine-particle and ozone estimates from a model combining observations and simulation."
+      },
+      {
+        "id": "air-2",
+        "type": "paragraph",
+        "text": "The collaboration is a practical example of science translation: data becomes useful when it enters a trusted operational system and reaches people who can act on it."
+      }
+    ],
+    "whatsNext": [
+      "The approach can be evaluated through local use, forecast performance, and public communication during the tournament."
+    ],
+    "uncertainties": [
+      "Modelled air-quality information has spatial and forecast uncertainty and should be interpreted with local guidance."
+    ],
+    "publishedAt": "2026-07-01T11:40:00-04:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow science translated into everyday public decisions."
+    ],
+    "sourceIds": [
+      "src-nasa-air-quality"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-el-nino",
+    "slug": "el-nino-is-strengthening-into-an-operational-warning",
+    "status": "updated",
+    "contentType": "deep-dive",
+    "category": "Climate & Environment",
+    "topicIds": [
+      "topic-climate-signals"
+    ],
+    "headline": "El Niño is strengthening into an operational warning",
+    "standfirst": "The World Meteorological Organization expects a rapid move toward a strong event, raising the likelihood of extreme heat, drought, and heavy rain across different regions.",
+    "scanSummary": "The global signal is strong enough for preparation, while local effects still require regional forecasts and early warnings.",
+    "body": [
+      {
+        "id": "enso-1",
+        "type": "paragraph",
+        "text": "The World Meteorological Organization reported on 3 July that El Niño conditions had developed in the tropical Pacific and were forecast to strengthen rapidly over the following months."
+      },
+      {
+        "id": "enso-2",
+        "type": "subheading",
+        "text": "A global driver with local differences"
+      },
+      {
+        "id": "enso-3",
+        "type": "paragraph",
+        "text": "El Niño shifts ocean and atmospheric patterns that influence temperature and rainfall around the world. It can raise the likelihood of heatwaves, drought, heavy rain, and other extremes, but does not produce the same outcome everywhere."
+      },
+      {
+        "id": "enso-4",
+        "type": "paragraph",
+        "text": "The WMO's seasonal update expects rapid development toward a strong event during July to September. That is a planning signal for agriculture, health, water, energy, and disaster management rather than a deterministic local forecast."
+      },
+      {
+        "id": "enso-5",
+        "type": "subheading",
+        "text": "Preparation works through regional detail"
+      },
+      {
+        "id": "enso-6",
+        "type": "paragraph",
+        "text": "Governments and communities still need local outlooks, impact thresholds, and accessible alerts. The value of the global forecast is the extra lead time it gives those systems to prepare."
+      }
+    ],
+    "keyFact": {
+      "text": "WMO's July update projected rapid strengthening toward a strong El Niño during July–September 2026.",
+      "sourceIds": [
+        "src-wmo-el-nino"
+      ]
+    },
+    "whatsNext": [
+      "Follow national meteorological services for regional rainfall, heat, and hazard outlooks."
+    ],
+    "uncertainties": [
+      "Peak strength, timing, and local impacts remain uncertain and depend on other climate drivers."
+    ],
+    "publishedAt": "2026-07-03T00:00:00+02:00",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "Climate signals affect Southeast Asian weather, health, and food systems."
+    ],
+    "sourceIds": [
+      "src-wmo-el-nino"
+    ],
+    "readerReady": true
+  },
+  {
+    "id": "story-rusty-rivers",
+    "slug": "permafrost-thaw-is-turning-arctic-rivers-orange",
+    "status": "published",
+    "contentType": "explainer",
+    "category": "Climate & Environment",
+    "topicIds": [
+      "topic-climate-signals"
+    ],
+    "headline": "Permafrost thaw is turning Arctic rivers orange",
+    "standfirst": "Satellite and field observations link hundreds of discoloured Alaskan streams to metals mobilised as warming ground thaws.",
+    "scanSummary": "The visible colour change is a water-quality warning with consequences for ecosystems and subsistence communities.",
+    "body": [
+      {
+        "id": "rust-1",
+        "type": "paragraph",
+        "text": "NASA Earth Observatory reports orange water in more than 200 watersheds across Alaska's Brooks Range. Researchers identify thawing permafrost and the resulting chemical weathering as the most likely driver."
+      },
+      {
+        "id": "rust-2",
+        "type": "paragraph",
+        "text": "The process can mobilise iron, sulfuric acid, and trace metals into streams. Scientists are now studying toxicity, biodiversity, drinking-water implications, and effects on migratory fish."
+      }
+    ],
+    "whatsNext": [
+      "Field teams will map seasonal patterns, toxicity, and overlap with community water and fish resources."
+    ],
+    "uncertainties": [
+      "The mechanisms and severity vary by watershed, snow, geology, and flow conditions."
+    ],
+    "publishedAt": "2026-07-13T00:00:00-04:00",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "You follow visible evidence of climate impacts on lived environments."
+    ],
+    "sourceIds": [
+      "src-nasa-rusty-rivers"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-clarreo",
+    "slug": "clarreo-first-light-raises-the-standard-for-earth-measurement",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Climate & Environment",
+    "topicIds": [
+      "topic-climate-signals"
+    ],
+    "headline": "CLARREO first light raises the standard for Earth measurement",
+    "standfirst": "NASA's calibration instrument has captured its first space data, aiming to make different Earth-observing sensors more comparable.",
+    "scanSummary": "The mission's value is precision: a shared calibration reference can strengthen long-term climate records.",
+    "body": [
+      {
+        "id": "clarreo-1",
+        "type": "paragraph",
+        "text": "NASA's CLARREO Pathfinder reached first light aboard the International Space Station, recording detailed reflected-light spectra over western Canada."
+      },
+      {
+        "id": "clarreo-2",
+        "type": "paragraph",
+        "text": "NASA says the instrument is designed for uncertainty five to ten times lower than existing sensors and can serve as a calibration anchor for other satellite fleets. Commissioning and science tests are still under way."
+      }
+    ],
+    "whatsNext": [
+      "Commissioning will test instrument stability and its usefulness for cross-calibrating other sensors."
+    ],
+    "uncertainties": [
+      "First light confirms initial operation, not final mission performance."
+    ],
+    "publishedAt": "2026-07-10T15:19:00-04:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow how measurement quality changes climate confidence."
+    ],
+    "sourceIds": [
+      "src-nasa-clarreo"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-western-pacific-air",
+    "slug": "western-pacific-countries-build-a-shared-air-health-roadmap",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Malaysia & Southeast Asia",
+    "topicIds": [
+      "topic-climate-signals"
+    ],
+    "headline": "Western Pacific countries build a shared air-health roadmap",
+    "standfirst": "Eleven countries joined a WHO initiative connecting air pollution, heat, health-impact assessment, and regional practice.",
+    "scanSummary": "The initiative treats clean-air policy as a health system issue as well as an environmental one.",
+    "body": [
+      {
+        "id": "wpair-1",
+        "type": "paragraph",
+        "text": "WHO announced that 11 Western Pacific countries joined a regional road map and community of practice on air pollution and health. The forum also examined the combined effects of pollution and heat."
+      },
+      {
+        "id": "wpair-2",
+        "type": "paragraph",
+        "text": "Regional learning can help countries share methods and evidence, but domestic monitoring, enforcement, urban policy, and health-system use will decide the outcome."
+      }
+    ],
+    "whatsNext": [
+      "Look for country implementation plans and indicators linking air quality to health decisions."
+    ],
+    "uncertainties": [
+      "Participation in a road map does not guarantee uniform implementation across countries."
+    ],
+    "publishedAt": "2026-07-01T00:00:00+08:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "This directly links Southeast Asian climate conditions to public health."
+    ],
+    "sourceIds": [
+      "src-who-air-pollution"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-triennale",
+    "slug": "triennale-milano-frames-design-as-a-public-argument",
+    "status": "published",
+    "contentType": "deep-dive",
+    "category": "Culture & Design",
+    "topicIds": [
+      "topic-culture-design"
+    ],
+    "headline": "Triennale Milano frames design as a public argument",
+    "standfirst": "The 2026 International Exhibition programme treats design less as a collection of objects than a way to stage questions about society and the built world.",
+    "scanSummary": "The programme's ambition is civic: exhibitions become a platform for comparing different futures in public.",
+    "body": [
+      {
+        "id": "tri-1",
+        "type": "paragraph",
+        "text": "Wallpaper* reports new detail on Triennale Milano's 2026 International Exhibition programme under president Vincenzo Trione. The institution continues a format that places architecture, design, art, and public debate in direct conversation."
+      },
+      {
+        "id": "tri-2",
+        "type": "subheading",
+        "text": "Design beyond the product"
+      },
+      {
+        "id": "tri-3",
+        "type": "paragraph",
+        "text": "An international exhibition can make systems visible: who gets represented, what materials and labour are foregrounded, and how national or disciplinary positions sit beside one another."
+      },
+      {
+        "id": "tri-4",
+        "type": "paragraph",
+        "text": "That makes curation part of the argument. Sequence, scale, context, and omission shape what a visitor understands before any wall text is read."
+      },
+      {
+        "id": "tri-5",
+        "type": "subheading",
+        "text": "The value of a shared room"
+      },
+      {
+        "id": "tri-6",
+        "type": "paragraph",
+        "text": "At a time when cultural attention is fragmented across screens, the Triennale model bets on physical comparison: competing ideas occupy the same place and ask visitors to form a position."
+      }
+    ],
+    "whatsNext": [
+      "The final participant list, commissions, and installation choices will show how the programme's public ambition is realised."
+    ],
+    "uncertainties": [
+      "This story is based on a programme announcement before the completed exhibition can be assessed."
+    ],
+    "publishedAt": "2026-07-14T00:00:00+01:00",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "You follow editorial design and how visual systems shape understanding."
+    ],
+    "sourceIds": [
+      "src-wallpaper-triennale"
+    ],
+    "readerReady": true
+  },
+  {
+    "id": "story-es-devlin",
+    "slug": "es-devlin-retrospective-turns-stagecraft-into-architecture",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Culture & Design",
+    "topicIds": [
+      "topic-culture-design"
+    ],
+    "headline": "An Es Devlin retrospective turns stagecraft into architecture",
+    "standfirst": "The Design Museum's October exhibition will trace three decades of work across sculpture, stage design, music, language, and light.",
+    "scanSummary": "The retrospective positions temporary performance environments as a serious design practice with material consequences.",
+    "body": [
+      {
+        "id": "devlin-1",
+        "type": "paragraph",
+        "text": "The Design Museum announced Es Devlin: Other Worlds as the artist and designer's first European retrospective, opening in October 2026."
+      },
+      {
+        "id": "devlin-2",
+        "type": "paragraph",
+        "text": "The programme spans sculpture, stage design, music, language, and light, including a public installation exploring pre-tensioned stone structures and more sustainable construction approaches."
+      }
+    ],
+    "whatsNext": [
+      "Installation and public-programme detail will show how the museum translates performance work into an exhibition."
+    ],
+    "uncertainties": [
+      "The exhibition has been announced but was not open at the snapshot date."
+    ],
+    "publishedAt": "2026-07-02T00:00:00+01:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow spatial storytelling and high-concept editorial composition."
+    ],
+    "sourceIds": [
+      "src-designmuseum-esdevlin"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-sudan-museum",
+    "slug": "sudans-national-museum-is-a-test-of-cultural-continuity",
+    "status": "developing",
+    "contentType": "context",
+    "category": "Culture & Design",
+    "topicIds": [
+      "topic-culture-design"
+    ],
+    "headline": "Sudan's National Museum is a test of cultural continuity",
+    "standfirst": "UNESCO's renewed commitment places preservation, documentation, and professional capacity inside the wider consequences of conflict.",
+    "scanSummary": "Protecting a national collection is also about maintaining records, expertise, and public memory through crisis.",
+    "body": [
+      {
+        "id": "sudan-1",
+        "type": "paragraph",
+        "text": "UNESCO published an update on renewed commitment to Sudan's National Museum. Cultural heritage work in conflict extends beyond buildings to collections, records, staff knowledge, and future public access."
+      },
+      {
+        "id": "sudan-2",
+        "type": "paragraph",
+        "text": "The story should be followed as a long recovery process. Stabilisation, documentation, conservation, security, and institutional support move on different timelines."
+      }
+    ],
+    "whatsNext": [
+      "Track verified assessments, conservation priorities, and support for Sudanese museum professionals."
+    ],
+    "uncertainties": [
+      "Access and condition assessments may remain incomplete in a conflict setting."
+    ],
+    "publishedAt": "2026-07-06T00:00:00Z",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow how institutions preserve memory under pressure."
+    ],
+    "sourceIds": [
+      "src-unesco-sudan-museum"
+    ],
+    "sensitiveContent": {
+      "hasWarning": true,
+      "warningText": "Discusses cultural loss in a conflict setting."
+    },
+    "readerReady": false
+  },
+  {
+    "id": "story-vanda-programme",
+    "slug": "vanda-programme-connects-subculture-sculpture-and-south-asia",
+    "status": "published",
+    "contentType": "quick-update",
+    "category": "Culture & Design",
+    "topicIds": [
+      "topic-culture-design"
+    ],
+    "headline": "The V&A connects subculture, sculpture, and South Asian creativity",
+    "standfirst": "Its announced 2027 programme spans punk and pop culture, contemporary sculpture, and the creative histories of South Asia.",
+    "scanSummary": "The programme uses a broad cultural frame, but exhibition detail will determine whether breadth becomes depth.",
+    "body": [
+      {
+        "id": "vanda-1",
+        "type": "paragraph",
+        "text": "The Victoria and Albert Museum announced a 2027 exhibition programme that moves across 1970s and 1980s punk and pop culture, contemporary sculpture, and South Asian creativity."
+      },
+      {
+        "id": "vanda-2",
+        "type": "paragraph",
+        "text": "The curatorial test will be specificity: whose objects, archives, voices, and geographies carry each story, and how those choices connect rather than flatten distinct histories."
+      }
+    ],
+    "whatsNext": [
+      "Detailed curatorial announcements and lender lists will reveal the programme's depth and representation."
+    ],
+    "uncertainties": [
+      "The exhibitions are in an early announcement stage."
+    ],
+    "publishedAt": "2026-07-01T00:00:00+01:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "You follow exhibition design and South Asian cultural representation."
+    ],
+    "sourceIds": [
+      "src-vanda-programme"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-dementia-risk",
+    "slug": "dementia-prevention-is-a-life-course-public-health-project",
+    "status": "published",
+    "contentType": "deep-dive",
+    "category": "Health & Wellbeing",
+    "topicIds": [
+      "topic-health-actions"
+    ],
+    "headline": "Dementia prevention is a life-course public-health project",
+    "standfirst": "Updated WHO guidance says a substantial share of dementia risk is modifiable, connecting daily behaviour with cardiovascular, environmental, and social conditions.",
+    "scanSummary": "Risk reduction is possible, but it is not a guarantee and should not be used to blame people who develop dementia.",
+    "body": [
+      {
+        "id": "dem-1",
+        "type": "paragraph",
+        "text": "The World Health Organization released its second-edition guidance on reducing cognitive decline and dementia risk on 15 July. It says up to 45% of dementia risk can be attributed to modifiable factors."
+      },
+      {
+        "id": "dem-2",
+        "type": "subheading",
+        "text": "More than a checklist"
+      },
+      {
+        "id": "dem-3",
+        "type": "paragraph",
+        "text": "The guidance covers physical activity, tobacco, alcohol, diet, social and cognitive activity, cardiometabolic conditions, hearing, and environmental exposure such as air pollution. These factors operate across the life course and often interact."
+      },
+      {
+        "id": "dem-4",
+        "type": "paragraph",
+        "text": "Modifiable risk does not mean individual control over every outcome. Income, work, housing, neighbourhood design, health access, and genetics shape what choices are available and whether an intervention is enough."
+      },
+      {
+        "id": "dem-5",
+        "type": "subheading",
+        "text": "Use guidance without blame"
+      },
+      {
+        "id": "dem-6",
+        "type": "paragraph",
+        "text": "The practical message is to integrate brain health with existing public-health and primary-care work. The ethical message is equally important: prevention advice must not imply that someone caused their own illness."
+      }
+    ],
+    "keyFact": {
+      "text": "WHO estimates that up to 45% of dementia risk is associated with modifiable risk factors.",
+      "sourceIds": [
+        "src-who-dementia"
+      ]
+    },
+    "whatsNext": [
+      "Countries and health systems can adapt the recommendations into primary care, public policy, and accessible community programmes."
+    ],
+    "uncertainties": [
+      "Risk reduction changes probability; it cannot guarantee that an individual will or will not develop dementia."
+    ],
+    "publishedAt": "2026-07-15T00:00:00+02:00",
+    "readingMinutes": 5,
+    "recommendationReasons": [
+      "You follow practical wellbeing advice with evidence and context."
+    ],
+    "sourceIds": [
+      "src-who-dementia"
+    ],
+    "readerReady": true
+  },
+  {
+    "id": "story-immunisation",
+    "slug": "childhood-vaccination-edges-forward-but-measles-gap-remains",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Health & Wellbeing",
+    "topicIds": [
+      "topic-health-actions"
+    ],
+    "headline": "Childhood vaccination edges forward, but the measles gap remains",
+    "standfirst": "WHO and UNICEF report modest global gains in 2025 alongside millions of zero-dose children and stalled measles coverage.",
+    "scanSummary": "Coverage improved by a point, but conflict, displacement, poverty, and hesitancy continue to interrupt complete schedules.",
+    "body": [
+      {
+        "id": "imm-1",
+        "type": "paragraph",
+        "text": "WHO and UNICEF estimate that 90% of infants received at least one DTP dose in 2025 and 85% completed the three-dose series, both one point higher than the previous year."
+      },
+      {
+        "id": "imm-2",
+        "type": "paragraph",
+        "text": "The agencies also estimate 13.5 million zero-dose children and note that measles coverage remains below the 95% level needed to prevent outbreaks. Coverage is therefore both a supply and continuity problem."
+      }
+    ],
+    "whatsNext": [
+      "Funding, surveillance, trust-building, and delivery in fragile settings will determine whether gains continue."
+    ],
+    "uncertainties": [
+      "Global estimates combine country data of varying completeness and are revised through the WHO–UNICEF process."
+    ],
+    "publishedAt": "2026-07-15T00:00:00+02:00",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "You follow public-health progress beyond a single headline number."
+    ],
+    "sourceIds": [
+      "src-who-immunisation"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-trachoma",
+    "slug": "el-salvador-eliminates-trachoma-as-a-public-health-problem",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Health & Wellbeing",
+    "topicIds": [
+      "topic-health-actions"
+    ],
+    "headline": "El Salvador eliminates trachoma as a public-health problem",
+    "standfirst": "WHO validation follows targeted assessment, stronger primary care, water and sanitation work, and systems designed to detect future cases.",
+    "scanSummary": "The milestone shows that elimination is both a disease-control result and a surveillance commitment.",
+    "body": [
+      {
+        "id": "trach-1",
+        "type": "paragraph",
+        "text": "WHO validated El Salvador as having eliminated trachoma as a public-health problem after targeted assessments from 2023 to 2026 found no evidence of active transmission in prioritised communities."
+      },
+      {
+        "id": "trach-2",
+        "type": "paragraph",
+        "text": "The country combined primary care, water, sanitation and hygiene, eye-health services, and surveillance. WHO still recommends continued detection and quality eye care to sustain the result."
+      }
+    ],
+    "whatsNext": [
+      "El Salvador will need to maintain surveillance and care while regional programmes continue in endemic areas."
+    ],
+    "uncertainties": [
+      "Elimination as a public-health problem uses defined thresholds; it does not mean the bacterium can never reappear."
+    ],
+    "publishedAt": "2026-07-13T00:00:00+02:00",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "You follow public-health progress that connects evidence with systems."
+    ],
+    "sourceIds": [
+      "src-who-trachoma"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "story-climate-migration-health",
+    "slug": "western-pacific-roadmap-connects-climate-migration-and-health",
+    "status": "published",
+    "contentType": "context",
+    "category": "Health & Wellbeing",
+    "topicIds": [
+      "topic-health-actions"
+    ],
+    "headline": "A Western Pacific roadmap connects climate, migration, and health",
+    "standfirst": "WHO's new research agenda focuses on evidence gaps where displacement, climate hazards, access to care, and wellbeing intersect.",
+    "scanSummary": "The agenda recognises that migration health cannot be separated from climate exposure and continuity of services.",
+    "body": [
+      {
+        "id": "mig-1",
+        "type": "paragraph",
+        "text": "WHO launched a regional research roadmap on health, migration, and displacement in the Western Pacific, with a focus on climate change."
+      },
+      {
+        "id": "mig-2",
+        "type": "paragraph",
+        "text": "The agenda was developed through a multisectoral prioritisation process. Its next challenge is translation: shared research questions must lead to comparable evidence and policies that reach migrants and displaced communities."
+      }
+    ],
+    "whatsNext": [
+      "Researchers and governments will need to fund shared priorities and connect results to health-service design."
+    ],
+    "uncertainties": [
+      "A research agenda identifies gaps; it does not yet provide outcome evidence for specific interventions."
+    ],
+    "publishedAt": "2026-07-14T00:00:00+09:00",
+    "readingMinutes": 2,
+    "recommendationReasons": [
+      "This concerns climate resilience and health across the Western Pacific."
+    ],
+    "sourceIds": [
+      "src-who-migration"
+    ],
+    "readerReady": false
+  },
+  {
+    "id": "ref-story-magenticlite",
+    "slug": "microsoft-small-model-agents-everyday-tasks",
+    "status": "published",
+    "contentType": "explainer",
+    "category": "Technology",
+    "topicIds": [
+      "ref-topic-ai-future-work"
+    ],
+    "headline": "Microsoft builds small AI agents for everyday computer tasks",
+    "standfirst": "MagenticLite combines a browser-and-file workflow with two specialised small models, testing whether useful agents need frontier-scale systems.",
+    "scanSummary": "An experimental Microsoft Research system pairs orchestration and computer-use models for browser and local-file work.",
+    "body": [
+      {
+        "id": "ref-tech-p1",
+        "type": "paragraph",
+        "text": "Microsoft Research has released MagenticLite, an experimental agentic application designed to work across a browser and a local file system. It is the next generation of the team’s Magentic-UI work, but its defining choice is to optimise the full experience for smaller models rather than rely on one frontier-scale model."
+      },
+      {
+        "id": "ref-tech-p2",
+        "type": "paragraph",
+        "text": "The system divides responsibilities. MagenticBrain handles planning, coding, and delegation, while Fara1.5 focuses on browser interaction. The application and its execution harness coordinate those models so a task can move between web pages and local files without pretending that every action comes from one general-purpose model."
+      },
+      {
+        "id": "ref-tech-h1",
+        "type": "subheading",
+        "text": "Why the small-model approach matters"
+      },
+      {
+        "id": "ref-tech-p3",
+        "type": "paragraph",
+        "text": "Smaller specialised models can reduce the compute needed for a task and make the system easier to test component by component. That does not prove they are safer, cheaper, or more dependable in every workplace. It shows a different engineering direction: improve the orchestration, tools, and model roles together instead of measuring progress only by model size."
+      },
+      {
+        "id": "ref-tech-p4",
+        "type": "paragraph",
+        "text": "For everyday users, the important question is not whether an agent can complete a polished demonstration. It is whether the system behaves predictably when files are messy, websites change, permissions are limited, or a task requires judgment. MagenticLite is a research release, so those real-world limits remain part of the story."
+      }
+    ],
+    "pullQuote": {
+      "text": "It works across both the browser and local file system in a single workflow.",
+      "attribution": "Microsoft Research AI Frontiers",
+      "sourceId": "ref-source-microsoft-magenticlite"
+    },
+    "keyFact": {
+      "text": "MagenticLite uses MagenticBrain for orchestration and Fara1.5 for computer-use tasks rather than asking one model to do both jobs.",
+      "sourceIds": [
+        "ref-source-microsoft-magenticlite",
+        "ref-source-microsoft-magenticlite-video"
+      ]
+    },
+    "whatsNext": [
+      "Watch for independent testing on varied websites and local-file tasks.",
+      "Track whether the research system becomes a supported product or remains experimental."
+    ],
+    "uncertainties": [
+      "How reliably benchmark gains transfer to unpredictable everyday workflows.",
+      "How permissions, recovery, and user oversight behave during longer tasks.",
+      "Whether smaller models deliver meaningful cost savings outside controlled tests."
+    ],
+    "publishedAt": "2026-05-21T00:00:00Z",
+    "updatedAt": "2026-05-21T00:00:00Z",
+    "readingMinutes": 5,
+    "recommendationReasons": [
+      "You follow practical AI and the future of work."
+    ],
+    "sourceIds": [
+      "ref-source-microsoft-magenticlite",
+      "ref-source-microsoft-magenticlite-video"
+    ],
+    "imageId": "ref-image-technology-agent",
+    "readerReady": true
+  },
+  {
+    "id": "ref-story-four-day-week",
+    "slug": "four-day-workweek-trials-wellbeing-limits",
+    "status": "published",
+    "contentType": "context",
+    "category": "Work",
+    "topicIds": [
+      "ref-topic-ai-future-work"
+    ],
+    "headline": "Four-day workweek trials show well-being gains, with limits",
+    "standfirst": "A large multi-country study found better worker well-being after reduced-hours trials, but the participating organisations were not a random sample of every workplace.",
+    "scanSummary": "Reduced-hours trials improved several well-being measures, while selection and implementation differences limit universal claims.",
+    "body": [
+      {
+        "id": "ref-work-p1",
+        "type": "paragraph",
+        "text": "A six-month four-day workweek intervention covering 2,896 employees at 141 organisations found improvements in burnout, job satisfaction, mental health, and physical health. The pattern was not observed in 12 control companies."
+      },
+      {
+        "id": "ref-work-p2",
+        "type": "paragraph",
+        "text": "Participating organisations reorganised work before reducing hours without cutting pay. That preparation matters: the study tested a managed organisational change, not the effect of simply removing one workday while leaving workloads untouched."
+      },
+      {
+        "id": "ref-work-p3",
+        "type": "paragraph",
+        "text": "The results are encouraging but do not settle every workplace question. Organisations volunteered for the trials, industries and job structures differed, and the study was not a universal randomised test of all employers."
+      },
+      {
+        "id": "ref-work-p4",
+        "type": "paragraph",
+        "text": "The practical lesson is conditional. Shorter work time can support well-being when work is redesigned, pay is protected, and organisations track outcomes. Whether the model transfers depends on staffing, service coverage, workload, and employee control."
+      }
+    ],
+    "keyFact": {
+      "text": "The study analysed 2,896 employees across 141 organisations in six countries and compared the pattern with 12 control companies.",
+      "sourceIds": [
+        "ref-source-nature-four-day"
+      ]
+    },
+    "whatsNext": [
+      "Longer follow-up on productivity, retention, and workload distribution."
+    ],
+    "uncertainties": [
+      "How results transfer to organisations that did not volunteer for a trial.",
+      "Which sectors can reduce hours without shifting pressure to fewer workers."
+    ],
+    "publishedAt": "2025-07-21T00:00:00Z",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "You follow changes in work design and employee well-being."
+    ],
+    "sourceIds": [
+      "ref-source-nature-four-day"
+    ],
+    "imageId": "ref-image-four-day-week",
+    "readerReady": true
+  },
+  {
+    "id": "ref-story-students-ai",
+    "slug": "students-ai-learning-clearer-boundaries",
+    "status": "published",
+    "contentType": "context",
+    "category": "Education",
+    "topicIds": [
+      "ref-topic-ai-future-work"
+    ],
+    "headline": "Students use AI to learn; educators want clearer boundaries",
+    "standfirst": "Student research shows AI is already part of study routines, while faculty evidence highlights concern about original writing and critical thinking.",
+    "scanSummary": "Students want practical guidance and human feedback; educators want clearer rules that protect learning and authorship.",
+    "body": [
+      {
+        "id": "ref-edu-p1",
+        "type": "paragraph",
+        "text": "Jisc’s 2025 research found that students use AI for writing support, research, revision, presentation work, and everyday organisation. Students described the tools as useful, but they also reported uncertainty about what their courses permit."
+      },
+      {
+        "id": "ref-edu-p2",
+        "type": "paragraph",
+        "text": "The same research found that students still value personalised teacher feedback, discussion, and collaboration. Many want course-specific guidance, fair access, and help checking outputs rather than a simple rule that treats every use as cheating."
+      },
+      {
+        "id": "ref-edu-p3",
+        "type": "paragraph",
+        "text": "College Board research published in 2026 adds the faculty view. In a survey of more than 3,000 faculty, respondents reported widespread student AI use and strong concern about effects on original writing and critical thinking."
+      },
+      {
+        "id": "ref-edu-p4",
+        "type": "paragraph",
+        "text": "The tension is not a clean split between adoption and prohibition. Both groups are asking institutions to define acceptable assistance, preserve human judgment, and design assignments that make the learning process visible."
+      }
+    ],
+    "keyFact": {
+      "text": "Jisc combined discussion groups with 173 students and seven surveys containing 1,274 responses.",
+      "sourceIds": [
+        "ref-source-jisc-students-ai"
+      ]
+    },
+    "whatsNext": [
+      "Course-level policies that distinguish support, collaboration, and substitution."
+    ],
+    "uncertainties": [
+      "How institutions can evaluate learning without relying on unreliable detection tools.",
+      "Whether paid AI access widens existing educational inequities."
+    ],
+    "publishedAt": "2026-02-25T00:00:00Z",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "You follow education, AI literacy, and the future of skills."
+    ],
+    "sourceIds": [
+      "ref-source-jisc-students-ai",
+      "ref-source-college-board-faculty-ai"
+    ],
+    "imageId": "ref-image-education-classroom",
+    "readerReady": true
+  },
+  {
+    "id": "ref-story-ai-jobs",
+    "slug": "ai-job-exposure-not-job-loss",
+    "status": "published",
+    "contentType": "explainer",
+    "category": "Explainer",
+    "topicIds": [
+      "ref-topic-ai-future-work"
+    ],
+    "headline": "Will AI replace your job? Exposure is not the same as job loss",
+    "standfirst": "The ILO–NASK index estimates which tasks generative AI could affect; it does not predict that every exposed occupation will disappear.",
+    "scanSummary": "One in four jobs has some potential GenAI exposure, but transformation is more likely than full replacement.",
+    "body": [
+      {
+        "id": "ref-jobs-p1",
+        "type": "paragraph",
+        "text": "The ILO–NASK index estimates that one in four jobs worldwide sits in an occupation with some degree of potential generative-AI exposure. Exposure means that parts of the work could be affected by current capabilities; it is not a forecast of layoffs."
+      },
+      {
+        "id": "ref-jobs-p2",
+        "type": "paragraph",
+        "text": "The researchers assessed nearly 30,000 tasks and grouped occupations into exposure gradients. Clerical work remains the most exposed, while some highly digitised professional roles have also moved upward as model capabilities expand."
+      },
+      {
+        "id": "ref-jobs-p3",
+        "type": "paragraph",
+        "text": "Most occupations combine automatable tasks with work that still needs human input, context, responsibility, or physical presence. That is why the report describes transformation as more likely than complete replacement."
+      },
+      {
+        "id": "ref-jobs-p4",
+        "type": "paragraph",
+        "text": "Outcomes depend on adoption, workplace choices, training, bargaining power, and policy. An exposure score can identify where change may concentrate, but it cannot tell an individual worker exactly what will happen to a job."
+      }
+    ],
+    "keyFact": {
+      "text": "The 2025 index assesses nearly 30,000 occupational tasks and estimates that 25% of global employment has some potential GenAI exposure.",
+      "sourceIds": [
+        "ref-source-ilo-genai-jobs",
+        "ref-source-ilo-genai-brief"
+      ]
+    },
+    "whatsNext": [
+      "Track actual adoption and job-quality outcomes, not capability estimates alone."
+    ],
+    "uncertainties": [
+      "How quickly employers adopt systems in exposed occupations.",
+      "Whether productivity gains improve jobs or mainly reduce staffing."
+    ],
+    "publishedAt": "2025-05-20T00:00:00Z",
+    "readingMinutes": 4,
+    "recommendationReasons": [
+      "You follow evidence about AI and employment."
+    ],
+    "sourceIds": [
+      "ref-source-ilo-genai-jobs",
+      "ref-source-ilo-genai-brief"
+    ],
+    "imageId": "ref-image-ai-jobs",
+    "readerReady": true
+  },
+  {
+    "id": "ref-story-gaza-talks",
+    "slug": "gaza-ceasefire-talks-resume",
+    "status": "developing",
+    "contentType": "developing-story",
+    "category": "World",
+    "topicIds": [
+      "ref-topic-ai-future-work"
+    ],
+    "headline": "Ceasefire talks resume over Gaza",
+    "standfirst": "Diplomatic efforts continue around a fragile ceasefire while United Nations briefings warn that violence and humanitarian pressure remain.",
+    "scanSummary": "Talks continue, but implementation, recovery, aid, and civilian protection remain unresolved.",
+    "body": [
+      {
+        "id": "ref-world-p1",
+        "type": "paragraph",
+        "text": "Egypt hosted renewed talks intended to preserve a fragile Gaza ceasefire. The diplomatic process continued while reports described ongoing violence and unresolved implementation questions."
+      },
+      {
+        "id": "ref-world-p2",
+        "type": "paragraph",
+        "text": "A United Nations Security Council briefing described the ceasefire as an imperfect but necessary basis for recovery. Speakers stressed that reduced fighting did not mean recovery had begun or civilian needs had been met."
+      },
+      {
+        "id": "ref-world-p3",
+        "type": "paragraph",
+        "text": "Negotiations can change quickly, and public claims from parties may conflict. MoodBoard treats this as a developing story and keeps the date and status visible rather than presenting one diplomatic meeting as a settled outcome."
+      },
+      {
+        "id": "ref-world-p4",
+        "type": "paragraph",
+        "text": "The archive photograph used with this story shows a separate 2014 ceasefire discussion. It illustrates the diplomatic setting only and does not depict the current talks."
+      }
+    ],
+    "keyFact": {
+      "text": "The supporting photograph is an archive image from a 2014 Gaza ceasefire meeting, not a photograph of the current negotiations.",
+      "sourceIds": [
+        "ref-source-un-gaza-ceasefire"
+      ]
+    },
+    "whatsNext": [
+      "Watch for verified agreement terms, implementation evidence, and humanitarian access."
+    ],
+    "uncertainties": [
+      "Whether parties accept and implement the proposed steps.",
+      "How conditions for civilians change on the ground."
+    ],
+    "publishedAt": "2026-06-07T00:00:00Z",
+    "updatedAt": "2026-06-07T00:00:00Z",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "This developing story has direct humanitarian and regional significance."
+    ],
+    "sourceIds": [
+      "ref-source-reuters-gaza-talks",
+      "ref-source-un-gaza-ceasefire"
+    ],
+    "imageId": "ref-image-world-archive",
+    "sensitiveContent": {
+      "hasWarning": false
+    },
+    "readerReady": true
+  },
+  {
+    "id": "ref-story-y2k-culture",
+    "slug": "y2k-nostalgia-exhibition-culture",
+    "status": "published",
+    "contentType": "trend-analysis",
+    "category": "Culture",
+    "topicIds": [
+      "ref-topic-ai-future-work"
+    ],
+    "headline": "Y2K nostalgia moves from fashion trend into exhibition culture",
+    "standfirst": "A London exhibition treats early-2000s objects and aesthetics as material for reflecting on memory, technology, and the present.",
+    "scanSummary": "The Y2K revival has moved beyond styling into exhibitions about obsolete technology and shared digital memory.",
+    "body": [
+      {
+        "id": "ref-culture-p1",
+        "type": "paragraph",
+        "text": "Y2K aesthetics have circulated through fashion and online culture for several years. The London exhibition Internet Cafe places the revival in a gallery context, bringing together 17 artists responding to the decade and its technologies."
+      },
+      {
+        "id": "ref-culture-p2",
+        "type": "paragraph",
+        "text": "The exhibition uses familiar objects and visual codes to examine disappearing social rituals around early handheld devices, desktop computers, and pre-smartphone internet culture."
+      },
+      {
+        "id": "ref-culture-p3",
+        "type": "paragraph",
+        "text": "That shift changes the meaning of the trend. It is not only a return of low-rise silhouettes, tinted glasses, or glossy accessories; it is also a way to ask what current digital life has replaced."
+      },
+      {
+        "id": "ref-culture-p4",
+        "type": "paragraph",
+        "text": "MoodBoard’s accompanying image is an original illustration of generic period accessories. It does not reproduce exhibited works or use protected brand marks."
+      }
+    ],
+    "keyFact": {
+      "text": "Internet Cafe opened in London on 30 January 2026 and brought together work by 17 artists.",
+      "sourceIds": [
+        "ref-source-wallpaper-y2k",
+        "ref-source-internet-cafe-press"
+      ]
+    },
+    "whatsNext": [
+      "Watch how museums and artists reinterpret the first decades of everyday internet culture."
+    ],
+    "uncertainties": [
+      "How much of the revival reflects durable cultural interest rather than short trend cycles."
+    ],
+    "publishedAt": "2026-02-02T00:00:00Z",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "You follow design history and the culture of everyday technology."
+    ],
+    "sourceIds": [
+      "ref-source-wallpaper-y2k",
+      "ref-source-internet-cafe-press"
+    ],
+    "imageId": "ref-image-y2k-culture",
+    "readerReady": true
+  },
+  {
+    "id": "apu-story-prompt-to-pipeline",
+    "slug": "prompt-to-pipeline-agentic-data-science-google-cloud",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Technology",
+    "topicIds": [
+      "apu-topic-opportunities-innovation"
+    ],
+    "headline": "Build an agentic data workflow with Google Cloud",
+    "standfirst": "A hands-on evening workshop introduces agentic data-science workflows, with Christine Tee guiding participants through practical Google Cloud tools.",
+    "scanSummary": "The 23 July workshop combines an introduction to agentic AI with practical workflow-building exercises.",
+    "body": [
+      {
+        "id": "apu-11759-p1",
+        "type": "paragraph",
+        "text": "APU's Asia Pacific Analytics Club is hosting a hands-on session on agentic data science: systems that plan and coordinate steps toward a larger task. The workshop is designed around Google Cloud tools rather than a lecture-only format."
+      },
+      {
+        "id": "apu-11759-p2",
+        "type": "paragraph",
+        "text": "The programme promises practical exposure to AI-powered workflows and examples of how agents can support data-science work. Christine Tee is listed as the speaker."
+      },
+      {
+        "id": "apu-11759-h1",
+        "type": "subheading",
+        "text": "Why it matters"
+      },
+      {
+        "id": "apu-11759-p3",
+        "type": "paragraph",
+        "text": "For students exploring applied AI, the useful test is whether they can connect the concept of an agent to a working, reviewable process. The workshop offers a short route from terminology to direct experimentation."
+      }
+    ],
+    "keyFact": {
+      "text": "The workshop runs from 6:30 PM to 9:15 PM on Thursday, 23 July 2026, in Auditorium 2 on Level 6 at APU.",
+      "sourceIds": [
+        "apu-source-11759"
+      ]
+    },
+    "whatsNext": [
+      "Register through the official event link and confirm that places remain available.",
+      "Bring any prerequisites or account access communicated by the organiser after registration."
+    ],
+    "uncertainties": [
+      "The announcement does not state a registration deadline, capacity, prerequisite knowledge, or required Google Cloud account setup."
+    ],
+    "publishedAt": "2026-07-16T00:23:59.000Z",
+    "updatedAt": "2026-07-16T00:24:22.000Z",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "You follow practical AI learning opportunities at APU."
+    ],
+    "sourceIds": [
+      "apu-source-11759"
+    ],
+    "imageId": "apu-image-prompt",
+    "readerReady": true,
+    "event": {
+      "date": "Thursday, 23 July 2026",
+      "time": "6:30 PM–9:15 PM",
+      "venue": "Auditorium 2, Level 6, APU",
+      "organiser": "Asia Pacific Analytics Club (APAC)",
+      "speakers": [
+        "Christine Tee"
+      ],
+      "price": null,
+      "eligibility": "Open to everyone",
+      "deadline": null,
+      "registrationUrl": "https://youthos.org/event/YZR7IFwwmbOrQgQqZxb2"
+    },
+    "originalLinks": [
+      {
+        "label": "Register for the workshop",
+        "type": "registration",
+        "url": "https://youthos.org/event/YZR7IFwwmbOrQgQqZxb2"
+      },
+      {
+        "label": "Original APU announcement",
+        "type": "official",
+        "url": "https://apspace.sites.apiit.edu.my/2026/07/16/%f0%9f%9a%80-prompt-to-pipeline-building-agentic-data-science-workflows-with-google-cloud/"
+      }
+    ],
+    "sourceContext": {
+      "sourceId": 11759,
+      "originalTitle": "🚀 Prompt to Pipeline: Building Agentic Data Science Workflows with Google Cloud",
+      "contentHash": "ef628ad1a7d89c108d2decf2ee1f24b2401421ae9a874c9b49ba3567f86826a2",
+      "verificationStatus": "fact-checked"
+    }
+  },
+  {
+    "id": "apu-story-acca-accelerate",
+    "slug": "acca-accelerate-programme-2026-briefing",
+    "status": "published",
+    "contentType": "quick-update",
+    "category": "Careers",
+    "topicIds": [
+      "apu-topic-opportunities-innovation"
+    ],
+    "headline": "ACCA briefing maps a faster route toward qualification",
+    "standfirst": "An on-campus briefing for accounting, finance, and postgraduate students explains APU's ACCA Accelerate pathway and preparatory course.",
+    "scanSummary": "ACCA representative Ng Pui Nyinn will outline the Accelerate Programme in a lunchtime session on 22 July.",
+    "body": [
+      {
+        "id": "apu-11750-p1",
+        "type": "paragraph",
+        "text": "APU is holding a briefing on the ACCA Accelerate Programme, a pathway intended to help eligible students plan their progress toward the professional accounting qualification."
+      },
+      {
+        "id": "apu-11750-p2",
+        "type": "paragraph",
+        "text": "Ng Pui Nyinn, Business Relationship Manager for ACCA Maritime Southeast Asia, is scheduled to explain the programme and APU's preparatory course."
+      },
+      {
+        "id": "apu-11750-h1",
+        "type": "subheading",
+        "text": "Who the session is for"
+      },
+      {
+        "id": "apu-11750-p3",
+        "type": "paragraph",
+        "text": "The announcement specifically names bachelor's students in Accounting and Finance and postgraduate students. Anyone outside those groups should confirm eligibility before registering."
+      }
+    ],
+    "keyFact": {
+      "text": "The briefing is scheduled for 12:30 PM to 1:45 PM on Wednesday, 22 July 2026, in Auditorium 7 on Level 3.",
+      "sourceIds": [
+        "apu-source-11750"
+      ]
+    },
+    "whatsNext": [
+      "Submit the official registration form.",
+      "Prepare questions about exemptions, course timing, fees, and eligibility."
+    ],
+    "uncertainties": [
+      "The announcement does not state a registration deadline, fee, or seat limit."
+    ],
+    "publishedAt": "2026-07-15T00:49:50.000Z",
+    "updatedAt": "2026-07-15T00:49:50.000Z",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "You follow professional-development routes linked to APU programmes."
+    ],
+    "sourceIds": [
+      "apu-source-11750"
+    ],
+    "imageId": "apu-image-acca",
+    "readerReady": true,
+    "event": {
+      "date": "Wednesday, 22 July 2026",
+      "time": "12:30 PM–1:45 PM",
+      "venue": "Auditorium 7, Level 3",
+      "organiser": "APU and ACCA",
+      "speakers": [
+        "Ms Ng Pui Nyinn, Business Relationship Manager, ACCA Maritime Southeast Asia"
+      ],
+      "price": null,
+      "eligibility": "Bachelor's in Accounting & Finance and postgraduate students",
+      "deadline": null,
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSoLdVmAJxJrKpJKQ3LBeav9Ya2xAZLTxtjtlHd9LXRlWzhg/viewform"
+    },
+    "originalLinks": [
+      {
+        "label": "Register for the briefing",
+        "type": "registration",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSdSoLdVmAJxJrKpJKQ3LBeav9Ya2xAZLTxtjtlHd9LXRlWzhg/viewform"
+      },
+      {
+        "label": "Original APU announcement",
+        "type": "official",
+        "url": "https://apspace.sites.apiit.edu.my/2026/07/15/acca-accelerate-programme-2026-briefing-2/"
+      }
+    ],
+    "sourceContext": {
+      "sourceId": 11750,
+      "originalTitle": "ACCA Accelerate Programme 2026 Briefing",
+      "contentHash": "a91d42751d239d0ff4617fb18194a3ae19aab06b03ba5671c4f94f09ad0082fd",
+      "verificationStatus": "fact-checked"
+    }
+  },
+  {
+    "id": "apu-story-national-ai-champions",
+    "slug": "apu-students-national-ai-competition-champions-2026",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Achievement",
+    "topicIds": [
+      "apu-topic-opportunities-innovation"
+    ],
+    "headline": "SentinAI team wins national engineering AI title",
+    "standfirst": "Four APU students took the Engineering Track Category B championship with a privacy-preserving fall-detection system that uses ordinary Wi-Fi signals.",
+    "scanSummary": "SentinAI turns changes in Wi-Fi signals into an affordable approach to fall detection for elderly care.",
+    "body": [
+      {
+        "id": "apu-11729-p1",
+        "type": "paragraph",
+        "text": "Lavinesh Ravindran, Wong Jia Hern, Ivan Ho Jing Ming, and Chan Hao Wen were named champions in Engineering Track Category B at the National AI Competition 2026."
+      },
+      {
+        "id": "apu-11729-p2",
+        "type": "paragraph",
+        "text": "Their project, SentinAI, is designed to detect falls through changes in everyday Wi-Fi signals. The team positions it as a privacy-preserving and lower-cost support for independent elderly living."
+      },
+      {
+        "id": "apu-11729-h1",
+        "type": "subheading",
+        "text": "Why it matters"
+      },
+      {
+        "id": "apu-11729-p3",
+        "type": "paragraph",
+        "text": "The award recognises a project that connects AI engineering with a specific care problem. Further technical and field evidence would be needed to judge accuracy and reliability outside the competition setting."
+      }
+    ],
+    "keyFact": {
+      "text": "The four-student SentinAI team won the Engineering Track, Category B, at the National AI Competition 2026.",
+      "sourceIds": [
+        "apu-source-11729"
+      ]
+    },
+    "whatsNext": [
+      "Watch for technical details, validation results, or pilot deployments of SentinAI."
+    ],
+    "uncertainties": [
+      "The announcement does not provide evaluation metrics, deployment status, competition date, or the judging criteria."
+    ],
+    "publishedAt": "2026-07-13T00:49:00.000Z",
+    "updatedAt": "2026-07-13T00:49:00.000Z",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "You follow student innovation and applied AI at APU."
+    ],
+    "sourceIds": [
+      "apu-source-11729"
+    ],
+    "imageId": "apu-image-champions",
+    "readerReady": true,
+    "originalLinks": [
+      {
+        "label": "Read the full APU news story",
+        "type": "official",
+        "url": "https://www.apu.edu.my/news/apu-students-crowned-champions-national-ai-competition-2026"
+      },
+      {
+        "label": "Original APSpace announcement",
+        "type": "official",
+        "url": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-students-crowned-champions-at-national-ai-competition-2026/"
+      }
+    ],
+    "sourceContext": {
+      "sourceId": 11729,
+      "originalTitle": "APU Students crowned Champions at National AI Competition 2026",
+      "contentHash": "086b686b7fc59e450c40ad7fb4e9368a9a0c3caa53447d5fa8ec4049c96bfb72",
+      "verificationStatus": "fact-checked"
+    }
+  },
+  {
+    "id": "apu-story-jet-partnership",
+    "slug": "apu-jet-engineering-smart-partnership-seed-grant",
+    "status": "published",
+    "contentType": "explainer",
+    "category": "Partnership",
+    "topicIds": [
+      "apu-topic-opportunities-innovation"
+    ],
+    "headline": "APU–JET partnership backs an AI-driven SCADA project",
+    "standfirst": "A new memorandum links student industry projects and applied research with a RM7,000 seed grant for an AI-driven automation initiative.",
+    "scanSummary": "The JET Engineering Solutions agreement combines workplace exposure, applied research, and a named SCADA automation grant.",
+    "body": [
+      {
+        "id": "apu-11712-p1",
+        "type": "paragraph",
+        "text": "APU and JET Engineering Solutions have signed a memorandum of understanding focused on engineering education and applied industry work."
+      },
+      {
+        "id": "apu-11712-p2",
+        "type": "paragraph",
+        "text": "The agreement is intended to give students opportunities to contribute to industry projects, develop practical experience, and participate in applied research."
+      },
+      {
+        "id": "apu-11712-h1",
+        "type": "subheading",
+        "text": "A grant tied to automation"
+      },
+      {
+        "id": "apu-11712-p3",
+        "type": "paragraph",
+        "text": "JET is providing a RM7,000 industry grant for an AI-driven SCADA automation project. The announcement frames the work as a route for students to develop responses to real engineering challenges."
+      }
+    ],
+    "keyFact": {
+      "text": "The partnership includes a RM7,000 industry grant supporting an AI-driven SCADA automation project.",
+      "sourceIds": [
+        "apu-source-11712"
+      ]
+    },
+    "whatsNext": [
+      "Look for the project scope, participating student teams, milestones, and applied-research outputs."
+    ],
+    "uncertainties": [
+      "The announcement does not identify the project timetable, selection process, technical scope, or grant conditions."
+    ],
+    "publishedAt": "2026-07-13T00:39:39.000Z",
+    "updatedAt": "2026-07-13T00:39:39.000Z",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "You follow university-industry projects and engineering opportunities."
+    ],
+    "sourceIds": [
+      "apu-source-11712"
+    ],
+    "imageId": "apu-image-partnership",
+    "readerReady": true,
+    "originalLinks": [
+      {
+        "label": "Read the full APU news story",
+        "type": "official",
+        "url": "https://www.apu.edu.my/news/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-seed-industry-grant"
+      },
+      {
+        "label": "Original APSpace announcement",
+        "type": "official",
+        "url": "https://apspace.sites.apiit.edu.my/2026/07/13/apu-and-jet-engineering-solutions-forge-smart-engineering-partnership-with-seed-industry-grant/"
+      }
+    ],
+    "sourceContext": {
+      "sourceId": 11712,
+      "originalTitle": "APU and JET Engineering Solutions Forge Smart Engineering Partnership with Seed Industry Grant",
+      "contentHash": "632dfb34b648662311c8237c14cb554b72ffde2ecb788a606698e6aaf69eee11",
+      "verificationStatus": "fact-checked"
+    }
+  },
+  {
+    "id": "apu-story-muba-hackathon",
+    "slug": "muba-blockchain-hackathon-2026",
+    "status": "published",
+    "contentType": "quick-update",
+    "category": "Competition",
+    "topicIds": [
+      "apu-topic-opportunities-innovation"
+    ],
+    "headline": "MUBA opens an online blockchain challenge with a USD 7,000 prize pool",
+    "standfirst": "The free inter-university hackathon runs online from 26 August to 6 September, with finalists invited to pitch at APU.",
+    "scanSummary": "MUBA combines a fully online build period, a finalist pitch at APU, and prizes advertised at up to USD 7,000.",
+    "body": [
+      {
+        "id": "apu-11755-p1",
+        "type": "paragraph",
+        "text": "MUBA Blockchain Hackathon 2026 is inviting student creators and problem-solvers to develop blockchain-based ideas in an inter-university competition."
+      },
+      {
+        "id": "apu-11755-p2",
+        "type": "paragraph",
+        "text": "The build period is fully online. Finalists are expected to pitch at APU, giving selected teams a separate presentation stage after the remote hackathon."
+      },
+      {
+        "id": "apu-11755-h1",
+        "type": "subheading",
+        "text": "Check the rules before building"
+      },
+      {
+        "id": "apu-11755-p3",
+        "type": "paragraph",
+        "text": "Registration is advertised as free, and the stated prize pool is up to USD 7,000. Participants should consult the official site for rules, eligibility, judging, and submission requirements."
+      }
+    ],
+    "keyFact": {
+      "text": "The online hackathon runs from 26 August to 6 September 2026 and advertises prizes of up to USD 7,000.",
+      "sourceIds": [
+        "apu-source-11755"
+      ]
+    },
+    "whatsNext": [
+      "Review the official rules and register through the MUBA site.",
+      "Confirm team-size, eligibility, submission, and finalist-pitch requirements before starting."
+    ],
+    "uncertainties": [
+      "The APSpace announcement does not state a registration deadline, team rules, eligibility details, or judging criteria."
+    ],
+    "publishedAt": "2026-07-15T18:55:40.000Z",
+    "updatedAt": "2026-07-15T18:55:40.000Z",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "You follow student competitions and practical technology challenges."
+    ],
+    "sourceIds": [
+      "apu-source-11755"
+    ],
+    "imageId": "apu-image-muba",
+    "readerReady": true,
+    "event": {
+      "date": "26 August–6 September 2026",
+      "time": null,
+      "venue": "Fully online; finalist pitch at APU",
+      "organiser": "MUBA",
+      "speakers": [],
+      "price": "Free registration",
+      "eligibility": null,
+      "deadline": null,
+      "registrationUrl": "https://mubahack.xyz/"
+    },
+    "originalLinks": [
+      {
+        "label": "MUBA hackathon details",
+        "type": "registration",
+        "url": "https://mubahack.xyz/"
+      },
+      {
+        "label": "Original APU announcement",
+        "type": "official",
+        "url": "https://apspace.sites.apiit.edu.my/2026/07/16/muba-blockchain-hackathon-2026-%f0%9f%8c%90/"
+      }
+    ],
+    "sourceContext": {
+      "sourceId": 11755,
+      "originalTitle": "MUBA Blockchain Hackathon 2026 🌐",
+      "contentHash": "022bca731a410f5abcab9fe0232d83de184d693a23d262674dfda201bcd116ab",
+      "verificationStatus": "fact-checked"
+    }
+  },
+  {
+    "id": "apu-story-tedx-room-to-breathe",
+    "slug": "tedx-asia-pacific-u-room-to-breathe-2026",
+    "status": "published",
+    "contentType": "brief",
+    "category": "Culture",
+    "topicIds": [
+      "apu-topic-opportunities-innovation"
+    ],
+    "headline": "TEDxAsia Pacific U creates a full day of room for new ideas",
+    "standfirst": "Twelve speakers, performances, and interactive sessions form a one-day independently organised TEDx programme at APU on 1 August.",
+    "scanSummary": "The licensed TEDx event runs from 9:00 AM to 5:00 PM, with tickets advertised from RM50.",
+    "body": [
+      {
+        "id": "apu-11741-p1",
+        "type": "paragraph",
+        "text": "TEDxAsia Pacific U 2026 will bring together 12 international speakers, innovators, entrepreneurs, and changemakers under the theme Room to Breathe."
+      },
+      {
+        "id": "apu-11741-p2",
+        "type": "paragraph",
+        "text": "The programme is advertised as a mix of talks, performances, interactive sessions, networking, and a certificate of attendance. It is a licensed, independently organised TEDx event rather than a conference produced directly by TED."
+      },
+      {
+        "id": "apu-11741-h1",
+        "type": "subheading",
+        "text": "Plan for a full day"
+      },
+      {
+        "id": "apu-11741-p3",
+        "type": "paragraph",
+        "text": "The event is scheduled for eight hours in Auditorium 6. Tickets begin at RM50, and the announcement says seats are limited."
+      }
+    ],
+    "keyFact": {
+      "text": "TEDxAsia Pacific U is scheduled for 9:00 AM to 5:00 PM on Saturday, 1 August 2026, at Auditorium 6 on Level 3.",
+      "sourceIds": [
+        "apu-source-11741"
+      ]
+    },
+    "whatsNext": [
+      "Check the registration form for current ticket tiers and availability.",
+      "Review the final speaker schedule when the organiser publishes it."
+    ],
+    "uncertainties": [
+      "The announcement does not provide the full running order, complete ticket tiers, or a registration deadline."
+    ],
+    "publishedAt": "2026-07-14T21:52:20.000Z",
+    "updatedAt": "2026-07-14T21:52:20.000Z",
+    "readingMinutes": 3,
+    "recommendationReasons": [
+      "You follow campus culture, public ideas, and interdisciplinary events."
+    ],
+    "sourceIds": [
+      "apu-source-11741"
+    ],
+    "imageId": "apu-image-tedx",
+    "readerReady": true,
+    "event": {
+      "date": "Saturday, 1 August 2026",
+      "time": "9:00 AM–5:00 PM",
+      "venue": "Auditorium 6, Level 3, Asia Pacific University",
+      "organiser": "TEDxAsia Pacific U",
+      "speakers": [
+        "12 speakers; full line-up listed by the organiser"
+      ],
+      "price": "Tickets from RM50",
+      "eligibility": null,
+      "deadline": null,
+      "registrationUrl": "https://forms.gle/owrkyeodo3btsXmW7"
+    },
+    "originalLinks": [
+      {
+        "label": "Register for TEDxAsia Pacific U",
+        "type": "registration",
+        "url": "https://forms.gle/owrkyeodo3btsXmW7"
+      },
+      {
+        "label": "Original APU announcement",
+        "type": "official",
+        "url": "https://apspace.sites.apiit.edu.my/2026/07/15/room-to-breathe-tedxasia-pacific-u-2026/"
+      }
+    ],
+    "sourceContext": {
+      "sourceId": 11741,
+      "originalTitle": "ROOM TO BREATHE | TEDxAsia Pacific U 2026",
+      "contentHash": "e9556c924559329649c9f31e61f72aa107f9bd648e6e1ce3a6b33bf1b745b9f4",
+      "verificationStatus": "fact-checked"
+    }
+  }
+]

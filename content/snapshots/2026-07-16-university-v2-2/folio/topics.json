@@ -1,0 +1,41 @@
+[
+  {
+    "id": "apu-topic-opportunities-innovation",
+    "slug": "apu-opportunities-innovation",
+    "title": "APU Opportunities & Innovation",
+    "framingHeadline": "From workshops and competitions to recognition and industry partnerships",
+    "description": "Six verified APU announcements connect practical learning, professional pathways, student achievement, industry collaboration, competition, and campus culture.",
+    "category": "Campus",
+    "storyIds": [
+      "apu-story-prompt-to-pipeline",
+      "apu-story-acca-accelerate",
+      "apu-story-national-ai-champions",
+      "apu-story-jet-partnership",
+      "apu-story-muba-hackathon",
+      "apu-story-tedx-room-to-breathe"
+    ],
+    "featuredStoryIds": [
+      "apu-story-prompt-to-pipeline",
+      "apu-story-acca-accelerate",
+      "apu-story-national-ai-champions",
+      "apu-story-jet-partnership"
+    ],
+    "keyContext": {
+      "label": "How to read this edition",
+      "points": [
+        "Events and registrations can change after an announcement is published, so confirm availability at the official link.",
+        "Achievement and partnership posts describe announced outcomes; technical performance and project delivery need separate evidence."
+      ],
+      "sourceIds": [
+        "apu-source-11759",
+        "apu-source-11750",
+        "apu-source-11729",
+        "apu-source-11712",
+        "apu-source-11755",
+        "apu-source-11741"
+      ]
+    },
+    "recommendationReason": "Curated from verified APU announcements",
+    "heroImageId": "apu-image-topic-cover"
+  }
+]

@@ -13,11 +13,11 @@ import {
 describe("editorial content model", () => {
   it("parses the immutable promoted snapshot and preserves the legacy corpus", () => {
     expect(currentSnapshotSchema.parse(contentRepository.current).snapshotId).toBe(
-      "2026-07-16-v2-1",
+      "2026-07-16-university-v2-2",
     );
-    expect(contentRepository.stories).toHaveLength(42);
-    expect(contentRepository.topics).toHaveLength(10);
-    expect(currentEdition.id).toBe("edition-2026-07-16-v2-1-001");
+    expect(contentRepository.stories).toHaveLength(48);
+    expect(contentRepository.topics).toHaveLength(11);
+    expect(currentEdition.id).toBe("edition-2026-07-16-university-v2-2-022");
     expect(currentEdition.storyCount).toBe(6);
   });
 

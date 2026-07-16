@@ -15,6 +15,7 @@ import {
   referenceStorySchema,
   referenceTopicSchema,
 } from "../src/content/reference-schema.js";
+import { universityNewsIndexItemSchema } from "../src/content/university-news-schema.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const readJson = async (relativePath: string) =>
@@ -76,7 +77,12 @@ for (const story of stories) {
 for (const topic of topics) {
   assertRefs(topic.storyIds, storyIds, `${topic.id} story references`);
   assertRefs(topic.featuredStoryIds, storyIds, `${topic.id} featured stories`);
-  assertRefs(topic.keyDisagreement.sourceIds, sourceIds, `${topic.id} disagreement`);
+  if (topic.keyDisagreement) {
+    assertRefs(topic.keyDisagreement.sourceIds, sourceIds, `${topic.id} disagreement`);
+  }
+  if (topic.keyContext) {
+    assertRefs(topic.keyContext.sourceIds, sourceIds, `${topic.id} key context`);
+  }
 }
 
 for (const edition of editions) {
@@ -185,9 +191,12 @@ assertRefs(
   "reference edition featured topic",
 );
 assertRefs(
-  referenceEdition.disagreement.positions.map(({ sourceId }) => sourceId),
+  (referenceEdition.interlude.type === "disagreement"
+    ? referenceEdition.interlude.positions
+    : referenceEdition.interlude.points
+  ).map(({ sourceId }) => sourceId),
   referenceSourceIds,
-  "reference disagreement sources",
+  "reference interlude sources",
 );
 
 const allReferenceEditionStories = [
@@ -218,6 +227,72 @@ if (!topicCover || !readerHero)
 if (topicCover.id === readerHero.id)
   throw new Error("Topic cover may not be reused as the canonical reader hero");
 
+const universityIndex = universityNewsIndexItemSchema
+  .array()
+  .parse(await readJson("content/university-news/index.json"));
+if (universityIndex.length !== 70) {
+  throw new Error(
+    `University news index must contain exactly 70 records, found ${universityIndex.length}`,
+  );
+}
+
+const universityBase = `${base}/folio`;
+const universityEdition = referenceEditionSchema.parse(
+  await readJson(`${universityBase}/edition.json`),
+);
+const universityStories = referenceStorySchema
+  .array()
+  .parse(await readJson(`${universityBase}/stories.json`));
+const universityTopics = referenceTopicSchema
+  .array()
+  .parse(await readJson(`${universityBase}/topics.json`));
+const universitySources = newsSourceSchema
+  .array()
+  .parse(await readJson(`${universityBase}/sources.json`));
+const universityImages = referenceImageSchema
+  .array()
+  .parse(await readJson(`${universityBase}/images.json`));
+if (
+  universityEdition.editionNumber !== 22 ||
+  universityStories.length !== 6 ||
+  universityImages.length !== 7
+) {
+  throw new Error("University Edition 022 must contain six stories and seven local image records");
+}
+const universityStoryIds = new Set(universityStories.map(({ id }) => id));
+const universitySourceIds = new Set(universitySources.map(({ id }) => id));
+const universityTopicIds = new Set(universityTopics.map(({ id }) => id));
+const universityImageIds = new Set(universityImages.map(({ id }) => id));
+const universityIndexById = new Map(universityIndex.map((item) => [item.sourceId, item]));
+assertRefs(universityEdition.primaryStoryIds, universityStoryIds, "university primary stories");
+assertRefs(
+  universityEdition.supportingStoryIds,
+  universityStoryIds,
+  "university supporting stories",
+);
+assertRefs([universityEdition.featuredTopicId], universityTopicIds, "university topic");
+for (const story of universityStories) {
+  assertRefs(story.sourceIds, universitySourceIds, `${story.id} university sources`);
+  assertRefs(
+    [story.presentation.storyCardAssetId],
+    universityImageIds,
+    `${story.id} university image`,
+  );
+  if (!story.sourceContext) throw new Error(`${story.id} is missing university source context`);
+  const indexedSource = universityIndexById.get(story.sourceContext.sourceId);
+  if (!indexedSource || indexedSource.contentHash !== story.sourceContext.contentHash) {
+    throw new Error(`${story.id} source hash no longer matches the 70-record university index`);
+  }
+}
+for (const image of universityImages) {
+  if (/^https?:\/\//i.test(image.sourceFile))
+    throw new Error(`${image.id} hotlinks its production image`);
+  await access(path.join(root, image.sourceFile));
+  for (const derivative of Object.values(image.derivatives)) {
+    await access(path.join(root, "public", derivative.replace(/^\//, "")));
+  }
+}
+
 console.log(
-  `Validated ${stories.length} production stories and the V2.1 reference edition with ${referenceStories.length} stories and ${referenceImages.length} local images.`,
+  `Validated ${stories.length} production stories, ${universityIndex.length} university source records, Edition 022, and the protected V2.1 reference edition.`,
 );

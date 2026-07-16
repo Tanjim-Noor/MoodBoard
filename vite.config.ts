@@ -58,6 +58,7 @@ export default defineConfig({
   ],
   build: {
     outDir: "dist/client",
+    emptyOutDir: false,
     target: "es2022",
     sourcemap: true,
   },

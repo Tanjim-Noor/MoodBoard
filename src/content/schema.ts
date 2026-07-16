@@ -16,11 +16,36 @@ export const newsSourceSchema = z.object({
   id: z.string().min(1),
   publisher: z.string().min(1),
   title: z.string().min(1),
-  url: z.string().url(),
+  url: z.string().url().nullable(),
   sourceRole: sourceRoleSchema,
   publishedAt: isoDateTime.optional(),
   updatedAt: isoDateTime.optional(),
   accessedAt: isoDateTime,
+});
+
+export const storyEventSchema = z.object({
+  date: z.string().nullable(),
+  time: z.string().nullable(),
+  venue: z.string().nullable(),
+  organiser: z.string().nullable(),
+  speakers: z.array(z.string().min(1)),
+  price: z.string().nullable(),
+  eligibility: z.string().nullable(),
+  deadline: z.string().nullable(),
+  registrationUrl: z.string().url().nullable(),
+});
+
+export const originalLinkSchema = z.object({
+  label: z.string().min(1),
+  type: z.enum(["registration", "official", "social", "document", "external"]),
+  url: z.string().url(),
+});
+
+export const sourceContextSchema = z.object({
+  sourceId: z.number().int().positive(),
+  originalTitle: z.string().min(1),
+  contentHash: z.string().regex(/^[a-f0-9]{64}$/),
+  verificationStatus: z.enum(["extracted", "fact-checked", "needs-review"]),
 });
 
 export const storySchema = z.object({
@@ -81,25 +106,41 @@ export const storySchema = z.object({
     .optional(),
   correctionNote: z.string().min(1).optional(),
   readerReady: z.boolean(),
+  event: storyEventSchema.optional(),
+  originalLinks: z.array(originalLinkSchema).optional(),
+  sourceContext: sourceContextSchema.optional(),
 });
 
-export const topicSchema = z.object({
-  id: z.string().min(1),
-  slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
-  title: z.string().min(1),
-  framingHeadline: z.string().min(1),
-  description: z.string().min(1),
-  category: z.string().min(1),
-  storyIds: z.array(z.string().min(1)).min(4),
-  featuredStoryIds: z.array(z.string().min(1)).min(1),
-  keyDisagreement: z.object({
-    label: z.string().min(1),
-    positions: z.array(z.string().min(1)).min(2),
-    sourceIds: z.array(z.string().min(1)).min(2),
-  }),
-  recommendationReason: z.string().min(1),
-  heroImageId: z.string().min(1).optional(),
-});
+export const topicSchema = z
+  .object({
+    id: z.string().min(1),
+    slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+    title: z.string().min(1),
+    framingHeadline: z.string().min(1),
+    description: z.string().min(1),
+    category: z.string().min(1),
+    storyIds: z.array(z.string().min(1)).min(4),
+    featuredStoryIds: z.array(z.string().min(1)).min(1),
+    keyDisagreement: z
+      .object({
+        label: z.string().min(1),
+        positions: z.array(z.string().min(1)).min(2),
+        sourceIds: z.array(z.string().min(1)).min(2),
+      })
+      .optional(),
+    keyContext: z
+      .object({
+        label: z.string().min(1),
+        points: z.array(z.string().min(1)).min(2),
+        sourceIds: z.array(z.string().min(1)).min(1),
+      })
+      .optional(),
+    recommendationReason: z.string().min(1),
+    heroImageId: z.string().min(1).optional(),
+  })
+  .refine((topic) => Boolean(topic.keyDisagreement || topic.keyContext), {
+    message: "Topic requires key disagreement or key context.",
+  });
 
 export const editionSchema = z.object({
   id: z.string().min(1),

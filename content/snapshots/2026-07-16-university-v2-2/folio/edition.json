@@ -1,0 +1,42 @@
+{
+  "id": "apu-edition-022",
+  "editionNumber": 22,
+  "section": "Campus",
+  "date": "2026-07-16",
+  "updatedAt": "2026-07-16T16:00:00Z",
+  "featuredTopicId": "apu-topic-opportunities-innovation",
+  "title": "APU Opportunities & Innovation",
+  "framingHeadline": "From workshops and competitions to recognition and industry partnerships",
+  "primaryStoryIds": [
+    "apu-story-prompt-to-pipeline",
+    "apu-story-acca-accelerate",
+    "apu-story-national-ai-champions",
+    "apu-story-jet-partnership"
+  ],
+  "supportingStoryIds": [
+    "apu-story-muba-hackathon",
+    "apu-story-tedx-room-to-breathe"
+  ],
+  "interlude": {
+    "type": "key-context",
+    "label": "Key context",
+    "points": [
+      {
+        "statement": "Registration details are time-sensitive.",
+        "context": "Check the organiser's link before making travel, payment, or scheduling decisions.",
+        "sourceId": "apu-source-11759"
+      },
+      {
+        "statement": "Announcements are starting points, not independent evaluations.",
+        "context": "Awards, grants, and project claims are presented as reported by APU; performance evidence may follow later.",
+        "sourceId": "apu-source-11729"
+      }
+    ]
+  },
+  "colophon": {
+    "heading": "End of campus edition 022",
+    "storyCount": 6,
+    "updateLabel": "Verified 16 July 2026",
+    "refreshNote": "This finite edition changes only after source and rights review."
+  }
+}
