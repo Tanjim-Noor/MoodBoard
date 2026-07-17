@@ -61,7 +61,7 @@ The layer uses warm paper, deep ink, cobalt, coral, and lavender OKLCH tokens. I
 - `/campus-v2/:topicSlug`
 - `/campus-v2/story/:slug`
 
-These routes use the balanced V2.3.4 treatment without review diagnostics. The original `/campus` route family remains on V2.3.3, and both versions are linked together as “Campus” and “Campus V2”.
+These routes use the balanced V2.3.4 treatment without review diagnostics. The original `/campus` route family retains the first-published V2.2 implementation from commit `b15c071dcb68c4d89ac6e18897de9aa1f28a0845`, and both versions are linked together as “Campus” and “Campus V2”.
 
 ## Validation
 

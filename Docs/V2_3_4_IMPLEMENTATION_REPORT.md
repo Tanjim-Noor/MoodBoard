@@ -2,7 +2,7 @@
 
 ## Outcome
 
-V2.3.4 adds a deterministic artistic adaptive editorial layer without changing protected content. The balanced treatment is published additively under `/campus-v2`; `/campus` remains V2.3.3.
+V2.3.4 adds a deterministic artistic adaptive editorial layer without changing protected content. The balanced treatment is published additively under `/campus-v2`; `/campus` retains the first-published V2.2 implementation from commit `b15c071dcb68c4d89ac6e18897de9aa1f28a0845`.
 
 ## Implemented
 

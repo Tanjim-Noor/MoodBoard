@@ -39,7 +39,7 @@
 
 ## Working rules
 
-- Production `/` and `/story/:slug` remain V2.1 Edition 021. Original Campus stays V2.3.3 under `/campus`; additive Campus V2 uses balanced V2.3.4 under `/campus-v2`; `/reference/v2-1` and legacy story URLs remain compatible.
+- Production `/` and `/story/:slug` remain V2.1 Edition 021. Original Campus uses the first-published V2.2 implementation from commit `b15c071dcb68c4d89ac6e18897de9aa1f28a0845` under `/campus`; additive Campus V2 uses balanced V2.3.4 under `/campus-v2`; `/reference/v2-1` and legacy story URLs remain compatible.
 - Use `codex/` branches for changes; never force-push or discard user work.
 - Keep `Docs/` casing and `Reader View V2.1.png` filename.
 - Keep this file concise; update only durable architecture, commands, snapshot, or release rules.
@@ -52,4 +52,4 @@
 - University refresh commands: `npm run news:inspect`, `npm run news:sync`, `npm run news:validate`, and `npm run news:build-edition`.
 - All 70 Campus originals are approved for this attributed collection. Preserve the separately authorized `/campus` and `/campus-v2` routes; later replacements still require explicit publication approval.
 - Reusable import workflow: `.agents/skills/news-to-moodboard-folio/SKILL.md`.
-- Release source of truth: root `README.md`; V2.3.4 candidate evidence: `Docs/V2_3_4_IMPLEMENTATION_REPORT.md`; production V2.3.3 and earlier evidence remain versioned.
+- Release source of truth: root `README.md`; V2.3.4 candidate evidence: `Docs/V2_3_4_IMPLEMENTATION_REPORT.md`; the V2.3.3 presentation remains available only through its protected review routes.

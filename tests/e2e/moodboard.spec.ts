@@ -73,35 +73,30 @@ test("Root remains the finite V2.1 production edition", async ({ page }) => {
   );
 });
 
-test("Campus V2.3.3 gives every story an approved local image", async ({ page }) => {
+test("Original Campus matches the first published university collection", async ({ page }) => {
   await page.goto("/campus");
   await expect(page.getByRole("heading", { name: "APU Opportunities & Innovation" })).toBeVisible();
-  await expect(page.locator(".v23-primary-sequence article")).toHaveCount(4);
-  await expect(page.locator(".v23-supporting-sequence article")).toHaveCount(2);
-  await page.locator(".v23-edition-index summary").click();
+  await expect(page.locator(".v21-primary-grid article")).toHaveCount(4);
+  await expect(page.locator(".v21-support-grid article")).toHaveCount(2);
   await expect(
     page.getByRole("navigation", { name: "Campus topics" }).getByRole("link"),
   ).toHaveCount(12);
   await settleLocalImages(page);
   const imageSources = await page
-    .locator(".v23-mosaic img")
+    .locator(".v21-mosaic img")
     .evaluateAll((images) => images.map((image) => (image as HTMLImageElement).currentSrc));
   expect(imageSources).toHaveLength(7);
-  expect(imageSources.every((source) => source.includes("/assets/editorial/v2-3-3/"))).toBe(true);
-  await expect(page.locator('.v23-story-card[data-media-mode="image"]')).toHaveCount(6);
-  await expect(page.locator('.v23-story-card[data-media-mode="text-first"]')).toHaveCount(0);
-  await expect(page.locator(".v23-story-card__missing-image")).toHaveCount(0);
+  expect(imageSources.every((source) => source.includes("/assets/editorial/apu-image-"))).toBe(
+    true,
+  );
 });
 
 test("Campus and Campus V2 coexist without replacing the original Campus routes", async ({
   page,
 }) => {
   await page.goto("/campus");
-  await expect(page.locator(".v23-shell")).toHaveAttribute("data-presentation-version", "2.3.3");
-  await expect(page.getByRole("link", { name: "Campus V2", exact: true })).toHaveAttribute(
-    "href",
-    "/campus-v2",
-  );
+  await expect(page.locator(".v21-mosaic")).toBeVisible();
+  await expect(page.locator(".v23-shell")).toHaveCount(0);
 
   await page.goto("/campus-v2");
   await expect(page.locator(".v23-shell")).toHaveAttribute("data-presentation-version", "2.3.4");
@@ -137,7 +132,6 @@ test("Campus and Campus V2 coexist without replacing the original Campus routes"
 
 test("all twelve Campus folios keep finite composition and direct Readers", async ({ page }) => {
   await page.goto("/campus");
-  await page.locator(".v23-edition-index summary").click();
   const topicLinks = page.getByRole("navigation", { name: "Campus topics" }).getByRole("link");
   await expect(topicLinks).toHaveCount(12);
   const topicPaths = await topicLinks.evaluateAll((links) =>
@@ -147,11 +141,8 @@ test("all twelve Campus folios keep finite composition and direct Readers", asyn
   expect(new Set(topicPaths).size).toBe(12);
   for (const topicPath of topicPaths) {
     await page.goto(topicPath);
-    await expect(page.locator(".v23-primary-sequence article")).toHaveCount(4);
-    await expect(page.locator(".v23-supporting-sequence article")).toHaveCount(2);
-    await expect(page.locator('.v23-story-card[data-media-mode="image"]')).toHaveCount(6);
-    await expect(page.locator(".v23-story-card__image img")).toHaveCount(6);
-    await page.locator(".v23-edition-index summary").click();
+    await expect(page.locator(".v21-primary-grid article")).toHaveCount(4);
+    await expect(page.locator(".v21-support-grid article")).toHaveCount(2);
     await expect(
       page.getByRole("navigation", { name: "Campus topics" }).locator('a[aria-current="page"]'),
     ).toHaveCount(1);
@@ -193,13 +184,13 @@ test("Reader, source, save, share, scroll restoration, persistence, and offline 
   await page.getByRole("button", { name: "Share story" }).click();
   await expect(page.getByText(/Story (link copied|shared)|Sharing is unavailable/)).toBeAttached();
 
-  await page.locator(".v23-reader-sources").scrollIntoViewIfNeeded();
-  await expect(page.getByRole("heading", { name: "Plan the practical details" })).toBeVisible();
+  await page.locator(".v21-reader-sources").scrollIntoViewIfNeeded();
+  await expect(page.getByRole("heading", { name: "Plan your next step" })).toBeVisible();
   await expect(page.getByRole("link", { name: /Open registration/ })).toHaveAttribute(
     "href",
     /^https:\/\/youthos\.org/,
   );
-  await expect(page.getByRole("heading", { name: /^Sources \(\d+\)$/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Read the record yourself." })).toBeVisible();
   const source = page.getByRole("link", { name: /^Open source:/ }).first();
   await expect(source).toHaveAttribute("href", /^https:\/\//);
   await expect(source).toHaveAttribute("target", "_blank");
@@ -260,14 +251,14 @@ test("all six university cards route to event and non-event Readers", async ({ p
     "tedx-asia-pacific-u-room-to-breathe-2026",
   ];
   await page.goto("/campus");
-  await expect(page.locator(".v23-story-card")).toHaveCount(6);
+  await expect(page.locator(".v21-primary-grid article, .v21-support-grid article")).toHaveCount(6);
   for (const slug of routes) {
     await page.goto(`/campus/story/${slug}`);
     await expect(page.locator("h1")).toBeVisible();
-    await expect(page.getByRole("heading", { name: /^Sources \(\d+\)$/ })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Read the record yourself." })).toBeVisible();
   }
   await page.goto("/campus/story/apu-jet-engineering-smart-partnership-seed-grant");
-  await expect(page.locator(".v23-block--event")).toHaveCount(0);
+  await expect(page.locator(".v21-reader-event")).toHaveCount(0);
   await page.goto("/campus/story/muba-blockchain-hackathon-2026");
   await expect(page.getByText("Not provided in the announcement").first()).toBeVisible();
 });
@@ -295,7 +286,7 @@ test("keyboard focus, large text, and narrow reflow", async ({ page }) => {
 
   await page.goto("/campus");
   await expect(page.locator("html")).toHaveAttribute("data-text-scale", "large");
-  await expect(page.locator(".v23-primary-sequence")).toHaveCSS("grid-template-columns", /.+/);
+  await expect(page.locator(".v21-primary-grid")).toHaveCSS("grid-template-columns", /.+/);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
     await page.evaluate(() => document.documentElement.clientWidth),
   );
@@ -410,7 +401,7 @@ test("V2.3.3 selected phone composition reaches an image-led first story in one 
   page,
 }) => {
   await page.setViewportSize({ width: 360, height: 800 });
-  await page.goto("/campus");
+  await page.goto("/review/v2-3-3/mosaic/mandatory-image");
   await expect(page.locator(".v23-shell")).toHaveAttribute("data-visual-variant", "selected");
   await expect(page.locator(".v23-shell")).toHaveAttribute("data-presentation-version", "2.3.3");
   await expect(page.locator(".v23-shell")).toHaveAttribute("data-media-policy", "mandatory-image");
@@ -426,7 +417,7 @@ test("V2.3.3 Reader uses B2-Human crop, post-intro pathway and decoded original"
   page,
 }) => {
   await page.setViewportSize({ width: 320, height: 568 });
-  await page.goto("/campus/story/acca-accelerate-programme-2026-briefing");
+  await page.goto("/review/v2-3-3/reader/acca/b2-human");
   await expect(page.locator(".v23-reader-shell")).toHaveAttribute(
     "data-presentation-version",
     "2.3.3",
