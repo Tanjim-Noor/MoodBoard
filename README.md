@@ -2,7 +2,7 @@
 
 ## Campus V2 — V2.3.4 artistic edition
 
-V2.3.4 adds the artistic adaptive editorial layer requested by the V2.2-to-V2.3.3 human review: explicit story briefs, eight art-direction families, separate crop/treatment/composition decisions, three bounded options, and whole-folio novelty control. The balanced treatment is published additively under `/campus-v2`; the original `/campus` experience remains V2.3.3.
+V2.3.4 adds the artistic adaptive editorial layer requested by the V2.2-to-V2.3.3 human review: explicit story briefs, eight art-direction families, separate crop/treatment/composition decisions, three bounded options, and whole-folio novelty control. The balanced treatment is published additively under `/campus-v2`; the original `/campus` experience remains the first-published V2.2 implementation from commit `b15c071dcb68c4d89ac6e18897de9aa1f28a0845`.
 
 - Public V2 routes: `/campus-v2`, `/campus-v2/:topicSlug`, and `/campus-v2/story/:slug`
 - Reference routes: `/review/v2-3-4/reference/:family`
@@ -15,7 +15,7 @@ V2.3.4 adds the artistic adaptive editorial layer requested by the V2.2-to-V2.3.
 
 ## V2.3.3 mandatory-image restoration
 
-V2.3.3 keeps the crop-aware system and removes `text-first` from production. Every Campus story card and every Reader opening now uses an approved local, role-specific image treatment. The selected experience uses the existing `/campus` and `/campus/story/:slug` routes.
+V2.3.3 keeps the crop-aware system and removes `text-first` from its protected review presentation. Every reviewed Campus story card and Reader opening uses an approved local, role-specific image treatment. It does not replace the original `/campus` route family.
 
 - Review routes: `/review/v2-3-3/mosaic/mandatory-image` and `/review/v2-3-3/reader/acca/b2-human`
 - Baseline, final screenshots, crop sheets, states, reviews, and comparisons: `artifacts/v2-3-3/`
@@ -26,9 +26,9 @@ V2.3.3 keeps the crop-aware system and removes `text-first` from production. Eve
 - Validate media and evidence: `npm run images:v2.3.3:validate && npm run screenshots:v2.3.3:check`
 - Full release gate: `npm run validate:v2.3.3`
 
-Campus remains publication-gated. Do not deploy until visual acceptance and explicit publication approval are recorded.
+V2.3.3 remains available for comparison through its protected review routes.
 
-MoodBoard V2.3 is a mobile-first, installable visual-news prototype. It turns a finite dated snapshot into two primary experiences: a context-led Mosaic and a focused Reader with retained sources, event facts, uncertainty, next steps, and correction history. Campus now uses a deterministic adaptive presentation layer: bounded topic atmospheres, ten story variants, semantic Reader blocks, and whole-folio composition are generated and reviewed before the browser renders them.
+MoodBoard V2.3 is a mobile-first, installable visual-news prototype. It turns a finite dated snapshot into two primary experiences: a context-led Mosaic and a focused Reader with retained sources, event facts, uncertainty, next steps, and correction history. The deterministic adaptive presentation layer remains available through versioned review routes and the separate `/campus-v2` publication; the original `/campus` route preserves its first-published implementation.
 
 The active root snapshot remains **2026-07-16-v2-1**, with its original 42-story corpus and Edition 021 experience unchanged. A separate immutable university snapshot, **2026-07-16-university-v2-2**, powers 12 finite Campus folios covering all 70 extracted APSpace announcements. It is a prototype, not a live publisher or automated news feed.
 
