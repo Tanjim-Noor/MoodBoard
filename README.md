@@ -1,5 +1,17 @@
 # MoodBoard Editorial Folio
 
+## V2.3.4 artistic review candidate
+
+V2.3.4 adds the artistic adaptive editorial layer requested by the V2.2-to-V2.3.3 human review: explicit story briefs, eight art-direction families, separate crop/treatment/composition decisions, three bounded options, and whole-folio novelty control. The balanced candidate is available only under `/review/v2-3-4/*`; production `/campus` remains V2.3.3 until explicit human visual acceptance and publication approval.
+
+- Reference routes: `/review/v2-3-4/reference/:family`
+- Option routes: `/review/v2-3-4/folio/:option`
+- Reader routes: `/review/v2-3-4/reader/:storySlug/:option`
+- Artifacts: `artifacts/v2-3-4/`
+- Specification: `Docs/05_MoodBoard_V2.3.4_Design_Specification.md`
+- Implementation report: `Docs/V2_3_4_IMPLEMENTATION_REPORT.md`
+- Build and validate: `npm run art-direction:v2.3.4:build && npm run validate:v2.3.4`
+
 ## V2.3.3 mandatory-image restoration
 
 V2.3.3 keeps the crop-aware system and removes `text-first` from production. Every Campus story card and every Reader opening now uses an approved local, role-specific image treatment. The selected experience uses the existing `/campus` and `/campus/story/:slug` routes.
@@ -82,11 +94,16 @@ npm run images:v2.3.3:validate
 npm run screenshots:v2.3.3
 npm run screenshots:v2.3.3:check
 npm run validate:v2.3.3
+npm run art-direction:v2.3.4:build
+npm run art-direction:v2.3.4:validate
+npm run screenshots:v2.3.4
+npm run screenshots:v2.3.4:check
+npm run validate:v2.3.4
 ```
 
 `npm test` runs the unit/component and full production-browser suites. Coverage includes production and comparison routes, legacy URL compatibility, axe scans, seven responsive sizes, direct navigation, saved-state persistence, visual evidence, and offline reload coverage.
 
-See [Docs/V2_3_3_IMPLEMENTATION_REPORT.md](Docs/V2_3_3_IMPLEMENTATION_REPORT.md) for current results, visual evidence, accessibility notes, and review gates. Earlier evidence remains versioned and unchanged.
+See [Docs/V2_3_4_IMPLEMENTATION_REPORT.md](Docs/V2_3_4_IMPLEMENTATION_REPORT.md) for the current review candidate, evidence, accessibility notes, and gates. V2.3.3 remains the production Campus presentation; earlier evidence remains versioned and unchanged.
 
 ## Content workflow
 

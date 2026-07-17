@@ -12,6 +12,8 @@ import type { ReferenceStory } from "../../content/reference-schema";
 import type { StoryVisualV231 } from "../../content/v2-3-1/visual-schema";
 import type { StoryCropPresentationV232 } from "../../content/v2-3-2/crop-schema";
 import type { MandatoryStoryMediaV233 } from "../../content/v2-3-3/media-schema";
+import { getV234ArtDirection } from "../../content/v2-3-4/data";
+import type { ArtDirectionOption } from "../../content/v2-3-4/art-direction-schema";
 import { tokenPathToCssVariable } from "../../content/v2-3/data";
 import type { StoryPresentationV23 } from "../../content/v2-3/presentation-schema";
 
@@ -38,6 +40,8 @@ export function StoryCardV23({
   onOpen,
   visual,
   presentationVersion = "2.3.1",
+  artDirectionOption = "balanced",
+  storyPath,
 }: {
   story: ReferenceStory;
   presentation: StoryPresentationV23;
@@ -47,9 +51,13 @@ export function StoryCardV23({
   weight: "primary" | "supporting";
   onOpen: () => void;
   visual?: StoryVisualV231 | StoryCropPresentationV232 | MandatoryStoryMediaV233;
-  presentationVersion?: "2.3.1" | "2.3.2" | "2.3.3";
+  presentationVersion?: "2.3.1" | "2.3.2" | "2.3.3" | "2.3.4";
+  artDirectionOption?: ArtDirectionOption;
+  storyPath?: (slug: string) => string;
 }) {
   const asset = repository.images.find((image) => image.id === presentation.storyCardAssetId);
+  const artDirection =
+    presentationVersion === "2.3.4" ? getV234ArtDirection(story.id, artDirectionOption) : undefined;
   const style = {
     "--v23-card-surface": tokenPathToCssVariable(presentation.surfaceToken),
     "--v23-card-accent": tokenPathToCssVariable(presentation.accentToken),
@@ -61,8 +69,15 @@ export function StoryCardV23({
       data-media-mode={visual?.cardMediaMode ?? "crop"}
       data-asset-class={visual?.assetClass ?? "documentary-photo"}
       data-presentation-version={presentationVersion}
+      data-art-direction-family={artDirection?.treatment.family}
+      data-art-direction-option={artDirection?.treatment.option}
+      data-art-silhouette={artDirection?.breakpoints.phone.silhouette}
+      data-image-placement={artDirection?.breakpoints.phone.imagePlacement}
+      data-image-share={artDirection?.breakpoints.phone.imageShare}
+      data-headline-scale={artDirection?.breakpoints.phone.headlineScale}
       style={style}
     >
+      {artDirection && <span className="v234-card__rule" aria-hidden="true" />}
       <div className="v23-story-card__copy">
         <div className="v23-story-card__meta">
           <StoryNumber>{String(number).padStart(2, "0")}</StoryNumber>
@@ -73,7 +88,7 @@ export function StoryCardV23({
         </span>
         <h2>
           <Link
-            to={`${routeBase}/story/${story.slug}`}
+            to={storyPath ? storyPath(story.slug) : `${routeBase}/story/${story.slug}`}
             state={{ fromV23Mosaic: true }}
             onClick={onOpen}
           >
@@ -116,6 +131,11 @@ export function StoryCardV23({
           <span>Text-first edition</span>
         </div>
       ) : null}
+      {artDirection && (
+        <span className="v234-card__source-mark" aria-hidden="true">
+          {artDirection.treatment.family.split("-")[0]}
+        </span>
+      )}
       {presentationVersion === "2.3.1" && (
         <span className="v23-story-card__motif" aria-hidden="true" />
       )}

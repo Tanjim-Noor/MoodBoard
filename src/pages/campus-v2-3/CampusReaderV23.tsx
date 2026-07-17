@@ -14,6 +14,8 @@ import {
 import { v231StoryVisualById } from "../../content/v2-3-1/data";
 import { v232StoryVisualById } from "../../content/v2-3-2/data";
 import { v233StoryVisualById } from "../../content/v2-3-3/data";
+import { getV234ArtDirection } from "../../content/v2-3-4/data";
+import type { ArtDirectionOption } from "../../content/v2-3-4/art-direction-schema";
 import { formatAbsoluteDate, formatRelativeDate, formatSourceRole } from "../../lib/editorial";
 import { updatePreferences, usePreferences } from "../../lib/preferences";
 import { StoryBlocksV23 } from "./StoryBlocksV23";
@@ -26,12 +28,14 @@ export function CampusReaderV23({
   storySlug,
   visualVariant = "selected",
   presentationVersion = "2.3.3",
+  artDirectionOption = "balanced",
 }: {
   repository: FolioRepository;
   homePath: string;
   storySlug?: string;
   visualVariant?: "selected" | "a" | "b";
-  presentationVersion?: "2.3.1" | "2.3.2" | "2.3.3";
+  presentationVersion?: "2.3.1" | "2.3.2" | "2.3.3" | "2.3.4";
+  artDirectionOption?: ArtDirectionOption;
 }) {
   const { slug: routeSlug = "" } = useParams();
   const slug = storySlug ?? routeSlug;
@@ -43,13 +47,17 @@ export function CampusReaderV23({
   const [shareStatus, setShareStatus] = useState("");
   const presentation = story ? v23PresentationByStoryId.get(story.id) : undefined;
   const visual = story
-    ? presentationVersion === "2.3.3"
+    ? presentationVersion === "2.3.3" || presentationVersion === "2.3.4"
       ? v233StoryVisualById.get(story.id)
       : presentationVersion === "2.3.2"
         ? v232StoryVisualById.get(story.id)
         : v231StoryVisualById.get(story.id)
     : undefined;
   const blocks = story ? v23BlocksByStoryId.get(story.id) : undefined;
+  const artDirection =
+    story && presentationVersion === "2.3.4"
+      ? getV234ArtDirection(story.id, artDirectionOption)
+      : undefined;
   const topic = story ? maps.topicById.get(story.topicIds[0] ?? "") : undefined;
   const theme = topic ? v23ThemeByTopicId.get(topic.id) : undefined;
   const sources =
@@ -131,7 +139,13 @@ export function CampusReaderV23({
       data-hero-mode={visual.heroMode}
       data-asset-class={visual.assetClass}
       data-presentation-version={presentationVersion}
-      data-media-policy={presentationVersion === "2.3.3" ? "mandatory-image" : undefined}
+      data-media-policy={
+        presentationVersion === "2.3.3" || presentationVersion === "2.3.4"
+          ? "mandatory-image"
+          : undefined
+      }
+      data-art-direction-family={artDirection?.treatment.family}
+      data-art-direction-option={artDirection?.treatment.option}
       data-source-format={"sourceFormat" in visual ? visual.sourceFormat : undefined}
       data-visual-content={"visualContent" in visual ? visual.visualContent : undefined}
       style={style}
@@ -185,6 +199,11 @@ export function CampusReaderV23({
       <main id="main-content" className="v23-reader">
         <article>
           <header className="v23-reader-opening">
+            {artDirection && (
+              <p className="v234-reader-treatment">
+                {artDirection.treatment.family.replaceAll("-", " ")} · calmer Reader treatment
+              </p>
+            )}
             <div className="v23-reader-folio">
               <span>Edition {String(repository.edition.editionNumber).padStart(3, "0")}</span>
               <span>/</span>
@@ -210,7 +229,11 @@ export function CampusReaderV23({
           {(presentationVersion === "2.3.1" || visual.heroMode !== "text-first") && (
             <figure
               className="v23-reader-hero"
-              data-treatment={presentationVersion === "2.3.3" ? "mandatory-image" : presentation.imageTreatment}
+              data-treatment={
+                presentationVersion === "2.3.3"
+                  ? "mandatory-image"
+                  : (artDirection?.treatment.imageTreatment ?? presentation.imageTreatment)
+              }
             >
               {visual.heroMode === "editorial-pathway" && visualVariant !== "b" ? (
                 <div
@@ -252,11 +275,11 @@ export function CampusReaderV23({
               )}
               {asset && (visual.heroMode !== "editorial-pathway" || visualVariant === "b") && (
                 <figcaption>
-                  {presentationVersion === "2.3.3"
+                  {presentationVersion === "2.3.3" || presentationVersion === "2.3.4"
                     ? "Approved role-specific crop from the original APU record."
                     : presentationVersion === "2.3.2" && story.id === "apu-story-acca-accelerate"
                       ? "Editorial crop from the original APU and ACCA announcement."
-                    : asset.caption}{" "}
+                      : asset.caption}{" "}
                   <span>{asset.attribution}</span>
                 </figcaption>
               )}
@@ -277,7 +300,7 @@ export function CampusReaderV23({
               <figure className="v231-original-record">
                 <EditorialImage
                   asset={asset}
-                  eager={presentationVersion === "2.3.3"}
+                  eager={presentationVersion === "2.3.3" || presentationVersion === "2.3.4"}
                   sizes="(min-width: 52rem) 32rem, 88vw"
                   showCredit={false}
                 />

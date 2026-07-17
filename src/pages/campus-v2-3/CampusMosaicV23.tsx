@@ -19,6 +19,7 @@ import {
 import { v231StoryVisualById, v231TopicVisualById } from "../../content/v2-3-1/data";
 import { v232StoryVisualById, v232TopicVisualById } from "../../content/v2-3-2/data";
 import { v233StoryVisualById, v233TopicVisualById } from "../../content/v2-3-3/data";
+import type { ArtDirectionOption } from "../../content/v2-3-4/art-direction-schema";
 import { getPreferences, updatePreferences } from "../../lib/preferences";
 import { StoryCardV23 } from "./StoryCardV23";
 import "../../styles/reference-v2-1.css";
@@ -31,11 +32,42 @@ function EditionInterludeV23({
   presentationVersion,
 }: {
   repository: FolioRepository;
-  presentationVersion: "2.3.1" | "2.3.2" | "2.3.3";
+  presentationVersion: "2.3.1" | "2.3.2" | "2.3.3" | "2.3.4";
 }) {
+  if (presentationVersion === "2.3.4") {
+    const maps = createFolioMaps(repository);
+    const storyIds = [
+      ...repository.edition.primaryStoryIds,
+      ...repository.edition.supportingStoryIds,
+    ];
+    return (
+      <section className="v23-interlude v234-context" aria-labelledby="v23-interlude-heading">
+        <header>
+          <CategoryLabel>Editorial route map</CategoryLabel>
+          <h2 id="v23-interlude-heading">Choose a route by what you need next.</h2>
+          <p>Learn, qualify, prove, partner, compete, then gather.</p>
+        </header>
+        <ol>
+          {storyIds.map((storyId, index) => {
+            const story = maps.storyById.get(storyId);
+            return story ? (
+              <li key={storyId}>
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <strong>{story.category}</strong>
+                <small>{index < 4 ? "Primary route" : "Next route"}</small>
+              </li>
+            ) : null;
+          })}
+        </ol>
+      </section>
+    );
+  }
   if (presentationVersion === "2.3.3") {
     const maps = createFolioMaps(repository);
-    const storyIds = [...repository.edition.primaryStoryIds, ...repository.edition.supportingStoryIds];
+    const storyIds = [
+      ...repository.edition.primaryStoryIds,
+      ...repository.edition.supportingStoryIds,
+    ];
     return (
       <section className="v23-interlude v233-context" aria-labelledby="v23-interlude-heading">
         <header>
@@ -121,13 +153,17 @@ export function CampusMosaicV23({
   activeEditionSlug,
   visualVariant = "selected",
   presentationVersion = "2.3.3",
+  artDirectionOption = "balanced",
+  storyPath,
 }: {
   repository: FolioRepository;
   homePath: string;
   editionLinks: EditionLink[];
   activeEditionSlug: string;
   visualVariant?: "selected" | "a" | "b";
-  presentationVersion?: "2.3.1" | "2.3.2" | "2.3.3";
+  presentationVersion?: "2.3.1" | "2.3.2" | "2.3.3" | "2.3.4";
+  artDirectionOption?: ArtDirectionOption;
+  storyPath?: (slug: string) => string;
 }) {
   const maps = createFolioMaps(repository);
   const edition = repository.edition;
@@ -135,7 +171,7 @@ export function CampusMosaicV23({
   const theme = v23ThemeByTopicId.get(edition.featuredTopicId);
   const composition = v23CompositionByEditionId.get(edition.id);
   const topicVisual =
-    presentationVersion === "2.3.3"
+    presentationVersion === "2.3.3" || presentationVersion === "2.3.4"
       ? v233TopicVisualById.get(edition.featuredTopicId)
       : presentationVersion === "2.3.2"
         ? v232TopicVisualById.get(edition.featuredTopicId)
@@ -168,7 +204,12 @@ export function CampusMosaicV23({
       data-rhythm={theme.rhythm}
       data-visual-variant={visualVariant}
       data-presentation-version={presentationVersion}
-      data-media-policy={presentationVersion === "2.3.3" ? "mandatory-image" : undefined}
+      data-media-policy={
+        presentationVersion === "2.3.3" || presentationVersion === "2.3.4"
+          ? "mandatory-image"
+          : undefined
+      }
+      data-art-direction-option={presentationVersion === "2.3.4" ? artDirectionOption : undefined}
       style={style}
     >
       <a className="skip-link" href="#main-content">
@@ -217,6 +258,13 @@ export function CampusMosaicV23({
           </p>
         </section>
 
+        {presentationVersion === "2.3.4" && (
+          <aside className="v234-review-banner" aria-label="V2.3.4 review status">
+            <strong>Art direction candidate</strong>
+            <span>{artDirectionOption} option · human acceptance pending</span>
+          </aside>
+        )}
+
         <section className="v23-topic-opener" aria-labelledby="v23-topic-title">
           <div className="v23-topic-opener__copy">
             <CategoryLabel>{topicVisual.kicker}</CategoryLabel>
@@ -258,7 +306,7 @@ export function CampusMosaicV23({
                 MoodBoard Campus
               </div>
             )}
-            {presentationVersion === "2.3.1" && (
+            {(presentationVersion === "2.3.1" || presentationVersion === "2.3.4") && (
               <span className="v23-topic-opener__motif" aria-hidden="true" />
             )}
           </div>
@@ -269,7 +317,7 @@ export function CampusMosaicV23({
             const story = maps.storyById.get(slot.storyId);
             const presentation = v23PresentationByStoryId.get(slot.storyId);
             const visual =
-              presentationVersion === "2.3.3"
+              presentationVersion === "2.3.3" || presentationVersion === "2.3.4"
                 ? v233StoryVisualById.get(slot.storyId)
                 : presentationVersion === "2.3.2"
                   ? v232StoryVisualById.get(slot.storyId)
@@ -287,6 +335,8 @@ export function CampusMosaicV23({
                 onOpen={savePosition}
                 visual={visual}
                 presentationVersion={presentationVersion}
+                artDirectionOption={artDirectionOption}
+                {...(storyPath ? { storyPath } : {})}
               />
             );
           })}
@@ -299,7 +349,7 @@ export function CampusMosaicV23({
             const story = maps.storyById.get(slot.storyId);
             const presentation = v23PresentationByStoryId.get(slot.storyId);
             const visual =
-              presentationVersion === "2.3.3"
+              presentationVersion === "2.3.3" || presentationVersion === "2.3.4"
                 ? v233StoryVisualById.get(slot.storyId)
                 : presentationVersion === "2.3.2"
                   ? v232StoryVisualById.get(slot.storyId)
@@ -317,6 +367,8 @@ export function CampusMosaicV23({
                 onOpen={savePosition}
                 visual={visual}
                 presentationVersion={presentationVersion}
+                artDirectionOption={artDirectionOption}
+                {...(storyPath ? { storyPath } : {})}
               />
             );
           })}

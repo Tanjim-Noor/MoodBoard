@@ -82,9 +82,7 @@ test("Campus V2.3.3 gives every story an approved local image", async ({ page })
     .locator(".v23-mosaic img")
     .evaluateAll((images) => images.map((image) => (image as HTMLImageElement).currentSrc));
   expect(imageSources).toHaveLength(7);
-  expect(imageSources.every((source) => source.includes("/assets/editorial/v2-3-3/"))).toBe(
-    true,
-  );
+  expect(imageSources.every((source) => source.includes("/assets/editorial/v2-3-3/"))).toBe(true);
   await expect(page.locator('.v23-story-card[data-media-mode="image"]')).toHaveCount(6);
   await expect(page.locator('.v23-story-card[data-media-mode="text-first"]')).toHaveCount(0);
   await expect(page.locator(".v23-story-card__missing-image")).toHaveCount(0);
@@ -276,7 +274,66 @@ const axeRoutes = [
   "/not-a-real-route",
   "/reference/v2-1",
   referenceStoryUrl,
+  "/review/v2-3-4/folio/balanced",
+  "/review/v2-3-4/reader/acca-accelerate-programme-2026-briefing/balanced",
+  "/review/v2-3-4/reference/technical-blueprint",
 ];
+
+test("V2.3.4 balanced art direction varies flagship silhouettes and opens the calmer Reader", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto("/review/v2-3-4/folio/balanced");
+  await expect(
+    page.getByText("balanced option · human acceptance pending", { exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.locator('.v23-story-card[data-art-direction-family="technical-blueprint"]'),
+  ).toHaveCount(1);
+  await expect(
+    page.locator('.v23-story-card[data-art-direction-family="qualification-pathway"]'),
+  ).toHaveCount(1);
+  await expect(
+    page.locator('.v23-story-card[data-art-direction-family="achievement-record"]'),
+  ).toHaveCount(1);
+  await expect(
+    page.locator('.v23-story-card[data-art-direction-family="documentary-statement"]'),
+  ).toHaveCount(1);
+  await expect(
+    page.locator('.v23-story-card[data-art-direction-family="deadline-opportunity"]'),
+  ).toHaveCount(1);
+  await expect(
+    page.locator('.v23-story-card[data-art-direction-family="culture-poster"]'),
+  ).toHaveCount(1);
+  const silhouettes = await page
+    .locator(".v23-primary-sequence article")
+    .evaluateAll((cards) => cards.map((card) => card.getAttribute("data-art-silhouette")));
+  expect(new Set(silhouettes).size).toBeGreaterThanOrEqual(3);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  await page.getByRole("link", { name: "A faster route toward ACCA qualification" }).click();
+  await expect(page).toHaveURL(
+    /\/review\/v2-3-4\/reader\/acca-accelerate-programme-2026-briefing\/balanced$/,
+  );
+  await expect(
+    page.getByText("qualification pathway · calmer Reader treatment", { exact: true }),
+  ).toBeVisible();
+  await expect(page.locator(".v23-reader-hero img")).toHaveCount(1);
+  await expect(page.getByText("Original APU announcement", { exact: true })).toBeVisible();
+});
+
+test("V2.3.4 exposes all reference families and three bounded folio options", async ({ page }) => {
+  for (const option of ["restrained", "balanced", "expressive"]) {
+    await page.goto(`/review/v2-3-4/folio/${option}`);
+    await expect(
+      page.getByText(`${option} option · human acceptance pending`, { exact: true }),
+    ).toBeVisible();
+  }
+  await page.goto("/review/v2-3-4/reference/technical-blueprint");
+  await expect(page.getByRole("heading", { name: "technical blueprint" })).toBeVisible();
+  await expect(
+    page.getByRole("navigation", { name: "Reference treatments" }).getByRole("link"),
+  ).toHaveCount(8);
+});
 
 for (const viewport of [
   { width: 320, height: 568 },
@@ -316,7 +373,9 @@ test("V2.3.3 selected phone composition reaches an image-led first story in one 
   await expect(page.locator(".v23-story-card__image img").first()).toBeVisible();
 });
 
-test("V2.3.3 Reader uses B2-Human crop, post-intro pathway and decoded original", async ({ page }) => {
+test("V2.3.3 Reader uses B2-Human crop, post-intro pathway and decoded original", async ({
+  page,
+}) => {
   await page.setViewportSize({ width: 320, height: 568 });
   await page.goto("/campus/story/acca-accelerate-programme-2026-briefing");
   await expect(page.locator(".v23-reader-shell")).toHaveAttribute(
@@ -340,7 +399,11 @@ test("V2.3.3 Reader uses B2-Human crop, post-intro pathway and decoded original"
   await expect(page.locator(".v231-original-record figcaption")).toContainText(
     "Original APU announcement",
   );
-  expect(await page.locator(".v231-original-record img").evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+  expect(
+    await page
+      .locator(".v231-original-record img")
+      .evaluate((image) => (image as HTMLImageElement).naturalWidth),
+  ).toBeGreaterThan(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
 });
 

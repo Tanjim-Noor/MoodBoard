@@ -2,8 +2,8 @@
 
 ## Canonical references
 
-- Product specification: `Docs/05_MoodBoard_V2.3.3_Design_Specification.md`
-- Decision history: `Docs/04_MoodBoard_V1_to_V2.3.3_Design_History.md`
+- Product specification: `Docs/05_MoodBoard_V2.3.4_Design_Specification.md`
+- Decision history: `Docs/04_MoodBoard_V1_to_V2.3.4_Design_History.md`
 - Visual references: `Docs/Mosaic View V2.1.png` and `Docs/Reader View V2.1.png`
 - Master build brief: `Docs/MoodBoard_Codex_PWA_Master_Prompt.md`
 - V2.2 university approval and rights brief: `Docs/UNIVERSITY_NEWS_APPROVAL_BRIEF.md`
@@ -23,6 +23,7 @@
 
 - Active root snapshot: `content/snapshots/2026-07-16-v2-1`; pointer: `content/current.json`.
 - Active Campus visual presentation: `content/presentation/2026-07-17-v2-3-3`; selected review routes: `/review/v2-3-3/*`.
+- V2.3.4 artistic candidate: `content/presentation/2026-07-17-v2-3-4`; protected review routes: `/review/v2-3-4/*`. Do not promote without explicit human visual acceptance.
 - Additive Campus snapshot: `content/snapshots/2026-07-16-university-v2-2`; routes: `/campus`, `/campus/:topicSlug`, and `/campus/story/:slug`.
 - Campus V2.3 presentation root: `content/presentation/2026-07-17-v2-3`; regenerate it with `npm run presentation:build`, never hand-edit generated records.
 - The base `content/snapshots/2026-07-16` and all published snapshots are immutable; create a new dated or revision folder for later editorial changes.
@@ -46,7 +47,9 @@
 - Test commands: `npm run test:unit`, `npm run test:e2e`, `npm run test:a11y`, and `npm run test:visual`.
 - V2.3.3 commands: `npm run images:v2.3.3:build`, `npm run images:v2.3.3:validate`, `npm run screenshots:v2.3.3`, and `npm run screenshots:v2.3.3:check`.
 - V2.3.3 release gate: `npm run validate:v2.3.3`; human visual acceptance and publication approval remain separate required gates.
+- V2.3.4 commands: `npm run art-direction:v2.3.4:build`, `npm run art-direction:v2.3.4:validate`, `npm run screenshots:v2.3.4`, and `npm run screenshots:v2.3.4:check`.
+- V2.3.4 review gate: `npm run validate:v2.3.4`; production Campus remains V2.3.3 until human acceptance and publication approval.
 - University refresh commands: `npm run news:inspect`, `npm run news:sync`, `npm run news:validate`, and `npm run news:build-edition`.
 - All 70 Campus originals are approved for this attributed collection. Do not deploy the Campus collection until visual acceptance and explicit publication approval are recorded.
 - Reusable import workflow: `.agents/skills/news-to-moodboard-folio/SKILL.md`.
-- Release source of truth: root `README.md`; V2.3.3 evidence: `Docs/V2_3_3_IMPLEMENTATION_REPORT.md`; earlier evidence remains versioned.
+- Release source of truth: root `README.md`; V2.3.4 candidate evidence: `Docs/V2_3_4_IMPLEMENTATION_REPORT.md`; production V2.3.3 and earlier evidence remain versioned.
