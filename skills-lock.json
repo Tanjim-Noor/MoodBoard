@@ -1,6 +1,12 @@
 {
   "version": 1,
   "skills": {
+    "artist-frontend-polish": {
+      "source": "dadsfda/my_skills",
+      "sourceType": "github",
+      "skillPath": "artist-frontend-polish/SKILL.md",
+      "computedHash": "d02bbf810f24d043000268114cbec3b717c3ba51cac0f08b17ebd58e96af5d07"
+    },
     "color-expert": {
       "source": "meodai/skill.color-expert",
       "sourceType": "github",
