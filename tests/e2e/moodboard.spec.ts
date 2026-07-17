@@ -12,6 +12,7 @@ const rootStoryUrl = `/story/${referenceStorySlug}`;
 const campusStorySlug = "prompt-to-pipeline-agentic-data-science-google-cloud";
 const campusStoryHeadline = "Build an agentic data workflow with Google Cloud";
 const campusStoryUrl = `/campus/story/${campusStorySlug}`;
+const campusV2StoryUrl = `/campus-v2/story/${campusStorySlug}`;
 
 async function settleLocalImages(page: Page) {
   for (const image of await page.locator("img").all()) {
@@ -66,6 +67,10 @@ test("Root remains the finite V2.1 production edition", async ({ page }) => {
     "href",
     "/campus",
   );
+  await expect(page.getByRole("link", { name: "Campus V2", exact: true })).toHaveAttribute(
+    "href",
+    "/campus-v2",
+  );
 });
 
 test("Campus V2.3.3 gives every story an approved local image", async ({ page }) => {
@@ -86,6 +91,48 @@ test("Campus V2.3.3 gives every story an approved local image", async ({ page })
   await expect(page.locator('.v23-story-card[data-media-mode="image"]')).toHaveCount(6);
   await expect(page.locator('.v23-story-card[data-media-mode="text-first"]')).toHaveCount(0);
   await expect(page.locator(".v23-story-card__missing-image")).toHaveCount(0);
+});
+
+test("Campus and Campus V2 coexist without replacing the original Campus routes", async ({
+  page,
+}) => {
+  await page.goto("/campus");
+  await expect(page.locator(".v23-shell")).toHaveAttribute("data-presentation-version", "2.3.3");
+  await expect(page.getByRole("link", { name: "Campus V2", exact: true })).toHaveAttribute(
+    "href",
+    "/campus-v2",
+  );
+
+  await page.goto("/campus-v2");
+  await expect(page.locator(".v23-shell")).toHaveAttribute("data-presentation-version", "2.3.4");
+  await expect(page.getByRole("link", { name: "Campus", exact: true })).toHaveAttribute(
+    "href",
+    "/campus",
+  );
+  await expect(page.getByRole("link", { name: "Campus V2", exact: true })).toHaveAttribute(
+    "aria-current",
+    "page",
+  );
+  await expect(page.getByText("Art direction candidate", { exact: true })).toHaveCount(0);
+  await page.locator(".v23-edition-index summary").click();
+  const topicPaths = await page
+    .getByRole("navigation", { name: "Campus topics" })
+    .getByRole("link")
+    .evaluateAll((links) =>
+      links.map((link) => new URL((link as HTMLAnchorElement).href).pathname),
+    );
+  expect(topicPaths).toHaveLength(12);
+  expect(topicPaths.every((pathName) => pathName.startsWith("/campus-v2"))).toBe(true);
+
+  await page.getByRole("link", { name: campusStoryHeadline }).click();
+  await expect(page).toHaveURL(campusV2StoryUrl);
+  await expect(page.locator(".v23-reader-shell")).toHaveAttribute(
+    "data-presentation-version",
+    "2.3.4",
+  );
+  await expect(page.getByText(/calmer Reader treatment/)).toHaveCount(0);
+  await page.getByRole("button", { name: "Back to Mosaic" }).click();
+  await expect(page).toHaveURL(/\/campus-v2$/);
 });
 
 test("all twelve Campus folios keep finite composition and direct Readers", async ({ page }) => {
@@ -258,6 +305,7 @@ const axeRoutes = [
   "/",
   rootStoryUrl,
   "/campus",
+  "/campus-v2",
   "/campus/ai-digital-futures",
   campusStoryUrl,
   "/campus/story/acca-accelerate-programme-2026-briefing",
@@ -265,6 +313,7 @@ const axeRoutes = [
   "/campus/story/apu-jet-engineering-smart-partnership-seed-grant",
   "/campus/story/muba-blockchain-hackathon-2026",
   "/campus/story/tedx-asia-pacific-u-room-to-breathe-2026",
+  "/campus-v2/story/prompt-to-pipeline-agentic-data-science-google-cloud",
   legacyStoryUrl,
   "/topics",
   "/saved",

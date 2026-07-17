@@ -2,7 +2,7 @@
 
 ## Outcome
 
-V2.3.4 adds a deterministic artistic adaptive editorial layer without changing protected production routes or content. The balanced candidate is available for human review; `/campus` remains V2.3.3.
+V2.3.4 adds a deterministic artistic adaptive editorial layer without changing protected content. The balanced treatment is published additively under `/campus-v2`; `/campus` remains V2.3.3.
 
 ## Implemented
 
@@ -15,6 +15,7 @@ V2.3.4 adds a deterministic artistic adaptive editorial layer without changing p
 - Calmer Reader opening with preserved original-record evidence
 - Scoped OKLCH palette, responsive behavior, reduced motion, focus, and contrast support
 - Screenshot capture and evidence validation for 47 artistic records
+- Additive Campus V2 Mosaic, topic, and Reader routes with paired “Campus” and “Campus V2” navigation
 
 ## Key files
 
@@ -43,4 +44,4 @@ The six-worker Windows run exposed intermittent screenshot-file contention and s
 
 ## Release state
 
-No deployment or production promotion occurred. Human artistic acceptance and Campus publication approval remain pending.
+The user authorized deployment of the additive `/campus-v2` route family on 18 July 2026. The original `/campus` experience was not replaced. Broader human artistic acceptance remains pending.

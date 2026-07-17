@@ -155,6 +155,9 @@ export function CampusMosaicV23({
   presentationVersion = "2.3.3",
   artDirectionOption = "balanced",
   storyPath,
+  campusVersion = "current",
+  showArtDirectionStatus = false,
+  rememberScroll = true,
 }: {
   repository: FolioRepository;
   homePath: string;
@@ -164,6 +167,9 @@ export function CampusMosaicV23({
   presentationVersion?: "2.3.1" | "2.3.2" | "2.3.3" | "2.3.4";
   artDirectionOption?: ArtDirectionOption;
   storyPath?: (slug: string) => string;
+  campusVersion?: "current" | "v2";
+  showArtDirectionStatus?: boolean;
+  rememberScroll?: boolean;
 }) {
   const maps = createFolioMaps(repository);
   const edition = repository.edition;
@@ -186,15 +192,19 @@ export function CampusMosaicV23({
   } as CSSProperties;
 
   useEffect(() => {
-    document.title = `${edition.title} · Campus · MoodBoard`;
-    const saved = getPreferences().campusMosaicScroll;
-    if (saved) requestAnimationFrame(() => window.scrollTo({ top: saved }));
+    document.title = `${edition.title} · ${campusVersion === "v2" ? "Campus V2" : "Campus"} · MoodBoard`;
+    if (rememberScroll) {
+      const saved = getPreferences().campusMosaicScroll;
+      if (saved) requestAnimationFrame(() => window.scrollTo({ top: saved }));
+    }
     return () => {
       document.title = "MoodBoard";
     };
-  }, [edition.title]);
+  }, [campusVersion, edition.title, rememberScroll]);
 
-  const savePosition = () => updatePreferences({ campusMosaicScroll: window.scrollY });
+  const savePosition = () => {
+    if (rememberScroll) updatePreferences({ campusMosaicScroll: window.scrollY });
+  };
   return (
     <div
       className="v23-shell"
@@ -218,8 +228,17 @@ export function CampusMosaicV23({
       <ReferenceHeader homePath={homePath} />
       <main id="main-content" className="v23-mosaic">
         <nav className="v23-category-rail" aria-label="Edition categories">
-          <Link to={homePath} aria-current="page">
+          <Link
+            to={campusVersion === "current" ? homePath : "/campus"}
+            aria-current={campusVersion === "current" ? "page" : undefined}
+          >
             Campus
+          </Link>
+          <Link
+            to={campusVersion === "v2" ? homePath : "/campus-v2"}
+            aria-current={campusVersion === "v2" ? "page" : undefined}
+          >
+            Campus V2
           </Link>
           <Link to="/">For You</Link>
           {visualVariant === "b" && <span>{topic.category}</span>}
@@ -258,7 +277,7 @@ export function CampusMosaicV23({
           </p>
         </section>
 
-        {presentationVersion === "2.3.4" && (
+        {presentationVersion === "2.3.4" && showArtDirectionStatus && (
           <aside className="v234-review-banner" aria-label="V2.3.4 review status">
             <strong>Art direction candidate</strong>
             <span>{artDirectionOption} option · human acceptance pending</span>

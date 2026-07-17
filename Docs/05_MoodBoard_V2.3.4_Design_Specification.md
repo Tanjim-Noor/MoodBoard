@@ -55,6 +55,14 @@ The layer uses warm paper, deep ink, cobalt, coral, and lavender OKLCH tokens. I
 - `/review/v2-3-4/folio/:option`
 - `/review/v2-3-4/reader/:storySlug/:option`
 
+## Additive public routes
+
+- `/campus-v2`
+- `/campus-v2/:topicSlug`
+- `/campus-v2/story/:slug`
+
+These routes use the balanced V2.3.4 treatment without review diagnostics. The original `/campus` route family remains on V2.3.3, and both versions are linked together as “Campus” and “Campus V2”.
+
 ## Validation
 
 Run `npm run validate:v2.3.4`. The gate covers deterministic generation, schema and Composer checks, content/media validation, TypeScript, lint, formatting, unit, browser, accessibility, visual evidence, and production build. Human visual acceptance and publication approval remain separate.

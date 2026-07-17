@@ -1,9 +1,10 @@
 # MoodBoard Editorial Folio
 
-## V2.3.4 artistic review candidate
+## Campus V2 — V2.3.4 artistic edition
 
-V2.3.4 adds the artistic adaptive editorial layer requested by the V2.2-to-V2.3.3 human review: explicit story briefs, eight art-direction families, separate crop/treatment/composition decisions, three bounded options, and whole-folio novelty control. The balanced candidate is available only under `/review/v2-3-4/*`; production `/campus` remains V2.3.3 until explicit human visual acceptance and publication approval.
+V2.3.4 adds the artistic adaptive editorial layer requested by the V2.2-to-V2.3.3 human review: explicit story briefs, eight art-direction families, separate crop/treatment/composition decisions, three bounded options, and whole-folio novelty control. The balanced treatment is published additively under `/campus-v2`; the original `/campus` experience remains V2.3.3.
 
+- Public V2 routes: `/campus-v2`, `/campus-v2/:topicSlug`, and `/campus-v2/story/:slug`
 - Reference routes: `/review/v2-3-4/reference/:family`
 - Option routes: `/review/v2-3-4/folio/:option`
 - Reader routes: `/review/v2-3-4/reader/:storySlug/:option`
@@ -31,7 +32,7 @@ MoodBoard V2.3 is a mobile-first, installable visual-news prototype. It turns a 
 
 The active root snapshot remains **2026-07-16-v2-1**, with its original 42-story corpus and Edition 021 experience unchanged. A separate immutable university snapshot, **2026-07-16-university-v2-2**, powers 12 finite Campus folios covering all 70 extracted APSpace announcements. It is a prototype, not a live publisher or automated news feed.
 
-Edition 021 remains at `/` and `/story/:slug`, with an additive Campus navigation link. Campus Edition 022 starts at `/campus`, additional finite topics use `/campus/:topicSlug`, and all 70 Readers use `/campus/story/:slug`. The protected `/reference/v2-1` routes remain stable comparison aliases, and legacy story URLs continue to resolve through the compatibility Reader. Public deployment remains gated by visual acceptance and explicit publication approval.
+Edition 021 remains at `/` and `/story/:slug`, with additive Campus navigation links. Campus Edition 022 remains at `/campus`, while the balanced V2.3.4 edition is available separately at `/campus-v2`; both expose the same 12 finite folios and 70 direct Readers without replacing one another. The protected `/reference/v2-1` routes remain stable comparison aliases, and legacy story URLs continue to resolve through the compatibility Reader.
 
 ## Product shape
 

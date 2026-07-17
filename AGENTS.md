@@ -23,7 +23,7 @@
 
 - Active root snapshot: `content/snapshots/2026-07-16-v2-1`; pointer: `content/current.json`.
 - Active Campus visual presentation: `content/presentation/2026-07-17-v2-3-3`; selected review routes: `/review/v2-3-3/*`.
-- V2.3.4 artistic candidate: `content/presentation/2026-07-17-v2-3-4`; protected review routes: `/review/v2-3-4/*`. Do not promote without explicit human visual acceptance.
+- V2.3.4 artistic presentation: `content/presentation/2026-07-17-v2-3-4`; public additive routes: `/campus-v2`, `/campus-v2/:topicSlug`, and `/campus-v2/story/:slug`; protected reviews: `/review/v2-3-4/*`.
 - Additive Campus snapshot: `content/snapshots/2026-07-16-university-v2-2`; routes: `/campus`, `/campus/:topicSlug`, and `/campus/story/:slug`.
 - Campus V2.3 presentation root: `content/presentation/2026-07-17-v2-3`; regenerate it with `npm run presentation:build`, never hand-edit generated records.
 - The base `content/snapshots/2026-07-16` and all published snapshots are immutable; create a new dated or revision folder for later editorial changes.
@@ -39,7 +39,7 @@
 
 ## Working rules
 
-- Production `/` and `/story/:slug` remain V2.1 Edition 021. Twelve Campus folios are isolated under `/campus`; `/reference/v2-1` and legacy story URLs remain compatible.
+- Production `/` and `/story/:slug` remain V2.1 Edition 021. Original Campus stays V2.3.3 under `/campus`; additive Campus V2 uses balanced V2.3.4 under `/campus-v2`; `/reference/v2-1` and legacy story URLs remain compatible.
 - Use `codex/` branches for changes; never force-push or discard user work.
 - Keep `Docs/` casing and `Reader View V2.1.png` filename.
 - Keep this file concise; update only durable architecture, commands, snapshot, or release rules.
@@ -48,8 +48,8 @@
 - V2.3.3 commands: `npm run images:v2.3.3:build`, `npm run images:v2.3.3:validate`, `npm run screenshots:v2.3.3`, and `npm run screenshots:v2.3.3:check`.
 - V2.3.3 release gate: `npm run validate:v2.3.3`; human visual acceptance and publication approval remain separate required gates.
 - V2.3.4 commands: `npm run art-direction:v2.3.4:build`, `npm run art-direction:v2.3.4:validate`, `npm run screenshots:v2.3.4`, and `npm run screenshots:v2.3.4:check`.
-- V2.3.4 review gate: `npm run validate:v2.3.4`; production Campus remains V2.3.3 until human acceptance and publication approval.
+- V2.3.4 gate: `npm run validate:v2.3.4`; the user authorized additive `/campus-v2` publication on 2026-07-18 without replacing `/campus`.
 - University refresh commands: `npm run news:inspect`, `npm run news:sync`, `npm run news:validate`, and `npm run news:build-edition`.
-- All 70 Campus originals are approved for this attributed collection. Do not deploy the Campus collection until visual acceptance and explicit publication approval are recorded.
+- All 70 Campus originals are approved for this attributed collection. Preserve the separately authorized `/campus` and `/campus-v2` routes; later replacements still require explicit publication approval.
 - Reusable import workflow: `.agents/skills/news-to-moodboard-folio/SKILL.md`.
 - Release source of truth: root `README.md`; V2.3.4 candidate evidence: `Docs/V2_3_4_IMPLEMENTATION_REPORT.md`; production V2.3.3 and earlier evidence remain versioned.

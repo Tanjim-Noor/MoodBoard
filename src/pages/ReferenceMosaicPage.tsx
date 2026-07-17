@@ -188,7 +188,12 @@ export function ReferenceMosaicPage({
   const categoryLinks = [
     { label: edition.section, to: homePath },
     ...(routeBase === "/campus" ? [{ label: "For You", to: "/" }] : []),
-    ...(routeBase === "" ? [{ label: "Campus", to: "/campus" }] : []),
+    ...(routeBase === ""
+      ? [
+          { label: "Campus", to: "/campus" },
+          { label: "Campus V2", to: "/campus-v2" },
+        ]
+      : []),
     ...secondaryCategoryLinks,
   ];
   const isCampus = routeBase === "/campus";

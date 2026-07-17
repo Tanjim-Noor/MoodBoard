@@ -29,6 +29,8 @@ export function CampusReaderV23({
   visualVariant = "selected",
   presentationVersion = "2.3.3",
   artDirectionOption = "balanced",
+  campusName = "Campus",
+  showArtDirectionLabel = false,
 }: {
   repository: FolioRepository;
   homePath: string;
@@ -36,6 +38,8 @@ export function CampusReaderV23({
   visualVariant?: "selected" | "a" | "b";
   presentationVersion?: "2.3.1" | "2.3.2" | "2.3.3" | "2.3.4";
   artDirectionOption?: ArtDirectionOption;
+  campusName?: "Campus" | "Campus V2";
+  showArtDirectionLabel?: boolean;
 }) {
   const { slug: routeSlug = "" } = useParams();
   const slug = storySlug ?? routeSlug;
@@ -158,7 +162,11 @@ export function CampusReaderV23({
           <button type="button" onClick={goBack} aria-label="Back to Mosaic">
             <ArrowLeft aria-hidden="true" size={20} />
           </button>
-          <Link to={homePath} className="v23-reader-wordmark" aria-label="MoodBoard Campus home">
+          <Link
+            to={homePath}
+            className="v23-reader-wordmark"
+            aria-label={`MoodBoard ${campusName} home`}
+          >
             MoodBoard <span aria-hidden="true">◆</span>
           </Link>
           <div className="v23-reader-header__actions">
@@ -199,7 +207,7 @@ export function CampusReaderV23({
       <main id="main-content" className="v23-reader">
         <article>
           <header className="v23-reader-opening">
-            {artDirection && (
+            {artDirection && showArtDirectionLabel && (
               <p className="v234-reader-treatment">
                 {artDirection.treatment.family.replaceAll("-", " ")} · calmer Reader treatment
               </p>

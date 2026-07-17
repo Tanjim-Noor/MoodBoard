@@ -127,6 +127,7 @@ export function V234FolioReviewPage() {
       activeEditionSlug={universityEditionLinks.at(0)?.slug ?? ""}
       presentationVersion="2.3.4"
       artDirectionOption={option}
+      showArtDirectionStatus
       storyPath={(slug) => `/review/v2-3-4/reader/${slug}/${option}`}
     />
   );
@@ -145,6 +146,7 @@ export function V234ReaderReviewPage() {
       storySlug={storySlug}
       presentationVersion="2.3.4"
       artDirectionOption={option}
+      showArtDirectionLabel
     />
   );
 }

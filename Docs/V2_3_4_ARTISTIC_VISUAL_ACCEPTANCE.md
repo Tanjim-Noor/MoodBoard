@@ -22,7 +22,7 @@ The balanced candidate restores compositional variety, uses images as editorial 
 ## Human decisions
 
 - Human artistic visual acceptance: **pending**
-- Campus publication approval: **pending**
-- Production promotion: **not performed**
+- Additive `/campus-v2` publication authorization: **approved by the user on 18 July 2026**
+- Replacement of original `/campus`: **not authorized and not performed**
 
-Reviewers should inspect the eight reference routes, all three folio options, the six flagship Reader openings, and the 360/768 contact sheets under `artifacts/v2-3-4/` before recording acceptance.
+The public V2 route uses the balanced treatment without review diagnostics. Reviewers can still inspect the eight reference routes, all three folio options, the six flagship Reader openings, and the 360/768 contact sheets under `artifacts/v2-3-4/` before recording broader artistic acceptance.

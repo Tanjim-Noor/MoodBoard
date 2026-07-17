@@ -25,4 +25,4 @@ MoodBoard remains a static-first, finite Editorial Folio with direct Mosaic-to-R
 
 ## Current status
 
-The balanced V2.3.4 candidate is available under protected `/review/v2-3-4/*` routes. Earlier documents, artifacts, snapshots, and production routes remain unchanged.
+The balanced V2.3.4 treatment remains available under protected `/review/v2-3-4/*` routes and is also published additively as Campus V2 under `/campus-v2`. The original `/campus` route remains V2.3.3; earlier documents, artifacts, snapshots, and root production routes remain unchanged.
