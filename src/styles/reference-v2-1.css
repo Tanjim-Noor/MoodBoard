@@ -98,10 +98,15 @@
 
 .v21-category-rail {
   display: flex;
+  width: min(100%, 60rem);
+  margin: 0 auto;
   gap: 1.35rem;
   overflow-x: auto;
   padding: 0 0.75rem;
   border-bottom: 1px solid var(--v21-rule);
+  color: var(--v21-ink);
+  background: var(--v21-paper);
+  font-family: Inter, system-ui, sans-serif;
   scrollbar-width: none;
 }
 
@@ -110,6 +115,7 @@
   padding: 0.8rem 0 0.7rem;
   font-size: 0.78rem;
   font-weight: 700;
+  color: inherit;
   text-decoration: none;
 }
 

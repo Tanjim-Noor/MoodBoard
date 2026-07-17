@@ -2,6 +2,7 @@ import { format } from "date-fns";
 import { ArrowRight, Sparkles } from "lucide-react";
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
+import { EditionCategoryRail } from "../components/EditionCategoryRail";
 import { EditorialImage } from "../components/EditorialImage";
 import {
   BlueEditorialStroke,
@@ -19,13 +20,6 @@ import { referenceRepository } from "../content/reference-data";
 import type { ReferenceStory } from "../content/reference-schema";
 import { getPreferences, updatePreferences } from "../lib/preferences";
 import "../styles/reference-v2-1.css";
-
-const secondaryCategoryLinks = [
-  { label: "Tech", to: "/topics" },
-  { label: "World", to: "/topics" },
-  { label: "Culture", to: "/topics" },
-  { label: "Business", to: "/topics" },
-];
 
 const storyPath = (routeBase: string, slug: string) =>
   routeBase ? `${routeBase}/story/${slug}` : `/story/${slug}`;
@@ -185,17 +179,6 @@ export function ReferenceMosaicPage({
   const supportingStories = edition.supportingStoryIds.map((id) => maps.storyById.get(id)!);
   const cover = maps.imageById.get(topic.heroImageId!)!;
   const homePath = homePathOverride ?? (routeBase || "/");
-  const categoryLinks = [
-    { label: edition.section, to: homePath },
-    ...(routeBase === "/campus" ? [{ label: "For You", to: "/" }] : []),
-    ...(routeBase === ""
-      ? [
-          { label: "Campus", to: "/campus" },
-          { label: "Campus V2", to: "/campus-v2" },
-        ]
-      : []),
-    ...secondaryCategoryLinks,
-  ];
   const isCampus = routeBase === "/campus";
   const isProduction = routeBase === "" || isCampus;
 
@@ -223,15 +206,8 @@ export function ReferenceMosaicPage({
         Skip to main content
       </a>
       <ReferenceHeader homePath={homePath} />
+      <EditionCategoryRail current={isCampus ? "campus" : "for-you"} />
       <main id="main-content" className="v21-mosaic">
-        <nav className="v21-category-rail" aria-label="Edition categories">
-          {categoryLinks.map(({ label, to }, index) => (
-            <Link key={label} to={to} aria-current={index === 0 ? "page" : undefined}>
-              {label}
-            </Link>
-          ))}
-        </nav>
-
         {isCampus && editionLinks.length > 0 && (
           <nav className="v21-campus-topic-nav" aria-label="Campus topics">
             {editionLinks.map((link) => (

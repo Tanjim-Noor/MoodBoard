@@ -40,6 +40,7 @@
 ## Working rules
 
 - Production `/` and `/story/:slug` remain V2.1 Edition 021. Original Campus uses the first-published V2.2 implementation from commit `b15c071dcb68c4d89ac6e18897de9aa1f28a0845` under `/campus`; additive Campus V2 uses balanced V2.3.4 under `/campus-v2`; `/reference/v2-1` and legacy story URLs remain compatible.
+- The root edition-category navigation is canonical across `/`, `/campus`, and `/campus-v2`: `For You`, `Campus`, `Campus V2`, `Tech`, `World`, `Culture`, `Business`; only the active item changes.
 - Use `codex/` branches for changes; never force-push or discard user work.
 - Keep `Docs/` casing and `Reader View V2.1.png` filename.
 - Keep this file concise; update only durable architecture, commands, snapshot, or release rules.

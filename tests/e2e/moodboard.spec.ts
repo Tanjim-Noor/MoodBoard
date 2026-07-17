@@ -73,6 +73,43 @@ test("Root remains the finite V2.1 production edition", async ({ page }) => {
   );
 });
 
+test("edition categories use the root navigation contract on every public edition", async ({
+  page,
+}) => {
+  const expectedLabels = ["For You", "Campus", "Campus V2", "Tech", "World", "Culture", "Business"];
+  const routes = [
+    { path: "/", active: "For You" },
+    { path: "/campus", active: "Campus" },
+    { path: "/campus-v2", active: "Campus V2" },
+  ];
+  let baselineStyle: Record<string, string> | undefined;
+
+  for (const route of routes) {
+    await page.goto(route.path);
+    const navigation = page.getByRole("navigation", { name: "Edition categories" });
+    await expect(navigation).toHaveClass("v21-category-rail");
+    await expect(navigation.getByRole("link")).toHaveText(expectedLabels);
+    await expect(navigation.locator('a[aria-current="page"]')).toHaveText(route.active);
+
+    const style = await navigation.evaluate((element) => {
+      const navigationStyle = getComputedStyle(element);
+      const linkStyle = getComputedStyle(element.querySelector('a[href="/topics"]')!);
+      return {
+        backgroundColor: navigationStyle.backgroundColor,
+        borderBottomWidth: navigationStyle.borderBottomWidth,
+        display: navigationStyle.display,
+        fontFamily: navigationStyle.fontFamily,
+        gap: navigationStyle.gap,
+        linkFontSize: linkStyle.fontSize,
+        linkFontWeight: linkStyle.fontWeight,
+        paddingLeft: navigationStyle.paddingLeft,
+      };
+    });
+    baselineStyle ??= style;
+    expect(style).toEqual(baselineStyle);
+  }
+});
+
 test("Original Campus matches the first published university collection", async ({ page }) => {
   await page.goto("/campus");
   await expect(page.getByRole("heading", { name: "APU Opportunities & Innovation" })).toBeVisible();

@@ -2,6 +2,7 @@ import { format } from "date-fns";
 import { ChevronDown, Sparkles } from "lucide-react";
 import { useEffect, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
+import { EditionCategoryRail } from "../../components/EditionCategoryRail";
 import { EditorialImage } from "../../components/EditorialImage";
 import { CropAwareEditorialImage } from "../../components/CropAwareEditorialImage";
 import {
@@ -226,24 +227,8 @@ export function CampusMosaicV23({
         Skip to main content
       </a>
       <ReferenceHeader homePath={homePath} />
+      <EditionCategoryRail current={campusVersion === "v2" ? "campus-v2" : "campus"} />
       <main id="main-content" className="v23-mosaic">
-        <nav className="v23-category-rail" aria-label="Edition categories">
-          <Link
-            to={campusVersion === "current" ? homePath : "/campus"}
-            aria-current={campusVersion === "current" ? "page" : undefined}
-          >
-            Campus
-          </Link>
-          <Link
-            to={campusVersion === "v2" ? homePath : "/campus-v2"}
-            aria-current={campusVersion === "v2" ? "page" : undefined}
-          >
-            Campus V2
-          </Link>
-          <Link to="/">For You</Link>
-          {visualVariant === "b" && <span>{topic.category}</span>}
-        </nav>
-
         <details className="v23-edition-index">
           <summary>
             <span>Browse {editionLinks.length} Campus folios</span>
