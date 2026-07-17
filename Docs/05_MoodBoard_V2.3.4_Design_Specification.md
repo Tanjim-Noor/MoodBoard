@@ -63,6 +63,8 @@ The layer uses warm paper, deep ink, cobalt, coral, and lavender OKLCH tokens. I
 
 These routes use the balanced V2.3.4 treatment without review diagnostics. The original `/campus` route family retains the first-published V2.2 implementation from commit `b15c071dcb68c4d89ac6e18897de9aa1f28a0845`, and both versions are linked together as “Campus” and “Campus V2”.
 
+The root edition-category rail is the shared public navigation contract on `/`, `/campus`, and `/campus-v2`. All three routes use the same order, labels, typography, spacing, underline treatment, and horizontal overflow behavior; only the active item changes.
+
 ## Validation
 
 Run `npm run validate:v2.3.4`. The gate covers deterministic generation, schema and Composer checks, content/media validation, TypeScript, lint, formatting, unit, browser, accessibility, visual evidence, and production build. Human visual acceptance and publication approval remain separate.
