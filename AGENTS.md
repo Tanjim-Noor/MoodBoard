@@ -2,12 +2,12 @@
 
 ## Canonical references
 
-- Product specification: `Docs/05_MoodBoard_V2.3.2_Design_Specification.md`
-- Decision history: `Docs/04_MoodBoard_V1_to_V2.3.2_Design_History.md`
+- Product specification: `Docs/05_MoodBoard_V2.3.3_Design_Specification.md`
+- Decision history: `Docs/04_MoodBoard_V1_to_V2.3.3_Design_History.md`
 - Visual references: `Docs/Mosaic View V2.1.png` and `Docs/Reader View V2.1.png`
 - Master build brief: `Docs/MoodBoard_Codex_PWA_Master_Prompt.md`
 - V2.2 university approval and rights brief: `Docs/UNIVERSITY_NEWS_APPROVAL_BRIEF.md`
-- Crop system: `Docs/V2_3_2_CROP_SYSTEM_SPECIFICATION.md`
+- Mandatory-image decisions: `Docs/V2_3_3_MANDATORY_IMAGE_REVIEW.md`
 
 ## Protected decisions
 
@@ -17,11 +17,12 @@
 - Maximum two Mosaic columns; one-column narrow/large-text fallback.
 - No authentication, database, live news API, social metrics, or infinite feed.
 - Never shrink or clip text to preserve composition.
+- Every Campus story card and Reader opening requires approved image media; production `text-first` is forbidden.
 
 ## Content and assets
 
 - Active root snapshot: `content/snapshots/2026-07-16-v2-1`; pointer: `content/current.json`.
-- Active Campus visual presentation: `content/presentation/2026-07-17-v2-3-2`; selected review routes: `/review/v2-3-2/*`.
+- Active Campus visual presentation: `content/presentation/2026-07-17-v2-3-3`; selected review routes: `/review/v2-3-3/*`.
 - Additive Campus snapshot: `content/snapshots/2026-07-16-university-v2-2`; routes: `/campus`, `/campus/:topicSlug`, and `/campus/story/:slug`.
 - Campus V2.3 presentation root: `content/presentation/2026-07-17-v2-3`; regenerate it with `npm run presentation:build`, never hand-edit generated records.
 - The base `content/snapshots/2026-07-16` and all published snapshots are immutable; create a new dated or revision folder for later editorial changes.
@@ -30,7 +31,7 @@
 - APSpace full bodies and pre-promotion downloads belong only in ignored `private-exports/university-news/`; tracked safe projections live in `content/university-news/`.
 - Never hotlink images. Retained third-party assets require verified licence metadata and attribution.
 - All 70 repository-owner-approved Campus originals live in `assets/source/university-v2-2/`; all production media must be local and regenerated with `npm run build:images`.
-- V2.3.2 role crops are generated with `npm run crops:v2.3.2:build`; do not hand-edit its manifest or derivatives.
+- V2.3.3 mandatory role crops are generated with `npm run images:v2.3.3:build`; do not hand-edit its manifest or derivatives.
 - Local prototype state is versioned under `moodboard:preferences:v1`; keep migrations backward-compatible.
 - PWA output uses `vite-plugin-pwa`/Workbox; all same-origin folio assets are precached, external source pages are not.
 - Sites project: `appgprj_6a5860efbd688191972616b127bd1fd4`; Git source must be pushed before saving a version.
@@ -43,9 +44,9 @@
 - Keep this file concise; update only durable architecture, commands, snapshot, or release rules.
 - Run the scoped checks before each phase commit and the full validation suite before release.
 - Test commands: `npm run test:unit`, `npm run test:e2e`, `npm run test:a11y`, and `npm run test:visual`.
-- V2.3.2 commands: `npm run crops:v2.3.2:build`, `npm run crops:v2.3.2:validate`, `npm run screenshots:v2.3.2`, and `npm run screenshots:v2.3.2:check`.
-- V2.3.2 release gate: `npm run validate:v2.3.2`; human visual acceptance and publication approval remain separate required gates.
+- V2.3.3 commands: `npm run images:v2.3.3:build`, `npm run images:v2.3.3:validate`, `npm run screenshots:v2.3.3`, and `npm run screenshots:v2.3.3:check`.
+- V2.3.3 release gate: `npm run validate:v2.3.3`; human visual acceptance and publication approval remain separate required gates.
 - University refresh commands: `npm run news:inspect`, `npm run news:sync`, `npm run news:validate`, and `npm run news:build-edition`.
 - All 70 Campus originals are approved for this attributed collection. Do not deploy the Campus collection until visual acceptance and explicit publication approval are recorded.
 - Reusable import workflow: `.agents/skills/news-to-moodboard-folio/SKILL.md`.
-- Release source of truth: root `README.md`; V2.3.2 evidence: `Docs/V2_3_2_IMPLEMENTATION_REPORT.md`; V2.2 evidence remains in `Docs/PROTOTYPE_VALIDATION_REPORT.md`.
+- Release source of truth: root `README.md`; V2.3.3 evidence: `Docs/V2_3_3_IMPLEMENTATION_REPORT.md`; earlier evidence remains versioned.

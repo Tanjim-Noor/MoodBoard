@@ -21,6 +21,7 @@
     "src/content/v2-3/**/*.ts",
     "src/content/v2-3-1/**/*.ts",
     "src/content/v2-3-2/**/*.ts",
+    "src/content/v2-3-3/**/*.ts",
     "src/content/university-news-schema.ts"
   ]
 }

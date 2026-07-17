@@ -68,7 +68,7 @@ test("Root remains the finite V2.1 production edition", async ({ page }) => {
   );
 });
 
-test("Campus is Edition 022 with local crops and intentional text-first media", async ({ page }) => {
+test("Campus V2.3.3 gives every story an approved local image", async ({ page }) => {
   await page.goto("/campus");
   await expect(page.getByRole("heading", { name: "APU Opportunities & Innovation" })).toBeVisible();
   await expect(page.locator(".v23-primary-sequence article")).toHaveCount(4);
@@ -81,11 +81,12 @@ test("Campus is Edition 022 with local crops and intentional text-first media", 
   const imageSources = await page
     .locator(".v23-mosaic img")
     .evaluateAll((images) => images.map((image) => (image as HTMLImageElement).currentSrc));
-  expect(imageSources).toHaveLength(3);
-  expect(imageSources.every((source) => source.includes("/assets/editorial/v2-3-2/"))).toBe(
+  expect(imageSources).toHaveLength(7);
+  expect(imageSources.every((source) => source.includes("/assets/editorial/v2-3-3/"))).toBe(
     true,
   );
-  await expect(page.locator('.v23-story-card[data-media-mode="text-first"]')).toHaveCount(4);
+  await expect(page.locator('.v23-story-card[data-media-mode="image"]')).toHaveCount(6);
+  await expect(page.locator('.v23-story-card[data-media-mode="text-first"]')).toHaveCount(0);
   await expect(page.locator(".v23-story-card__missing-image")).toHaveCount(0);
 });
 
@@ -103,6 +104,8 @@ test("all twelve Campus folios keep finite composition and direct Readers", asyn
     await page.goto(topicPath);
     await expect(page.locator(".v23-primary-sequence article")).toHaveCount(4);
     await expect(page.locator(".v23-supporting-sequence article")).toHaveCount(2);
+    await expect(page.locator('.v23-story-card[data-media-mode="image"]')).toHaveCount(6);
+    await expect(page.locator(".v23-story-card__image img")).toHaveCount(6);
     await page.locator(".v23-edition-index summary").click();
     await expect(
       page.getByRole("navigation", { name: "Campus topics" }).locator('a[aria-current="page"]'),
@@ -297,26 +300,32 @@ for (const viewport of [
   });
 }
 
-test("V2.3.2 selected phone composition reaches the first story in one viewport", async ({
+test("V2.3.3 selected phone composition reaches an image-led first story in one viewport", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 360, height: 800 });
   await page.goto("/campus");
   await expect(page.locator(".v23-shell")).toHaveAttribute("data-visual-variant", "selected");
-  await expect(page.locator(".v23-shell")).toHaveAttribute("data-presentation-version", "2.3.2");
+  await expect(page.locator(".v23-shell")).toHaveAttribute("data-presentation-version", "2.3.3");
+  await expect(page.locator(".v23-shell")).toHaveAttribute("data-media-policy", "mandatory-image");
   await expect(page.getByRole("link", { name: "Topics", exact: true })).toHaveCount(1);
   await expect(page.getByRole("link", { name: "Saved", exact: true })).toHaveCount(1);
   await expect(page.getByText("Visual rhythm")).toHaveCount(0);
   const firstStory = await page.locator(".v23-story-card").first().boundingBox();
   expect(firstStory?.y).toBeLessThan(800);
+  await expect(page.locator(".v23-story-card__image img").first()).toBeVisible();
 });
 
-test("V2.3.2 Reader uses B2 crop, post-intro pathway and consolidated action", async ({ page }) => {
+test("V2.3.3 Reader uses B2-Human crop, post-intro pathway and decoded original", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 568 });
   await page.goto("/campus/story/acca-accelerate-programme-2026-briefing");
   await expect(page.locator(".v23-reader-shell")).toHaveAttribute(
     "data-presentation-version",
-    "2.3.2",
+    "2.3.3",
+  );
+  await expect(page.locator(".v23-reader-shell")).toHaveAttribute(
+    "data-media-policy",
+    "mandatory-image",
   );
   await expect(page.locator(".v232-reader-hero-image img")).toBeVisible();
   await expect(page.locator(".v232-pathway")).toContainText("Attend the briefing");
@@ -331,6 +340,7 @@ test("V2.3.2 Reader uses B2 crop, post-intro pathway and consolidated action", a
   await expect(page.locator(".v231-original-record figcaption")).toContainText(
     "Original APU announcement",
   );
+  expect(await page.locator(".v231-original-record img").evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
 });
 
@@ -359,6 +369,18 @@ test("V2.3.2 A+ and B2 review routes remain available", async ({ page }) => {
   );
 });
 
+test("V2.3.3 mandatory-image review routes remain available", async ({ page }) => {
+  await page.goto("/review/v2-3-3/mosaic/mandatory-image");
+  await expect(page.locator(".v23-shell")).toHaveAttribute("data-presentation-version", "2.3.3");
+  await expect(page.locator('.v23-story-card[data-media-mode="image"]')).toHaveCount(6);
+  await page.goto("/review/v2-3-3/reader/acca/b2-human");
+  await expect(page.locator(".v23-reader-shell")).toHaveAttribute(
+    "data-presentation-version",
+    "2.3.3",
+  );
+  await expect(page.locator(".v23-reader-hero img")).toBeVisible();
+});
+
 const v23RepresentativeReaders = [
   ["opportunity", "prompt-to-pipeline-agentic-data-science-google-cloud", "text-led-coverline"],
   ["career guidance", "acca-accelerate-programme-2026-briefing", "blueprint-plate"],
@@ -373,6 +395,7 @@ for (const [kind, slug, variant] of v23RepresentativeReaders) {
     await page.goto(`/campus/story/${slug}`);
     await expect(page.locator(".v23-reader-shell")).toHaveAttribute("data-variant", variant);
     await expect(page.locator("h1")).toBeVisible();
+    await expect(page.locator(".v23-reader-hero img")).toBeVisible();
     await expect(page.getByRole("heading", { name: /^Sources \(\d+\)$/ })).toBeVisible();
     await expect(page.locator(".v21-bottom-nav")).toHaveCount(0);
   });

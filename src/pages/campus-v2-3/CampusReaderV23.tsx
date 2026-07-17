@@ -13,6 +13,7 @@ import {
 } from "../../content/v2-3/data";
 import { v231StoryVisualById } from "../../content/v2-3-1/data";
 import { v232StoryVisualById } from "../../content/v2-3-2/data";
+import { v233StoryVisualById } from "../../content/v2-3-3/data";
 import { formatAbsoluteDate, formatRelativeDate, formatSourceRole } from "../../lib/editorial";
 import { updatePreferences, usePreferences } from "../../lib/preferences";
 import { StoryBlocksV23 } from "./StoryBlocksV23";
@@ -24,13 +25,13 @@ export function CampusReaderV23({
   homePath,
   storySlug,
   visualVariant = "selected",
-  presentationVersion = "2.3.2",
+  presentationVersion = "2.3.3",
 }: {
   repository: FolioRepository;
   homePath: string;
   storySlug?: string;
   visualVariant?: "selected" | "a" | "b";
-  presentationVersion?: "2.3.1" | "2.3.2";
+  presentationVersion?: "2.3.1" | "2.3.2" | "2.3.3";
 }) {
   const { slug: routeSlug = "" } = useParams();
   const slug = storySlug ?? routeSlug;
@@ -42,9 +43,11 @@ export function CampusReaderV23({
   const [shareStatus, setShareStatus] = useState("");
   const presentation = story ? v23PresentationByStoryId.get(story.id) : undefined;
   const visual = story
-    ? presentationVersion === "2.3.2"
-      ? v232StoryVisualById.get(story.id)
-      : v231StoryVisualById.get(story.id)
+    ? presentationVersion === "2.3.3"
+      ? v233StoryVisualById.get(story.id)
+      : presentationVersion === "2.3.2"
+        ? v232StoryVisualById.get(story.id)
+        : v231StoryVisualById.get(story.id)
     : undefined;
   const blocks = story ? v23BlocksByStoryId.get(story.id) : undefined;
   const topic = story ? maps.topicById.get(story.topicIds[0] ?? "") : undefined;
@@ -128,6 +131,9 @@ export function CampusReaderV23({
       data-hero-mode={visual.heroMode}
       data-asset-class={visual.assetClass}
       data-presentation-version={presentationVersion}
+      data-media-policy={presentationVersion === "2.3.3" ? "mandatory-image" : undefined}
+      data-source-format={"sourceFormat" in visual ? visual.sourceFormat : undefined}
+      data-visual-content={"visualContent" in visual ? visual.visualContent : undefined}
       style={style}
     >
       <a className="skip-link" href="#main-content">
@@ -202,7 +208,10 @@ export function CampusReaderV23({
           </header>
 
           {(presentationVersion === "2.3.1" || visual.heroMode !== "text-first") && (
-            <figure className="v23-reader-hero" data-treatment={presentation.imageTreatment}>
+            <figure
+              className="v23-reader-hero"
+              data-treatment={presentationVersion === "2.3.3" ? "mandatory-image" : presentation.imageTreatment}
+            >
               {visual.heroMode === "editorial-pathway" && visualVariant !== "b" ? (
                 <div
                   className="v231-pathway-hero"
@@ -216,7 +225,7 @@ export function CampusReaderV23({
                   <span>Action</span>
                 </div>
               ) : asset &&
-                presentationVersion === "2.3.2" &&
+                presentationVersion !== "2.3.1" &&
                 "derivatives" in visual &&
                 visual.derivatives.readerHero ? (
                 <CropAwareEditorialImage
@@ -243,8 +252,10 @@ export function CampusReaderV23({
               )}
               {asset && (visual.heroMode !== "editorial-pathway" || visualVariant === "b") && (
                 <figcaption>
-                  {presentationVersion === "2.3.2" && story.id === "apu-story-acca-accelerate"
-                    ? "Editorial crop from the original APU and ACCA announcement."
+                  {presentationVersion === "2.3.3"
+                    ? "Approved role-specific crop from the original APU record."
+                    : presentationVersion === "2.3.2" && story.id === "apu-story-acca-accelerate"
+                      ? "Editorial crop from the original APU and ACCA announcement."
                     : asset.caption}{" "}
                   <span>{asset.attribution}</span>
                 </figcaption>
@@ -256,16 +267,17 @@ export function CampusReaderV23({
             blocks={blocks}
             consolidated
             compactPathway={
-              presentationVersion === "2.3.2" && story.id === "apu-story-acca-accelerate"
+              presentationVersion !== "2.3.1" && story.id === "apu-story-acca-accelerate"
             }
           />
 
           {asset &&
             visual.originalRecordAssetId &&
-            (presentationVersion === "2.3.2" || visual.heroMode === "editorial-pathway") && (
+            (presentationVersion !== "2.3.1" || visual.heroMode === "editorial-pathway") && (
               <figure className="v231-original-record">
                 <EditorialImage
                   asset={asset}
+                  eager={presentationVersion === "2.3.3"}
                   sizes="(min-width: 52rem) 32rem, 88vw"
                   showCredit={false}
                 />

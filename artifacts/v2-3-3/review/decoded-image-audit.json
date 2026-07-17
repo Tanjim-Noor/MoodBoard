@@ -1,0 +1,962 @@
+[
+  {
+    "url": "/campus",
+    "viewport": 320,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-compact.avif",
+        "naturalWidth": 330,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-compact.avif",
+        "naturalWidth": 305,
+        "naturalHeight": 381
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-compact.avif",
+        "naturalWidth": 365,
+        "naturalHeight": 456
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-compact.avif",
+        "naturalWidth": 640,
+        "naturalHeight": 480
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-compact.avif",
+        "naturalWidth": 610,
+        "naturalHeight": 458
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 320,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-compact.avif",
+        "naturalWidth": 330,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-compact.avif",
+        "naturalWidth": 305,
+        "naturalHeight": 381
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-compact.avif",
+        "naturalWidth": 365,
+        "naturalHeight": 456
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-compact.avif",
+        "naturalWidth": 640,
+        "naturalHeight": 480
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-compact.avif",
+        "naturalWidth": 610,
+        "naturalHeight": 458
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 320,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-compact.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-640.avif",
+        "naturalWidth": 281,
+        "naturalHeight": 211
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 320,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-compact.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-640.avif",
+        "naturalWidth": 281,
+        "naturalHeight": 211
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 360,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-compact.avif",
+        "naturalWidth": 330,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-compact.avif",
+        "naturalWidth": 305,
+        "naturalHeight": 381
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-compact.avif",
+        "naturalWidth": 365,
+        "naturalHeight": 456
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-compact.avif",
+        "naturalWidth": 640,
+        "naturalHeight": 480
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-compact.avif",
+        "naturalWidth": 610,
+        "naturalHeight": 458
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 360,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-compact.avif",
+        "naturalWidth": 330,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-compact.avif",
+        "naturalWidth": 305,
+        "naturalHeight": 381
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-compact.avif",
+        "naturalWidth": 365,
+        "naturalHeight": 456
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-compact.avif",
+        "naturalWidth": 640,
+        "naturalHeight": 480
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-compact.avif",
+        "naturalWidth": 610,
+        "naturalHeight": 458
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 360,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-compact.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-640.avif",
+        "naturalWidth": 316,
+        "naturalHeight": 237
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 360,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-compact.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-640.avif",
+        "naturalWidth": 316,
+        "naturalHeight": 237
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 390,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-compact.avif",
+        "naturalWidth": 330,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-compact.avif",
+        "naturalWidth": 305,
+        "naturalHeight": 381
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-compact.avif",
+        "naturalWidth": 365,
+        "naturalHeight": 456
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-compact.avif",
+        "naturalWidth": 640,
+        "naturalHeight": 480
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-compact.avif",
+        "naturalWidth": 610,
+        "naturalHeight": 458
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 390,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-compact.avif",
+        "naturalWidth": 330,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-compact.avif",
+        "naturalWidth": 305,
+        "naturalHeight": 381
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-compact.avif",
+        "naturalWidth": 365,
+        "naturalHeight": 456
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-compact.avif",
+        "naturalWidth": 640,
+        "naturalHeight": 480
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-compact.avif",
+        "naturalWidth": 610,
+        "naturalHeight": 458
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 390,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-compact.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-640.avif",
+        "naturalWidth": 343,
+        "naturalHeight": 257
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 390,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-compact.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-640.avif",
+        "naturalWidth": 343,
+        "naturalHeight": 257
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 430,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-compact.avif",
+        "naturalWidth": 330,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-compact.avif",
+        "naturalWidth": 305,
+        "naturalHeight": 381
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-compact.avif",
+        "naturalWidth": 365,
+        "naturalHeight": 456
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-compact.avif",
+        "naturalWidth": 640,
+        "naturalHeight": 480
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-compact.avif",
+        "naturalWidth": 610,
+        "naturalHeight": 458
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 430,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-compact.avif",
+        "naturalWidth": 330,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-compact.avif",
+        "naturalWidth": 305,
+        "naturalHeight": 381
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-compact.avif",
+        "naturalWidth": 365,
+        "naturalHeight": 456
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-compact.avif",
+        "naturalWidth": 640,
+        "naturalHeight": 480
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-compact.avif",
+        "naturalWidth": 610,
+        "naturalHeight": 458
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 430,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-compact.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-640.avif",
+        "naturalWidth": 378,
+        "naturalHeight": 283
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 430,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-compact.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-640.avif",
+        "naturalWidth": 378,
+        "naturalHeight": 283
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 768,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-wide.avif",
+        "naturalWidth": 455,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-wide.avif",
+        "naturalWidth": 405,
+        "naturalHeight": 270
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-wide.avif",
+        "naturalWidth": 500,
+        "naturalHeight": 333
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-wide.avif",
+        "naturalWidth": 822,
+        "naturalHeight": 548
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-wide.avif",
+        "naturalWidth": 821,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-wide.avif",
+        "naturalWidth": 650,
+        "naturalHeight": 433
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-wide.avif",
+        "naturalWidth": 680,
+        "naturalHeight": 453
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 768,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-wide.avif",
+        "naturalWidth": 455,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-wide.avif",
+        "naturalWidth": 405,
+        "naturalHeight": 270
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-wide.avif",
+        "naturalWidth": 500,
+        "naturalHeight": 333
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-wide.avif",
+        "naturalWidth": 822,
+        "naturalHeight": 548
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-wide.avif",
+        "naturalWidth": 821,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-wide.avif",
+        "naturalWidth": 650,
+        "naturalHeight": 433
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-wide.avif",
+        "naturalWidth": 680,
+        "naturalHeight": 453
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 768,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-wide.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-1280.avif",
+        "naturalWidth": 675,
+        "naturalHeight": 506
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 768,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-wide.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-1280.avif",
+        "naturalWidth": 675,
+        "naturalHeight": 506
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 360,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-compact.avif",
+        "naturalWidth": 330,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-compact.avif",
+        "naturalWidth": 305,
+        "naturalHeight": 381
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-compact.avif",
+        "naturalWidth": 365,
+        "naturalHeight": 456
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-compact.avif",
+        "naturalWidth": 640,
+        "naturalHeight": 480
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-compact.avif",
+        "naturalWidth": 610,
+        "naturalHeight": 458
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 768,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-wide.avif",
+        "naturalWidth": 455,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-wide.avif",
+        "naturalWidth": 405,
+        "naturalHeight": 270
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-wide.avif",
+        "naturalWidth": 500,
+        "naturalHeight": 333
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-wide.avif",
+        "naturalWidth": 822,
+        "naturalHeight": 548
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-wide.avif",
+        "naturalWidth": 821,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-wide.avif",
+        "naturalWidth": 650,
+        "naturalHeight": 433
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-wide.avif",
+        "naturalWidth": 680,
+        "naturalHeight": 453
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 768,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-wide.avif",
+        "naturalWidth": 455,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-wide.avif",
+        "naturalWidth": 405,
+        "naturalHeight": 270
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-wide.avif",
+        "naturalWidth": 500,
+        "naturalHeight": 333
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-wide.avif",
+        "naturalWidth": 822,
+        "naturalHeight": 548
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-wide.avif",
+        "naturalWidth": 821,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-wide.avif",
+        "naturalWidth": 650,
+        "naturalHeight": 433
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-wide.avif",
+        "naturalWidth": 680,
+        "naturalHeight": 453
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 768,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-wide.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-1280.avif",
+        "naturalWidth": 675,
+        "naturalHeight": 506
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/prompt-to-pipeline-agentic-data-science-google-cloud",
+    "viewport": 768,
+    "images": [
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-reader-hero-wide.avif",
+        "naturalWidth": 345,
+        "naturalHeight": 431
+      },
+      {
+        "alt": "Blue-and-white Prompt to Pipeline workshop poster with the date, time, Auditorium 2 location, registration QR code, and speaker Christine Tee holding a microphone",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-prompt-1280.avif",
+        "naturalWidth": 675,
+        "naturalHeight": 506
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/muba-blockchain-hackathon-2026",
+    "viewport": 768,
+    "images": [
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-reader-hero-wide.avif",
+        "naturalWidth": 650,
+        "naturalHeight": 366
+      },
+      {
+        "alt": "Green MUBA Blockchain Hackathon poster listing an online event from 26 August to 6 September, a finalist pitch at APU, a prize pool up to USD 7,000, and a registration QR code",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-muba-1280.avif",
+        "naturalWidth": 675,
+        "naturalHeight": 506
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/tedx-asia-pacific-u-room-to-breathe-2026",
+    "viewport": 768,
+    "images": [
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-reader-hero-wide.avif",
+        "naturalWidth": 700,
+        "naturalHeight": 394
+      },
+      {
+        "alt": "Black-and-red TEDxAsia Pacific U Room to Breathe poster with portraits of 12 speakers, event details for 1 August 2026, and a registration QR code",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-tedx-1280.avif",
+        "naturalWidth": 675,
+        "naturalHeight": 506
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 768,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-wide.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-1280.avif",
+        "naturalWidth": 675,
+        "naturalHeight": 506
+      }
+    ]
+  },
+  {
+    "url": "/campus",
+    "viewport": 360,
+    "images": [
+      {
+        "alt": "Four representatives in business attire at an APU and JET Engineering Solutions memorandum signing, with the two central representatives shaking hands and holding document folders",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-topic-cover-topic-cover-compact.avif",
+        "naturalWidth": 330,
+        "naturalHeight": 547
+      },
+      {
+        "alt": "Selected speaker photo for Build an agentic data workflow with Google Cloud. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-prompt-story-card-compact.avif",
+        "naturalWidth": 305,
+        "naturalHeight": 381
+      },
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-story-card-compact.avif",
+        "naturalWidth": 365,
+        "naturalHeight": 456
+      },
+      {
+        "alt": "Selected award photo for SentinAI team wins national engineering AI title. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-champions-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected ceremony for APU–JET partnership backs an AI-driven SCADA project. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-partnership-story-card-compact.avif",
+        "naturalWidth": 720,
+        "naturalHeight": 540
+      },
+      {
+        "alt": "Selected object detail for MUBA opens an online blockchain challenge with a USD 7,000 prize pool. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-muba-story-card-compact.avif",
+        "naturalWidth": 640,
+        "naturalHeight": 480
+      },
+      {
+        "alt": "Selected mixed photo and text for TEDxAsia Pacific U creates a full day of room for new ideas. MoodBoard story-card crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-tedx-story-card-compact.avif",
+        "naturalWidth": 610,
+        "naturalHeight": 458
+      }
+    ]
+  },
+  {
+    "url": "/campus/story/acca-accelerate-programme-2026-briefing",
+    "viewport": 360,
+    "images": [
+      {
+        "alt": "Selected speaker photo for ACCA briefing maps a faster route toward qualification. MoodBoard Reader-opening crop.",
+        "src": "http://127.0.0.1:5173/assets/editorial/v2-3-3/apu-image-acca-reader-hero-compact.avif",
+        "naturalWidth": 380,
+        "naturalHeight": 475
+      },
+      {
+        "alt": "Blue ACCA Accelerate Programme poster with the 22 July date, lunchtime schedule, Auditorium 7 location, registration QR code, and a portrait of speaker Ng Pui Nyinn",
+        "src": "http://127.0.0.1:5173/assets/editorial/apu-image-acca-1280.avif",
+        "naturalWidth": 316,
+        "naturalHeight": 237
+      }
+    ]
+  }
+]

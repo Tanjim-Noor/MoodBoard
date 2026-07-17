@@ -68,3 +68,29 @@ export function V232ReaderReviewPage() {
     />
   );
 }
+
+export function V233MosaicReviewPage() {
+  return (
+    <CampusMosaicV23
+      repository={universityRepository}
+      homePath="/campus"
+      editionLinks={universityEditionLinks}
+      activeEditionSlug={universityEditionLinks.at(0)?.slug ?? ""}
+      presentationVersion="2.3.3"
+    />
+  );
+}
+
+export function V233ReaderReviewPage() {
+  const storySlug = "acca-accelerate-programme-2026-briefing";
+  const repository = universityRepositoryForStorySlug(storySlug);
+  if (!repository) return <Navigate to="/campus" replace />;
+  return (
+    <CampusReaderV23
+      repository={repository}
+      homePath={universityHomePathForRepository(repository)}
+      storySlug={storySlug}
+      presentationVersion="2.3.3"
+    />
+  );
+}

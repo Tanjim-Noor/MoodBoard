@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "2.3.3",
+  "rules": {
+    "everyStoryCardHasImage": true,
+    "everyReaderHasHero": true,
+    "firstTwoPrimaryHaveImages": true,
+    "supportingStoriesHaveImages": true,
+    "topicAndCardCropsDistinct": true,
+    "missingApprovedMediaFailsValidation": true
+  },
+  "reviewedStories": 70,
+  "blockedStories": [],
+  "publicationApproval": "human-pending"
+}

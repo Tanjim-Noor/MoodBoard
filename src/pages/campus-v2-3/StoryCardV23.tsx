@@ -11,6 +11,7 @@ import type { FolioRepository } from "../../content/folio-repository";
 import type { ReferenceStory } from "../../content/reference-schema";
 import type { StoryVisualV231 } from "../../content/v2-3-1/visual-schema";
 import type { StoryCropPresentationV232 } from "../../content/v2-3-2/crop-schema";
+import type { MandatoryStoryMediaV233 } from "../../content/v2-3-3/media-schema";
 import { tokenPathToCssVariable } from "../../content/v2-3/data";
 import type { StoryPresentationV23 } from "../../content/v2-3/presentation-schema";
 
@@ -45,8 +46,8 @@ export function StoryCardV23({
   routeBase: string;
   weight: "primary" | "supporting";
   onOpen: () => void;
-  visual?: StoryVisualV231 | StoryCropPresentationV232;
-  presentationVersion?: "2.3.1" | "2.3.2";
+  visual?: StoryVisualV231 | StoryCropPresentationV232 | MandatoryStoryMediaV233;
+  presentationVersion?: "2.3.1" | "2.3.2" | "2.3.3";
 }) {
   const asset = repository.images.find((image) => image.id === presentation.storyCardAssetId);
   const style = {
@@ -91,7 +92,7 @@ export function StoryCardV23({
       {asset &&
       visual &&
       visual?.cardMediaMode !== "text-first" &&
-      presentationVersion === "2.3.2" &&
+      presentationVersion !== "2.3.1" &&
       "derivatives" in visual &&
       visual.derivatives.storyCard ? (
         <CropAwareEditorialImage

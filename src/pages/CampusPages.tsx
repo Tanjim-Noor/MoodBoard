@@ -18,7 +18,7 @@ export function CampusStoryPage() {
     <CampusReaderV23
       repository={repository ?? universityRepository}
       homePath={repository ? universityHomePathForRepository(repository) : "/campus"}
-      presentationVersion="2.3.2"
+      presentationVersion="2.3.3"
     />
   ) : (
     <NotFoundPage />
@@ -36,7 +36,7 @@ export function CampusMosaicPage() {
       homePath={universityHomePathForRepository(repository)}
       editionLinks={universityEditionLinks}
       activeEditionSlug={topicSlug ?? universityEditionLinks.at(0)?.slug ?? ""}
-      presentationVersion="2.3.2"
+      presentationVersion="2.3.3"
     />
   );
 }
