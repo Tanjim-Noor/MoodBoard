@@ -8,17 +8,16 @@ import {
   universityStoryBySlug,
 } from "../content/university-data";
 import { NotFoundPage } from "./NotFoundPage";
-import { ReferenceMosaicPage } from "./ReferenceMosaicPage";
-import { ReferenceReaderPage } from "./ReferenceReaderPage";
+import { CampusMosaicV23 } from "./campus-v2-3/CampusMosaicV23";
+import { CampusReaderV23 } from "./campus-v2-3/CampusReaderV23";
 
 export function CampusStoryPage() {
   const { slug = "" } = useParams();
   const repository = universityRepositoryForStorySlug(slug);
   return universityStoryBySlug.has(slug) ? (
-    <ReferenceReaderPage
-      routeBase="/campus"
+    <CampusReaderV23
       repository={repository ?? universityRepository}
-      homePathOverride={repository ? universityHomePathForRepository(repository) : "/campus"}
+      homePath={repository ? universityHomePathForRepository(repository) : "/campus"}
     />
   ) : (
     <NotFoundPage />
@@ -31,10 +30,9 @@ export function CampusMosaicPage() {
   if (!repository) return <NotFoundPage />;
 
   return (
-    <ReferenceMosaicPage
-      routeBase="/campus"
+    <CampusMosaicV23
       repository={repository}
-      homePathOverride={universityHomePathForRepository(repository)}
+      homePath={universityHomePathForRepository(repository)}
       editionLinks={universityEditionLinks}
       activeEditionSlug={topicSlug ?? universityEditionLinks.at(0)?.slug ?? ""}
     />

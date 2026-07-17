@@ -1,10 +1,12 @@
 import { ArrowRight, BookmarkX } from "lucide-react";
+import type { CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import { AppShell } from "../components/AppShell";
 import { EditorialImage } from "../components/EditorialImage";
 import { assetByTopicId, storyById, topicById } from "../content/data";
 import { referenceImageById, referenceStoryById } from "../content/reference-data";
 import { universityMaps } from "../content/university-data";
+import { tokenPathToCssVariable, v23PresentationByStoryId } from "../content/v2-3/data";
 import type { ReferenceStory } from "../content/reference-schema";
 import type { Story } from "../content/schema";
 import { updatePreferences, usePreferences } from "../lib/preferences";
@@ -43,6 +45,7 @@ export function SavedPage() {
           <div className="saved-grid">
             {stories.map((story) => {
               const isReference = "presentation" in story;
+              const campusPresentation = v23PresentationByStoryId.get(story.id);
               const topic = isReference ? undefined : topicById.get(story.topicIds[0] ?? "");
               const asset = isReference
                 ? (universityMaps.imageById.get(story.presentation.storyCardAssetId) ??
@@ -51,8 +54,19 @@ export function SavedPage() {
               const storyUrl = universityMaps.storyById.has(story.id)
                 ? `/campus/story/${story.slug}`
                 : `/story/${story.slug}`;
+              const v23Style = campusPresentation
+                ? ({
+                    "--saved-v23-surface": tokenPathToCssVariable(campusPresentation.surfaceToken),
+                    "--saved-v23-accent": tokenPathToCssVariable(campusPresentation.accentToken),
+                  } as CSSProperties)
+                : undefined;
               return (
-                <article className="saved-card" key={story.id}>
+                <article
+                  className={`saved-card${campusPresentation ? ` saved-card--v23 saved-card--${campusPresentation.layoutVariant}` : ""}`}
+                  data-image-treatment={campusPresentation?.imageTreatment}
+                  key={story.id}
+                  style={v23Style}
+                >
                   <EditorialImage asset={asset} className="saved-card__image" />
                   <div className="saved-card__copy">
                     <p className="eyebrow">

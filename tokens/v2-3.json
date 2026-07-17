@@ -1,0 +1,133 @@
+{
+  "reference": {
+    "color": {
+      "paper": { "value": "oklch(97% 0.012 82)", "type": "color" },
+      "paperCool": { "value": "oklch(96% 0.018 250)", "type": "color" },
+      "paperLavender": { "value": "oklch(95% 0.027 295)", "type": "color" },
+      "paperMint": { "value": "oklch(95% 0.022 160)", "type": "color" },
+      "paperPeach": { "value": "oklch(95% 0.032 48)", "type": "color" },
+      "paperRose": { "value": "oklch(95% 0.025 15)", "type": "color" },
+      "paperBlue": { "value": "oklch(94% 0.034 238)", "type": "color" },
+      "ink": { "value": "oklch(20% 0.025 255)", "type": "color" },
+      "inkMuted": { "value": "oklch(39% 0.026 255)", "type": "color" },
+      "rule": { "value": "oklch(67% 0.025 255)", "type": "color" },
+      "white": { "value": "oklch(100% 0 0)", "type": "color" },
+      "cobalt": { "value": "oklch(48% 0.19 257)", "type": "color" },
+      "deepBlue": { "value": "oklch(34% 0.14 260)", "type": "color" },
+      "steel": { "value": "oklch(55% 0.075 240)", "type": "color" },
+      "lavender": { "value": "oklch(76% 0.09 295)", "type": "color" },
+      "teal": { "value": "oklch(54% 0.095 193)", "type": "color" },
+      "green": { "value": "oklch(51% 0.105 151)", "type": "color" },
+      "amber": { "value": "oklch(72% 0.14 78)", "type": "color" },
+      "coral": { "value": "oklch(64% 0.17 34)", "type": "color" },
+      "plum": { "value": "oklch(43% 0.13 326)", "type": "color" },
+      "red": { "value": "oklch(50% 0.19 28)", "type": "color" },
+      "focus": { "value": "oklch(51% 0.22 252)", "type": "color" }
+    }
+  },
+  "brand": {
+    "surface": {
+      "canvas": { "value": "{reference.color.paper}" },
+      "ink": { "value": "{reference.color.ink}" },
+      "mutedInk": { "value": "{reference.color.inkMuted}" },
+      "rule": { "value": "{reference.color.rule}" }
+    },
+    "accent": {
+      "primary": { "value": "{reference.color.cobalt}" },
+      "secondary": { "value": "{reference.color.coral}" }
+    },
+    "focus": {
+      "ring": { "value": "{reference.color.focus}" },
+      "offset": { "value": "{reference.color.paper}" }
+    }
+  },
+  "category": {
+    "technology": {
+      "accent": { "value": "{reference.color.cobalt}" },
+      "surface": { "value": "{reference.color.paperBlue}" }
+    },
+    "career": {
+      "accent": { "value": "{reference.color.deepBlue}" },
+      "surface": { "value": "{reference.color.paperLavender}" }
+    },
+    "achievement": {
+      "accent": { "value": "{reference.color.amber}" },
+      "surface": { "value": "{reference.color.paperPeach}" }
+    },
+    "partnership": {
+      "accent": { "value": "{reference.color.steel}" },
+      "surface": { "value": "{reference.color.paperCool}" }
+    },
+    "culture": {
+      "accent": { "value": "{reference.color.coral}" },
+      "surface": { "value": "{reference.color.paperRose}" }
+    },
+    "sensitive": {
+      "accent": { "value": "{reference.color.inkMuted}" },
+      "surface": { "value": "{reference.color.paper}" }
+    }
+  },
+  "topicTheme": {
+    "institutionalOptimism": {
+      "canvas": { "value": "{reference.color.paperCool}" },
+      "primary": { "value": "{reference.color.deepBlue}" },
+      "secondary": { "value": "{reference.color.steel}" }
+    },
+    "experimentalFutures": {
+      "canvas": { "value": "{reference.color.paperBlue}" },
+      "primary": { "value": "{reference.color.cobalt}" },
+      "secondary": { "value": "{reference.color.teal}" }
+    },
+    "documentarySerious": {
+      "canvas": { "value": "{reference.color.paper}" },
+      "primary": { "value": "{reference.color.inkMuted}" },
+      "secondary": { "value": "{reference.color.steel}" }
+    },
+    "communityEnergy": {
+      "canvas": { "value": "{reference.color.paperPeach}" },
+      "primary": { "value": "{reference.color.coral}" },
+      "secondary": { "value": "{reference.color.amber}" }
+    },
+    "reflectiveCultural": {
+      "canvas": { "value": "{reference.color.paperRose}" },
+      "primary": { "value": "{reference.color.plum}" },
+      "secondary": { "value": "{reference.color.coral}" }
+    },
+    "practicalDirection": {
+      "canvas": { "value": "{reference.color.paperLavender}" },
+      "primary": { "value": "{reference.color.deepBlue}" },
+      "secondary": { "value": "{reference.color.lavender}" }
+    },
+    "credibleAchievement": {
+      "canvas": { "value": "{reference.color.paperPeach}" },
+      "primary": { "value": "{reference.color.deepBlue}" },
+      "secondary": { "value": "{reference.color.amber}" }
+    }
+  },
+  "storyPresentation": {
+    "imageLedClipping": { "surface": { "value": "{reference.color.paperBlue}" } },
+    "textLedCoverline": { "surface": { "value": "{reference.color.paper}" } },
+    "documentaryNote": { "surface": { "value": "{reference.color.paperCool}" } },
+    "blueprintPlate": { "surface": { "value": "{reference.color.paperBlue}" } },
+    "deadlineBoard": { "surface": { "value": "{reference.color.paperLavender}" } },
+    "achievementRecord": { "surface": { "value": "{reference.color.paperPeach}" } },
+    "partnershipDocument": { "surface": { "value": "{reference.color.paperCool}" } },
+    "profilePortrait": { "surface": { "value": "{reference.color.paperMint}" } },
+    "timelineStrip": { "surface": { "value": "{reference.color.paper}" } },
+    "culturePoster": { "surface": { "value": "{reference.color.paperRose}" } }
+  },
+  "component": {
+    "card": {
+      "ink": { "value": "{brand.surface.ink}" },
+      "rule": { "value": "{brand.surface.rule}" }
+    },
+    "reader": {
+      "canvas": { "value": "{reference.color.paper}" },
+      "ink": { "value": "{reference.color.ink}" },
+      "measure": { "value": "68ch" }
+    },
+    "touch": { "minimum": { "value": "44px" }, "gap": { "value": "8px" } },
+    "motion": { "fast": { "value": "160ms" }, "standard": { "value": "240ms" } },
+    "rule": { "thin": { "value": "1px" }, "strong": { "value": "2px" } }
+  }
+}

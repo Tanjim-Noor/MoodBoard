@@ -1,0 +1,39 @@
+{
+  "rules": {
+    "terminology": {
+      "defaultTerms": false,
+      "skip": ["BlockQuote", "Link", "Code", "CodeBlock"],
+      "terms": [
+        "MoodBoard",
+        "Mosaic",
+        "Reader",
+        "Editorial Folio",
+        "V2.2",
+        "V2.3",
+        "PWA",
+        "UI",
+        "UX",
+        "WCAG",
+        "axe-core",
+        "Playwright",
+        "Style Dictionary",
+        "OKLCH",
+        "OKLab",
+        "TypeScript",
+        "React",
+        "Codex"
+      ]
+    },
+    "write-good": {
+      "passive": false,
+      "illusion": false,
+      "so": false,
+      "thereIs": false,
+      "weasel": true,
+      "adverb": false,
+      "tooWordy": false,
+      "cliches": true,
+      "eprime": false
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "topicThemes": {
+    "apu-topic-opportunities-innovation": {
+      "atmosphere": "institutional-optimism",
+      "motifFamily": "grid",
+      "decorativeDensity": "controlled",
+      "rhythm": "balanced",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    },
+    "apu-topic-ai-digital-futures": {
+      "atmosphere": "experimental-futures",
+      "motifFamily": "diagram",
+      "decorativeDensity": "expressive",
+      "rhythm": "energetic",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    },
+    "apu-topic-cybersecurity-technical-excellence": {
+      "atmosphere": "documentary-serious",
+      "motifFamily": "grid",
+      "decorativeDensity": "controlled",
+      "rhythm": "balanced",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    },
+    "apu-topic-competitions-creative-challenges": {
+      "atmosphere": "community-energy",
+      "motifFamily": "poster",
+      "decorativeDensity": "expressive",
+      "rhythm": "energetic",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    },
+    "apu-topic-engineering-applied-innovation": {
+      "atmosphere": "experimental-futures",
+      "motifFamily": "notebook",
+      "decorativeDensity": "controlled",
+      "rhythm": "balanced",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    },
+    "apu-topic-careers-credentials-global-skills": {
+      "atmosphere": "practical-direction",
+      "motifFamily": "route-map",
+      "decorativeDensity": "controlled",
+      "rhythm": "calm",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    },
+    "apu-topic-research-academic-leadership": {
+      "atmosphere": "documentary-serious",
+      "motifFamily": "archive",
+      "decorativeDensity": "minimal",
+      "rhythm": "calm",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    },
+    "apu-topic-partnerships-global-pathways": {
+      "atmosphere": "institutional-optimism",
+      "motifFamily": "document",
+      "decorativeDensity": "controlled",
+      "rhythm": "calm",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    },
+    "apu-topic-sustainability-community": {
+      "atmosphere": "community-energy",
+      "motifFamily": "notebook",
+      "decorativeDensity": "controlled",
+      "rhythm": "balanced",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    },
+    "apu-topic-culture-sport-campus-life": {
+      "atmosphere": "reflective-cultural",
+      "motifFamily": "poster",
+      "decorativeDensity": "expressive",
+      "rhythm": "energetic",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    },
+    "apu-topic-business-accounting-success": {
+      "atmosphere": "practical-direction",
+      "motifFamily": "document",
+      "decorativeDensity": "controlled",
+      "rhythm": "balanced",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    },
+    "apu-topic-university-student-recognition": {
+      "atmosphere": "credible-achievement",
+      "motifFamily": "archive",
+      "decorativeDensity": "controlled",
+      "rhythm": "balanced",
+      "confidence": 0.98,
+      "manuallyReviewed": true
+    }
+  },
+  "stories": {
+    "apu-story-acca-accelerate": {
+      "contentKind": "career-guidance",
+      "layoutVariant": "blueprint-plate",
+      "imageTreatment": "paper-plate",
+      "contextualBlock": "qualification-pathway",
+      "accentToken": "topicTheme.practicalDirection.primary",
+      "surfaceToken": "storyPresentation.blueprintPlate.surface",
+      "confidence": 0.99,
+      "manuallyReviewed": true,
+      "reviewRequired": false,
+      "reviewReasons": []
+    },
+    "apu-story-national-ai-champions": {
+      "contentKind": "achievement",
+      "layoutVariant": "achievement-record",
+      "imageTreatment": "documentary",
+      "contextualBlock": "achievement-record",
+      "accentToken": "topicTheme.credibleAchievement.primary",
+      "surfaceToken": "storyPresentation.achievementRecord.surface",
+      "confidence": 0.99,
+      "manuallyReviewed": true,
+      "reviewRequired": false,
+      "reviewReasons": []
+    },
+    "apu-story-jet-partnership": {
+      "contentKind": "partnership",
+      "layoutVariant": "partnership-document",
+      "imageTreatment": "documentary",
+      "contextualBlock": "partnership-scope",
+      "accentToken": "topicTheme.institutionalOptimism.primary",
+      "surfaceToken": "storyPresentation.partnershipDocument.surface",
+      "confidence": 0.99,
+      "manuallyReviewed": true,
+      "reviewRequired": false,
+      "reviewReasons": []
+    },
+    "apu-story-muba-hackathon": {
+      "contentKind": "competition",
+      "layoutVariant": "deadline-board",
+      "imageTreatment": "paper-plate",
+      "contextualBlock": "deadline-radar",
+      "accentToken": "topicTheme.communityEnergy.primary",
+      "surfaceToken": "storyPresentation.deadlineBoard.surface",
+      "confidence": 0.99,
+      "manuallyReviewed": true,
+      "reviewRequired": false,
+      "reviewReasons": []
+    },
+    "apu-story-tedx-room-to-breathe": {
+      "contentKind": "culture",
+      "layoutVariant": "culture-poster",
+      "imageTreatment": "full-bleed",
+      "contextualBlock": "event-details",
+      "accentToken": "topicTheme.reflectiveCultural.primary",
+      "surfaceToken": "storyPresentation.culturePoster.surface",
+      "confidence": 0.99,
+      "manuallyReviewed": true,
+      "reviewRequired": false,
+      "reviewReasons": []
+    }
+  }
+}

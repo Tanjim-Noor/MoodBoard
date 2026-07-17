@@ -2,8 +2,8 @@
 
 ## Canonical references
 
-- Product specification: `Docs/05_MoodBoard_V2.2_Design_Specification.md`
-- Decision history: `Docs/04_MoodBoard_V1_to_V2.2_Design_History.md`
+- Product specification: `Docs/05_MoodBoard_V2.3_Design_Specification.md`
+- Decision history: `Docs/04_MoodBoard_V1_to_V2.3_Design_History.md`
 - Visual references: `Docs/Mosaic View V2.1.png` and `Docs/Reader View V2.1.png`
 - Master build brief: `Docs/MoodBoard_Codex_PWA_Master_Prompt.md`
 - V2.2 university approval and rights brief: `Docs/UNIVERSITY_NEWS_APPROVAL_BRIEF.md`
@@ -21,6 +21,7 @@
 
 - Active root snapshot: `content/snapshots/2026-07-16-v2-1`; pointer: `content/current.json`.
 - Additive Campus snapshot: `content/snapshots/2026-07-16-university-v2-2`; routes: `/campus`, `/campus/:topicSlug`, and `/campus/story/:slug`.
+- Campus V2.3 presentation root: `content/presentation/2026-07-17-v2-3`; regenerate it with `npm run presentation:build`, never hand-edit generated records.
 - The base `content/snapshots/2026-07-16` and all published snapshots are immutable; create a new dated or revision folder for later editorial changes.
 - Every content change must pass `npm run validate:content`.
 - Store only original MoodBoard synthesis, source metadata, and links; never copy full articles.
@@ -39,7 +40,8 @@
 - Keep this file concise; update only durable architecture, commands, snapshot, or release rules.
 - Run the scoped checks before each phase commit and the full validation suite before release.
 - Test commands: `npm run test:unit`, `npm run test:e2e`, `npm run test:a11y`, and `npm run test:visual`.
+- V2.3 release gate: `npm run validate:v2.3`; scoped generators/checks: `npm run tokens:check`, `npm run presentation:validate`, `npm run screenshots:check`, and `npm run textlint`.
 - University refresh commands: `npm run news:inspect`, `npm run news:sync`, `npm run news:validate`, and `npm run news:build-edition`.
 - All 70 Campus originals are approved for this attributed collection. Do not deploy the Campus collection until visual acceptance and explicit publication approval are recorded.
 - Reusable import workflow: `.agents/skills/news-to-moodboard-folio/SKILL.md`.
-- Release source of truth: root `README.md`; validation evidence: `Docs/PROTOTYPE_VALIDATION_REPORT.md`.
+- Release source of truth: root `README.md`; V2.3 validation evidence: `Docs/V2_3_IMPLEMENTATION_REPORT.md`; V2.2 evidence remains in `Docs/PROTOTYPE_VALIDATION_REPORT.md`.

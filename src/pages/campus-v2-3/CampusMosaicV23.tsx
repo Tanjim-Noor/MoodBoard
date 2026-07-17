@@ -1,0 +1,237 @@
+import { format } from "date-fns";
+import { ChevronDown, Sparkles } from "lucide-react";
+import { useEffect, type CSSProperties } from "react";
+import { Link } from "react-router-dom";
+import { EditorialImage } from "../../components/EditorialImage";
+import {
+  CategoryLabel,
+  ReferenceBottomNav,
+  ReferenceHeader,
+} from "../../components/v2-1/EditorialPrimitives";
+import { createFolioMaps, type FolioRepository } from "../../content/folio-repository";
+import {
+  tokenPathToCssVariable,
+  v23CompositionByEditionId,
+  v23PresentationByStoryId,
+  v23ThemeByTopicId,
+} from "../../content/v2-3/data";
+import { getPreferences, updatePreferences } from "../../lib/preferences";
+import { StoryCardV23 } from "./StoryCardV23";
+import "../../styles/reference-v2-1.css";
+import "../../styles/campus-v2-3.css";
+
+type EditionLink = { editionNumber: number; slug: string; title: string; path: string };
+
+function EditionInterludeV23({ repository }: { repository: FolioRepository }) {
+  const sourceById = createFolioMaps(repository).sourceById;
+  const interlude = repository.edition.interlude;
+  const positions = interlude.type === "disagreement" ? interlude.positions : interlude.points;
+  return (
+    <section className="v23-interlude" aria-labelledby="v23-interlude-heading">
+      <header>
+        <CategoryLabel>
+          {interlude.type === "disagreement" ? "Perspectives" : "Editorial context"}
+        </CategoryLabel>
+        <h2 id="v23-interlude-heading">{interlude.label}</h2>
+      </header>
+      <div className="v23-interlude__positions">
+        {positions.map((position) => (
+          <article key={position.sourceId}>
+            <h3>{position.statement}</h3>
+            <p>{position.context}</p>
+            {sourceById.get(position.sourceId) && (
+              <span>{sourceById.get(position.sourceId)?.publisher}</span>
+            )}
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export function CampusMosaicV23({
+  repository,
+  homePath,
+  editionLinks,
+  activeEditionSlug,
+}: {
+  repository: FolioRepository;
+  homePath: string;
+  editionLinks: EditionLink[];
+  activeEditionSlug: string;
+}) {
+  const maps = createFolioMaps(repository);
+  const edition = repository.edition;
+  const topic = maps.topicById.get(edition.featuredTopicId);
+  const theme = v23ThemeByTopicId.get(edition.featuredTopicId);
+  const composition = v23CompositionByEditionId.get(edition.id);
+  if (!topic || !theme || !composition) throw new Error(`Incomplete V2.3 folio ${edition.id}.`);
+  const cover = topic.heroImageId ? maps.imageById.get(topic.heroImageId) : undefined;
+  const style = {
+    "--v23-canvas": tokenPathToCssVariable(theme.canvasToken),
+    "--v23-accent": tokenPathToCssVariable(theme.primaryAccentToken),
+    "--v23-secondary": tokenPathToCssVariable(theme.secondaryAccentToken),
+  } as CSSProperties;
+
+  useEffect(() => {
+    document.title = `${edition.title} · Campus · MoodBoard`;
+    const saved = getPreferences().campusMosaicScroll;
+    if (saved) requestAnimationFrame(() => window.scrollTo({ top: saved }));
+    return () => {
+      document.title = "MoodBoard";
+    };
+  }, [edition.title]);
+
+  const savePosition = () => updatePreferences({ campusMosaicScroll: window.scrollY });
+  return (
+    <div
+      className="v23-shell"
+      data-atmosphere={theme.atmosphere}
+      data-motif={theme.motifFamily}
+      data-density={theme.decorativeDensity}
+      data-rhythm={theme.rhythm}
+      style={style}
+    >
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
+      <ReferenceHeader homePath={homePath} />
+      <main id="main-content" className="v23-mosaic">
+        <nav className="v23-category-rail" aria-label="Edition categories">
+          <Link to={homePath} aria-current="page">
+            Campus
+          </Link>
+          <Link to="/">For You</Link>
+          <Link to="/topics">Topics</Link>
+          <Link to="/saved">Saved</Link>
+        </nav>
+
+        <details className="v23-edition-index">
+          <summary>
+            <span>Browse {editionLinks.length} Campus folios</span>
+            <ChevronDown aria-hidden="true" size={18} />
+          </summary>
+          <nav aria-label="Campus topics" className="v23-edition-index__links">
+            {editionLinks.map((link) => (
+              <Link
+                key={link.slug}
+                to={link.path}
+                aria-current={link.slug === activeEditionSlug ? "page" : undefined}
+              >
+                <span>{String(link.editionNumber).padStart(3, "0")}</span>
+                {link.title}
+              </Link>
+            ))}
+          </nav>
+        </details>
+
+        <section className="v23-folio-intro" aria-label="Folio identity">
+          <div>
+            <Sparkles aria-hidden="true" size={17} />
+            <span>{topic.recommendationReason}</span>
+          </div>
+          <p>
+            <span>Edition {String(edition.editionNumber).padStart(3, "0")}</span>
+            <span>{format(new Date(`${edition.date}T12:00:00`), "d MMMM yyyy")}</span>
+            <span>
+              {edition.primaryStoryIds.length + edition.supportingStoryIds.length} stories
+            </span>
+          </p>
+        </section>
+
+        <section className="v23-topic-opener" aria-labelledby="v23-topic-title">
+          <div className="v23-topic-opener__copy">
+            <CategoryLabel>{theme.atmosphere.replaceAll("-", " ")}</CategoryLabel>
+            <h1 id="v23-topic-title">{edition.title}</h1>
+            <h2>{edition.framingHeadline}</h2>
+            <p>{topic.description}</p>
+            <dl>
+              <div>
+                <dt>Visual rhythm</dt>
+                <dd>{theme.rhythm}</dd>
+              </div>
+              <div>
+                <dt>Editorial mode</dt>
+                <dd>{theme.motifFamily.replaceAll("-", " ")}</dd>
+              </div>
+            </dl>
+          </div>
+          <div className="v23-topic-opener__visual">
+            {cover ? (
+              <EditorialImage
+                asset={cover}
+                className="v23-topic-opener__image"
+                eager
+                sizes="(min-width: 48rem) 34rem, 52vw"
+                objectPosition={`${cover.focalPoint.x}% ${cover.focalPoint.y}%`}
+                showCredit={false}
+              />
+            ) : (
+              <div
+                className="v23-topic-opener__fallback"
+                role="img"
+                aria-label={`Text-first cover for ${edition.title}`}
+              >
+                MoodBoard Campus
+              </div>
+            )}
+            <span className="v23-topic-opener__motif" aria-hidden="true" />
+          </div>
+        </section>
+
+        <section className="v23-primary-sequence" aria-label="Primary stories">
+          {composition.slots.slice(0, 4).map((slot, index) => {
+            const story = maps.storyById.get(slot.storyId);
+            const presentation = v23PresentationByStoryId.get(slot.storyId);
+            if (!story || !presentation) return null;
+            return (
+              <StoryCardV23
+                key={slot.storyId}
+                story={story}
+                presentation={presentation}
+                repository={repository}
+                number={index + 1}
+                routeBase="/campus"
+                weight="primary"
+                onOpen={savePosition}
+              />
+            );
+          })}
+        </section>
+
+        <EditionInterludeV23 repository={repository} />
+
+        <section className="v23-supporting-sequence" aria-label="Supporting stories">
+          {composition.slots.slice(4).map((slot, index) => {
+            const story = maps.storyById.get(slot.storyId);
+            const presentation = v23PresentationByStoryId.get(slot.storyId);
+            if (!story || !presentation) return null;
+            return (
+              <StoryCardV23
+                key={slot.storyId}
+                story={story}
+                presentation={presentation}
+                repository={repository}
+                number={index + 5}
+                routeBase="/campus"
+                weight="supporting"
+                onOpen={savePosition}
+              />
+            );
+          })}
+        </section>
+
+        <footer className="v23-colophon">
+          <CategoryLabel>Finite edition</CategoryLabel>
+          <h2>{edition.colophon.heading}</h2>
+          <p>
+            {edition.colophon.storyCount} stories · {edition.colophon.updateLabel}
+          </p>
+          <p>{edition.colophon.refreshNote}</p>
+          <Link to="/about-sources">About sources and corrections</Link>
+        </footer>
+      </main>
+      <ReferenceBottomNav homePath={homePath} />
+    </div>
+  );
+}

@@ -1,6 +1,6 @@
 # MoodBoard Editorial Folio
 
-MoodBoard V2.2 is a mobile-first, installable visual-news prototype. It turns a finite dated snapshot into two primary experiences: a context-led Mosaic and a focused Reader with retained sources, event facts, uncertainty, next steps, and correction history.
+MoodBoard V2.3 is a mobile-first, installable visual-news prototype. It turns a finite dated snapshot into two primary experiences: a context-led Mosaic and a focused Reader with retained sources, event facts, uncertainty, next steps, and correction history. Campus now uses a deterministic adaptive presentation layer: bounded topic atmospheres, ten story variants, semantic Reader blocks, and whole-folio composition are generated and reviewed before the browser renders them.
 
 The active root snapshot remains **2026-07-16-v2-1**, with its original 42-story corpus and Edition 021 experience unchanged. A separate immutable university snapshot, **2026-07-16-university-v2-2**, powers 12 finite Campus folios covering all 70 extracted APSpace announcements. It is a prototype, not a live publisher or automated news feed.
 
@@ -16,7 +16,7 @@ Edition 021 remains at `/` and `/story/:slug`, with an additive Campus navigatio
 
 ## Stack
 
-React 19, strict TypeScript, Vite, React Router, Zod, date-fns, Lucide, Vitest, Playwright, axe, `vite-plugin-pwa`, Workbox, Sharp, and OpenAI Sites.
+React 19, strict TypeScript, Vite, React Router, Zod, date-fns, Lucide, Vitest, Playwright, axe, Style Dictionary, textlint, `vite-plugin-pwa`, Workbox, Sharp, and OpenAI Sites.
 
 The browser build is emitted to `dist/`. Sites-specific output includes:
 
@@ -52,11 +52,16 @@ npm run test:unit
 npm run test:e2e
 npm run test:a11y
 npm run test:visual
+npm run tokens:check
+npm run presentation:validate
+npm run screenshots:check
+npm run textlint
+npm run validate:v2.3
 ```
 
 `npm test` runs the unit/component and full production-browser suites. Coverage includes production and comparison routes, legacy URL compatibility, axe scans, seven responsive sizes, direct navigation, saved-state persistence, visual evidence, and offline reload coverage.
 
-See [Docs/PROTOTYPE_VALIDATION_REPORT.md](Docs/PROTOTYPE_VALIDATION_REPORT.md) for exact results, visual deviations, accessibility notes, bundle findings, and remaining manual checks.
+See [Docs/V2_3_IMPLEMENTATION_REPORT.md](Docs/V2_3_IMPLEMENTATION_REPORT.md) for V2.3 results, visual evidence, accessibility notes, review gates, and rollback. The earlier V2.2 evidence remains in [Docs/PROTOTYPE_VALIDATION_REPORT.md](Docs/PROTOTYPE_VALIDATION_REPORT.md).
 
 ## Content workflow
 
@@ -82,6 +87,21 @@ npm run news:build-edition
 The reusable repo-local workflow is documented as `$news-to-moodboard-folio` in `.agents/skills/news-to-moodboard-folio/`.
 
 The source presentation package remains in `content/reference-v2-1/`. Its promoted content is copied into `content/snapshots/2026-07-16-v2-1/`; the base `2026-07-16` snapshot remains byte-unchanged.
+
+### V2.3 presentation workflow
+
+The immutable Campus editorial snapshot remains the source of factual truth. Presentation truth is versioned separately under `content/presentation/2026-07-17-v2-3/`.
+
+To add a topic, add its Editorial Folio to a new immutable snapshot, then add a reviewed topic override with an approved atmosphere, semantic token paths, motif, density, and rhythm. To add a story, preserve its source, rights, image, correction, and factual fields; regenerate image signals and the presentation manifest; then review confidence and any quality-gate reasons.
+
+```bash
+npm run tokens:check
+npm run presentation:build
+npm run presentation:validate
+npm run test:v2.3
+```
+
+To add a layout variant safely, extend the Zod variant enum, resolver compatibility rules, shared card primitive, bounded CSS variant, and unit/Playwright matrices together. A variant may alter geometry and image weight; it must not alter factual content, route behavior, source semantics, control targets, or DOM reading order. Never hand-edit generated token or manifest files.
 
 ## Image workflow
 

@@ -18,6 +18,7 @@
     "scripts/**/*.ts",
     "src/content/schema.ts",
     "src/content/reference-schema.ts",
+    "src/content/v2-3/**/*.ts",
     "src/content/university-news-schema.ts"
   ]
 }

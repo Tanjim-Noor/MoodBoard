@@ -1,0 +1,2544 @@
+[
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11097",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 56,
+      "b": 152
+    },
+    "oklch": {
+      "l": 0.38123,
+      "c": 0.16441,
+      "h": 262.227
+    },
+    "perceptualLightness": 0.38123,
+    "chroma": 0.16441,
+    "contrastEstimate": 10.348,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11107",
+    "dominantCandidate": {
+      "r": 248,
+      "g": 248,
+      "b": 248
+    },
+    "oklch": {
+      "l": 0.97913,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.97913,
+    "chroma": 0,
+    "contrastEstimate": 19.774,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "medium",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11126",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 24,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.24997,
+      "c": 0.11632,
+      "h": 266.191
+    },
+    "perceptualLightness": 0.24997,
+    "chroma": 0.11632,
+    "contrastEstimate": 16.382,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11129",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11134",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11147",
+    "dominantCandidate": {
+      "r": 40,
+      "g": 56,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.34275,
+      "c": 0.06033,
+      "h": 263.32
+    },
+    "perceptualLightness": 0.34275,
+    "chroma": 0.06033,
+    "contrastEstimate": 11.687,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11150",
+    "dominantCandidate": {
+      "r": 248,
+      "g": 248,
+      "b": 248
+    },
+    "oklch": {
+      "l": 0.97913,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.97913,
+    "chroma": 0,
+    "contrastEstimate": 19.774,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11162",
+    "dominantCandidate": {
+      "r": 24,
+      "g": 40,
+      "b": 168
+    },
+    "oklch": {
+      "l": 0.37442,
+      "c": 0.19971,
+      "h": 267.576
+    },
+    "perceptualLightness": 0.37442,
+    "chroma": 0.19971,
+    "contrastEstimate": 11.008,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11184",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 24,
+      "b": 56
+    },
+    "oklch": {
+      "l": 0.21713,
+      "c": 0.06614,
+      "h": 262.248
+    },
+    "perceptualLightness": 0.21713,
+    "chroma": 0.06614,
+    "contrastEstimate": 17.528,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 548,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11199",
+    "dominantCandidate": {
+      "r": 136,
+      "g": 136,
+      "b": 120
+    },
+    "oklch": {
+      "l": 0.62209,
+      "c": 0.02337,
+      "h": 107.06
+    },
+    "perceptualLightness": 0.62209,
+    "chroma": 0.02337,
+    "contrastEstimate": 5.84,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11207",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 56,
+      "b": 152
+    },
+    "oklch": {
+      "l": 0.38123,
+      "c": 0.16441,
+      "h": 262.227
+    },
+    "perceptualLightness": 0.38123,
+    "chroma": 0.16441,
+    "contrastEstimate": 10.348,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11210",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11227",
+    "dominantCandidate": {
+      "r": 40,
+      "g": 56,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.34275,
+      "c": 0.06033,
+      "h": 263.32
+    },
+    "perceptualLightness": 0.34275,
+    "chroma": 0.06033,
+    "contrastEstimate": 11.687,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11233",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11256",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 24,
+      "b": 56
+    },
+    "oklch": {
+      "l": 0.21713,
+      "c": 0.06614,
+      "h": 262.248
+    },
+    "perceptualLightness": 0.21713,
+    "chroma": 0.06614,
+    "contrastEstimate": 17.528,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11298",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 24,
+      "b": 72
+    },
+    "oklch": {
+      "l": 0.23258,
+      "c": 0.09225,
+      "h": 265.387
+    },
+    "perceptualLightness": 0.23258,
+    "chroma": 0.09225,
+    "contrastEstimate": 17.01,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11301",
+    "dominantCandidate": {
+      "r": 232,
+      "g": 232,
+      "b": 216
+    },
+    "oklch": {
+      "l": 0.92666,
+      "c": 0.02128,
+      "h": 106.808
+    },
+    "perceptualLightness": 0.92666,
+    "chroma": 0.02128,
+    "contrastEstimate": 16.965,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11337",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11369",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11372",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11401",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11427",
+    "dominantCandidate": {
+      "r": 24,
+      "g": 56,
+      "b": 104
+    },
+    "oklch": {
+      "l": 0.34458,
+      "c": 0.09216,
+      "h": 258.483
+    },
+    "perceptualLightness": 0.34458,
+    "chroma": 0.09216,
+    "contrastEstimate": 11.638,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11437",
+    "dominantCandidate": {
+      "r": 24,
+      "g": 24,
+      "b": 24
+    },
+    "oklch": {
+      "l": 0.20904,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.20904,
+    "chroma": 0,
+    "contrastEstimate": 17.756,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "medium",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11440",
+    "dominantCandidate": {
+      "r": 24,
+      "g": 40,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.29329,
+      "c": 0.08915,
+      "h": 266.934
+    },
+    "perceptualLightness": 0.29329,
+    "chroma": 0.08915,
+    "contrastEstimate": 14.158,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11443",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 40,
+      "b": 72
+    },
+    "oklch": {
+      "l": 0.27334,
+      "c": 0.06974,
+      "h": 251.981
+    },
+    "perceptualLightness": 0.27334,
+    "chroma": 0.06974,
+    "contrastEstimate": 14.921,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11454",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11457",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11460",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11463",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11472",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11500",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 40,
+      "b": 72
+    },
+    "oklch": {
+      "l": 0.27334,
+      "c": 0.06974,
+      "h": 251.981
+    },
+    "perceptualLightness": 0.27334,
+    "chroma": 0.06974,
+    "contrastEstimate": 14.921,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11510",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 24,
+      "b": 72
+    },
+    "oklch": {
+      "l": 0.23258,
+      "c": 0.09225,
+      "h": 265.387
+    },
+    "perceptualLightness": 0.23258,
+    "chroma": 0.09225,
+    "contrastEstimate": 17.01,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11520",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11523",
+    "dominantCandidate": {
+      "r": 40,
+      "g": 56,
+      "b": 200
+    },
+    "oklch": {
+      "l": 0.43943,
+      "c": 0.21882,
+      "h": 269.045
+    },
+    "perceptualLightness": 0.43943,
+    "chroma": 0.21882,
+    "contrastEstimate": 8.434,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11526",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11529",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 40,
+      "b": 72
+    },
+    "oklch": {
+      "l": 0.27334,
+      "c": 0.06974,
+      "h": 251.981
+    },
+    "perceptualLightness": 0.27334,
+    "chroma": 0.06974,
+    "contrastEstimate": 14.921,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11531",
+    "dominantCandidate": {
+      "r": 184,
+      "g": 200,
+      "b": 200
+    },
+    "oklch": {
+      "l": 0.82057,
+      "c": 0.01748,
+      "h": 196.817
+    },
+    "perceptualLightness": 0.82057,
+    "chroma": 0.01748,
+    "contrastEstimate": 12.134,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11561",
+    "dominantCandidate": {
+      "r": 200,
+      "g": 200,
+      "b": 216
+    },
+    "oklch": {
+      "l": 0.83767,
+      "c": 0.02212,
+      "h": 285.913
+    },
+    "perceptualLightness": 0.83767,
+    "chroma": 0.02212,
+    "contrastEstimate": 12.709,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11572",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11589",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 40,
+      "b": 72
+    },
+    "oklch": {
+      "l": 0.27334,
+      "c": 0.06974,
+      "h": 251.981
+    },
+    "perceptualLightness": 0.27334,
+    "chroma": 0.06974,
+    "contrastEstimate": 14.921,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11592",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 72
+    },
+    "oklch": {
+      "l": 0.2019,
+      "c": 0.11229,
+      "h": 270.397
+    },
+    "perceptualLightness": 0.2019,
+    "chroma": 0.11229,
+    "contrastEstimate": 18.443,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11595",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 548,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "medium",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11598",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11605",
+    "dominantCandidate": {
+      "r": 40,
+      "g": 56,
+      "b": 200
+    },
+    "oklch": {
+      "l": 0.43943,
+      "c": 0.21882,
+      "h": 269.045
+    },
+    "perceptualLightness": 0.43943,
+    "chroma": 0.21882,
+    "contrastEstimate": 8.434,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11608",
+    "dominantCandidate": {
+      "r": 248,
+      "g": 248,
+      "b": 248
+    },
+    "oklch": {
+      "l": 0.97913,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.97913,
+    "chroma": 0,
+    "contrastEstimate": 19.774,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "medium",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11612",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11615",
+    "dominantCandidate": {
+      "r": 56,
+      "g": 56,
+      "b": 56
+    },
+    "oklch": {
+      "l": 0.3407,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.3407,
+    "chroma": 0,
+    "contrastEstimate": 11.726,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11628",
+    "dominantCandidate": {
+      "r": 40,
+      "g": 24,
+      "b": 24
+    },
+    "oklch": {
+      "l": 0.23012,
+      "c": 0.02595,
+      "h": 19.243
+    },
+    "perceptualLightness": 0.23012,
+    "chroma": 0.02595,
+    "contrastEstimate": 17.017,
+    "temperature": "warm",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "medium",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11631",
+    "dominantCandidate": {
+      "r": 248,
+      "g": 248,
+      "b": 248
+    },
+    "oklch": {
+      "l": 0.97913,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.97913,
+    "chroma": 0,
+    "contrastEstimate": 19.774,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11636",
+    "dominantCandidate": {
+      "r": 248,
+      "g": 248,
+      "b": 248
+    },
+    "oklch": {
+      "l": 0.97913,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.97913,
+    "chroma": 0,
+    "contrastEstimate": 19.774,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11643",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11648",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11651",
+    "dominantCandidate": {
+      "r": 40,
+      "g": 56,
+      "b": 104
+    },
+    "oklch": {
+      "l": 0.35322,
+      "c": 0.08601,
+      "h": 267.953
+    },
+    "perceptualLightness": 0.35322,
+    "chroma": 0.08601,
+    "contrastEstimate": 11.316,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11671",
+    "dominantCandidate": {
+      "r": 40,
+      "g": 56,
+      "b": 200
+    },
+    "oklch": {
+      "l": 0.43943,
+      "c": 0.21882,
+      "h": 269.045
+    },
+    "perceptualLightness": 0.43943,
+    "chroma": 0.21882,
+    "contrastEstimate": 8.434,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11674",
+    "dominantCandidate": {
+      "r": 24,
+      "g": 24,
+      "b": 72
+    },
+    "oklch": {
+      "l": 0.24295,
+      "c": 0.08726,
+      "h": 277.709
+    },
+    "perceptualLightness": 0.24295,
+    "chroma": 0.08726,
+    "contrastEstimate": 16.626,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "medium",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11677",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 24
+    },
+    "oklch": {
+      "l": 0.14512,
+      "c": 0.03439,
+      "h": 281.233
+    },
+    "perceptualLightness": 0.14512,
+    "chroma": 0.03439,
+    "contrastEstimate": 19.844,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 1810,
+    "height": 1094,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11680",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 1810,
+    "height": 1094,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "medium",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11699",
+    "dominantCandidate": {
+      "r": 216,
+      "g": 184,
+      "b": 136
+    },
+    "oklch": {
+      "l": 0.799,
+      "c": 0.07323,
+      "h": 77.494
+    },
+    "perceptualLightness": 0.799,
+    "chroma": 0.07323,
+    "contrastEstimate": 11.131,
+    "temperature": "warm",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11703",
+    "dominantCandidate": {
+      "r": 248,
+      "g": 248,
+      "b": 248
+    },
+    "oklch": {
+      "l": 0.97913,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.97913,
+    "chroma": 0,
+    "contrastEstimate": 19.774,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 1328,
+    "height": 800,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11706",
+    "dominantCandidate": {
+      "r": 24,
+      "g": 24,
+      "b": 24
+    },
+    "oklch": {
+      "l": 0.20904,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.20904,
+    "chroma": 0,
+    "contrastEstimate": 17.756,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-partnership",
+    "dominantCandidate": {
+      "r": 136,
+      "g": 184,
+      "b": 200
+    },
+    "oklch": {
+      "l": 0.75409,
+      "c": 0.0556,
+      "h": 220.453
+    },
+    "perceptualLightness": 0.75409,
+    "chroma": 0.0556,
+    "contrastEstimate": 9.737,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11718",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-champions",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 548,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-tedx",
+    "dominantCandidate": {
+      "r": 24,
+      "g": 24,
+      "b": 24
+    },
+    "oklch": {
+      "l": 0.20904,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.20904,
+    "chroma": 0,
+    "contrastEstimate": 17.756,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11744",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-11747",
+    "dominantCandidate": {
+      "r": 40,
+      "g": 56,
+      "b": 200
+    },
+    "oklch": {
+      "l": 0.43943,
+      "c": 0.21882,
+      "h": 269.045
+    },
+    "perceptualLightness": 0.43943,
+    "chroma": 0.21882,
+    "contrastEstimate": 8.434,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-acca",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 56,
+      "b": 136
+    },
+    "oklch": {
+      "l": 0.36626,
+      "c": 0.14263,
+      "h": 260.673
+    },
+    "perceptualLightness": 0.36626,
+    "chroma": 0.14263,
+    "contrastEstimate": 10.872,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-muba",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-prompt",
+    "dominantCandidate": {
+      "r": 248,
+      "g": 248,
+      "b": 248
+    },
+    "oklch": {
+      "l": 0.97913,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.97913,
+    "chroma": 0,
+    "contrastEstimate": 19.774,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "medium",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-259",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 24,
+      "b": 56
+    },
+    "oklch": {
+      "l": 0.21713,
+      "c": 0.06614,
+      "h": 262.248
+    },
+    "perceptualLightness": 0.21713,
+    "chroma": 0.06614,
+    "contrastEstimate": 17.528,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 960,
+    "height": 360,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": true,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-image-topic-cover",
+    "dominantCandidate": {
+      "r": 136,
+      "g": 184,
+      "b": 200
+    },
+    "oklch": {
+      "l": 0.75409,
+      "c": 0.0556,
+      "h": 220.453
+    },
+    "perceptualLightness": 0.75409,
+    "chroma": 0.0556,
+    "contrastEstimate": 9.737,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-topic-cover-ai-digital-futures",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-topic-cover-cybersecurity-technical-excellence",
+    "dominantCandidate": {
+      "r": 40,
+      "g": 56,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.34275,
+      "c": 0.06033,
+      "h": 263.32
+    },
+    "perceptualLightness": 0.34275,
+    "chroma": 0.06033,
+    "contrastEstimate": 11.687,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-topic-cover-competitions-creative-challenges",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 24,
+      "b": 72
+    },
+    "oklch": {
+      "l": 0.23258,
+      "c": 0.09225,
+      "h": 265.387
+    },
+    "perceptualLightness": 0.23258,
+    "chroma": 0.09225,
+    "contrastEstimate": 17.01,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-topic-cover-engineering-applied-innovation",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 40,
+      "b": 72
+    },
+    "oklch": {
+      "l": 0.27334,
+      "c": 0.06974,
+      "h": 251.981
+    },
+    "perceptualLightness": 0.27334,
+    "chroma": 0.06974,
+    "contrastEstimate": 14.921,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-topic-cover-careers-credentials-global-skills",
+    "dominantCandidate": {
+      "r": 136,
+      "g": 136,
+      "b": 120
+    },
+    "oklch": {
+      "l": 0.62209,
+      "c": 0.02337,
+      "h": 107.06
+    },
+    "perceptualLightness": 0.62209,
+    "chroma": 0.02337,
+    "contrastEstimate": 5.84,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-topic-cover-research-academic-leadership",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-topic-cover-partnerships-global-pathways",
+    "dominantCandidate": {
+      "r": 232,
+      "g": 232,
+      "b": 216
+    },
+    "oklch": {
+      "l": 0.92666,
+      "c": 0.02128,
+      "h": 106.808
+    },
+    "perceptualLightness": 0.92666,
+    "chroma": 0.02128,
+    "contrastEstimate": 16.965,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-topic-cover-sustainability-community",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-topic-cover-culture-sport-campus-life",
+    "dominantCandidate": {
+      "r": 248,
+      "g": 248,
+      "b": 248
+    },
+    "oklch": {
+      "l": 0.97913,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.97913,
+    "chroma": 0,
+    "contrastEstimate": 19.774,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-topic-cover-business-accounting-success",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 88
+    },
+    "oklch": {
+      "l": 0.22416,
+      "c": 0.13334,
+      "h": 268.703
+    },
+    "perceptualLightness": 0.22416,
+    "chroma": 0.13334,
+    "contrastEstimate": 17.707,
+    "temperature": "cool",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "unknown",
+    "visualComplexity": "high",
+    "mediaType": "documentary",
+    "permittedTreatments": ["documentary", "monochrome", "full-bleed", "paper-plate", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  },
+  {
+    "schemaVersion": "2.3.0",
+    "imageId": "apu-topic-cover-university-student-recognition",
+    "dominantCandidate": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "oklch": {
+      "l": 0.13441,
+      "c": 0,
+      "h": 89.876
+    },
+    "perceptualLightness": 0.13441,
+    "chroma": 0,
+    "contrastEstimate": 20.027,
+    "temperature": "neutral",
+    "orientation": "landscape",
+    "width": 905,
+    "height": 547,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    },
+    "embeddedTextRisk": "high",
+    "visualComplexity": "high",
+    "mediaType": "graphic",
+    "permittedTreatments": ["paper-plate", "diagrammatic", "full-bleed", "cutout", "text-first"],
+    "lowResolution": false,
+    "sensitivityConcern": false
+  }
+]

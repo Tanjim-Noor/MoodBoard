@@ -15,6 +15,7 @@ const campusStoryUrl = `/campus/story/${campusStorySlug}`;
 
 async function settleLocalImages(page: Page) {
   for (const image of await page.locator("img").all()) {
+    if (!(await image.isVisible())) continue;
     await image.scrollIntoViewIfNeeded();
     await expect.poll(() => image.evaluate((node) => node.naturalWidth)).toBeGreaterThan(0);
   }
@@ -24,7 +25,7 @@ async function settleLocalImages(page: Page) {
 
 const cleanFullPageCapture = `
   .skip-link, .pwa-toast { display: none !important; }
-  .bottom-nav, .reader-header, .v21-bottom-nav, .v21-reader-header { position: static !important; }
+  .bottom-nav, .reader-header, .v21-bottom-nav, .v21-reader-header, .v23-reader-header { position: static !important; }
 `;
 
 test("V2.1 protected Mosaic and Reader preserve finite navigation and saved state", async ({
@@ -72,14 +73,15 @@ test("Campus is the separate university Edition 022 with original local media", 
 }) => {
   await page.goto("/campus");
   await expect(page.getByRole("heading", { name: "APU Opportunities & Innovation" })).toBeVisible();
-  await expect(page.locator(".v21-primary-grid article")).toHaveCount(4);
-  await expect(page.locator(".v21-support-grid article")).toHaveCount(2);
+  await expect(page.locator(".v23-primary-sequence article")).toHaveCount(4);
+  await expect(page.locator(".v23-supporting-sequence article")).toHaveCount(2);
+  await page.locator(".v23-edition-index summary").click();
   await expect(
     page.getByRole("navigation", { name: "Campus topics" }).getByRole("link"),
   ).toHaveCount(12);
   await settleLocalImages(page);
   const imageSources = await page
-    .locator(".v21-mosaic img")
+    .locator(".v23-mosaic img")
     .evaluateAll((images) => images.map((image) => (image as HTMLImageElement).currentSrc));
   expect(imageSources).toHaveLength(7);
   expect(imageSources.every((source) => source.includes("/assets/editorial/apu-image-"))).toBe(
@@ -89,6 +91,7 @@ test("Campus is the separate university Edition 022 with original local media", 
 
 test("all twelve Campus folios keep finite composition and direct Readers", async ({ page }) => {
   await page.goto("/campus");
+  await page.locator(".v23-edition-index summary").click();
   const topicLinks = page.getByRole("navigation", { name: "Campus topics" }).getByRole("link");
   await expect(topicLinks).toHaveCount(12);
   const topicPaths = await topicLinks.evaluateAll((links) =>
@@ -98,8 +101,9 @@ test("all twelve Campus folios keep finite composition and direct Readers", asyn
   expect(new Set(topicPaths).size).toBe(12);
   for (const topicPath of topicPaths) {
     await page.goto(topicPath);
-    await expect(page.locator(".v21-primary-grid article")).toHaveCount(4);
-    await expect(page.locator(".v21-support-grid article")).toHaveCount(2);
+    await expect(page.locator(".v23-primary-sequence article")).toHaveCount(4);
+    await expect(page.locator(".v23-supporting-sequence article")).toHaveCount(2);
+    await page.locator(".v23-edition-index summary").click();
     await expect(
       page.getByRole("navigation", { name: "Campus topics" }).locator('a[aria-current="page"]'),
     ).toHaveCount(1);
@@ -141,8 +145,8 @@ test("Reader, source, save, share, scroll restoration, persistence, and offline 
   await page.getByRole("button", { name: "Share story" }).click();
   await expect(page.getByText(/Story (link copied|shared)|Sharing is unavailable/)).toBeAttached();
 
-  await page.locator(".v21-reader-sources").scrollIntoViewIfNeeded();
-  await expect(page.getByRole("heading", { name: "Plan your next step" })).toBeVisible();
+  await page.locator(".v23-reader-sources").scrollIntoViewIfNeeded();
+  await expect(page.getByRole("heading", { name: "Plan the practical details" })).toBeVisible();
   await expect(page.getByRole("link", { name: /Open registration/ })).toHaveAttribute(
     "href",
     /^https:\/\/youthos\.org/,
@@ -208,14 +212,14 @@ test("all six university cards route to event and non-event Readers", async ({ p
     "tedx-asia-pacific-u-room-to-breathe-2026",
   ];
   await page.goto("/campus");
-  await expect(page.locator(".v21-primary-grid article, .v21-support-grid article")).toHaveCount(6);
+  await expect(page.locator(".v23-story-card")).toHaveCount(6);
   for (const slug of routes) {
     await page.goto(`/campus/story/${slug}`);
     await expect(page.locator("h1")).toBeVisible();
     await expect(page.getByRole("heading", { name: "Read the record yourself." })).toBeVisible();
   }
   await page.goto("/campus/story/apu-jet-engineering-smart-partnership-seed-grant");
-  await expect(page.locator(".v21-reader-event")).toHaveCount(0);
+  await expect(page.locator(".v23-block--event")).toHaveCount(0);
   await page.goto("/campus/story/muba-blockchain-hackathon-2026");
   await expect(page.getByText("Not provided in the announcement").first()).toBeVisible();
 });
@@ -240,6 +244,13 @@ test("keyboard focus, large text, and narrow reflow", async ({ page }) => {
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
     await page.evaluate(() => document.documentElement.clientWidth),
   );
+
+  await page.goto("/campus");
+  await expect(page.locator("html")).toHaveAttribute("data-text-scale", "large");
+  await expect(page.locator(".v23-primary-sequence")).toHaveCSS("grid-template-columns", /.+/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+    await page.evaluate(() => document.documentElement.clientWidth),
+  );
 });
 
 const axeRoutes = [
@@ -248,6 +259,11 @@ const axeRoutes = [
   "/campus",
   "/campus/ai-digital-futures",
   campusStoryUrl,
+  "/campus/story/acca-accelerate-programme-2026-briefing",
+  "/campus/story/apu-students-national-ai-competition-champions-2026",
+  "/campus/story/apu-jet-engineering-smart-partnership-seed-grant",
+  "/campus/story/muba-blockchain-hackathon-2026",
+  "/campus/story/tedx-asia-pacific-u-room-to-breathe-2026",
   legacyStoryUrl,
   "/topics",
   "/saved",
@@ -281,10 +297,116 @@ for (const viewport of [
   });
 }
 
+const v23RepresentativeReaders = [
+  ["opportunity", "prompt-to-pipeline-agentic-data-science-google-cloud", "text-led-coverline"],
+  ["career guidance", "acca-accelerate-programme-2026-briefing", "blueprint-plate"],
+  ["achievement", "apu-students-national-ai-competition-champions-2026", "achievement-record"],
+  ["partnership", "apu-jet-engineering-smart-partnership-seed-grant", "partnership-document"],
+  ["competition", "muba-blockchain-hackathon-2026", "deadline-board"],
+  ["culture", "tedx-asia-pacific-u-room-to-breathe-2026", "culture-poster"],
+] as const;
+
+for (const [kind, slug, variant] of v23RepresentativeReaders) {
+  test(`V2.3 ${kind} Reader uses ${variant}`, async ({ page }) => {
+    await page.goto(`/campus/story/${slug}`);
+    await expect(page.locator(".v23-reader-shell")).toHaveAttribute("data-variant", variant);
+    await expect(page.locator("h1")).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Read the record yourself." })).toBeVisible();
+    await expect(page.locator(".v21-bottom-nav")).toHaveCount(0);
+  });
+}
+
+test("@visual V2.3 adaptive topic and Reader showcase 390x844", async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 390, height: 844 });
+  const topicRoutes = [
+    ["experimental-futures", "/campus/ai-digital-futures"],
+    ["institutional-partnerships", "/campus/partnerships-global-pathways"],
+    ["reflective-culture", "/campus/culture-sport-campus-life"],
+  ] as const;
+  for (const [name, route] of topicRoutes) {
+    await page.goto(route);
+    await expect(page.locator(".v23-mosaic")).toBeVisible();
+    await expect(page.locator("h1")).toBeVisible();
+    await settleLocalImages(page);
+    await page.screenshot({
+      fullPage: true,
+      path: path.join("artifacts", "v2-3", "showcase", `topic-${name}-full-390x844.png`),
+      style: cleanFullPageCapture,
+    });
+  }
+  const readerRoutes = [
+    ["acca-career", "acca-accelerate-programme-2026-briefing"],
+    ["sentinai-achievement", "apu-students-national-ai-competition-champions-2026"],
+    ["jet-partnership", "apu-jet-engineering-smart-partnership-seed-grant"],
+    ["muba-competition", "muba-blockchain-hackathon-2026"],
+    ["tedx-culture", "tedx-asia-pacific-u-room-to-breathe-2026"],
+  ] as const;
+  for (const [name, slug] of readerRoutes) {
+    await page.goto(`/campus/story/${slug}`);
+    await expect(page.locator(".v23-reader-shell")).toBeVisible();
+    await expect(page.locator("h1")).toBeVisible();
+    await settleLocalImages(page);
+    await page.screenshot({
+      fullPage: false,
+      path: path.join("artifacts", "v2-3", "showcase", `reader-${name}-top-390x844.png`),
+      style: ".skip-link, .pwa-toast { display: none !important; }",
+    });
+    await page.screenshot({
+      fullPage: true,
+      path: path.join("artifacts", "v2-3", "showcase", `reader-${name}-full-390x844.png`),
+      style: cleanFullPageCapture,
+    });
+  }
+});
+
 for (const viewport of [
+  { width: 320, height: 568 },
   { width: 360, height: 800 },
   { width: 390, height: 844 },
   { width: 430, height: 932 },
+  { width: 768, height: 1024 },
+]) {
+  test(`V2.3 responsive reflow ${viewport.width}x${viewport.height}`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    for (const route of [
+      "/campus",
+      ...v23RepresentativeReaders.map(([, slug]) => `/campus/story/${slug}`),
+    ]) {
+      await page.goto(route);
+      await expect(page.locator("h1")).toBeVisible();
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+        viewport.width,
+      );
+    }
+  });
+}
+
+test("V2.3 reflows at 200% CSS zoom and with long factual labels", async ({ page }) => {
+  await page.setViewportSize({ width: 768, height: 1024 });
+  await page.goto("/campus/story/acca-accelerate-programme-2026-briefing");
+  await page.evaluate(() => {
+    document.documentElement.style.zoom = "2";
+    const headline = document.querySelector("h1");
+    if (headline)
+      headline.textContent =
+        "A deliberately long factual Campus headline verifies that evidence-led editorial copy grows without clipping or horizontal scrolling";
+    const publisher = document.querySelector(".v23-reader-sources strong");
+    if (publisher)
+      publisher.textContent =
+        "A deliberately long source and publisher name for responsive evidence";
+  });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+    await page.evaluate(() => document.documentElement.clientWidth),
+  );
+});
+
+for (const viewport of [
+  { width: 320, height: 568 },
+  { width: 360, height: 800 },
+  { width: 390, height: 844 },
+  { width: 430, height: 932 },
+  { width: 768, height: 1024 },
 ]) {
   test(`V2.1 protected visual check ${viewport.width}x${viewport.height}`, async ({ page }) => {
     await page.setViewportSize(viewport);
@@ -345,9 +467,11 @@ for (const route of axeRoutes) {
 }
 
 for (const viewport of [
+  { width: 320, height: 568 },
   { width: 360, height: 800 },
   { width: 390, height: 844 },
   { width: 430, height: 932 },
+  { width: 768, height: 1024 },
 ]) {
   test(`@visual responsive folio ${viewport.width}x${viewport.height}`, async ({ page }) => {
     await page.setViewportSize(viewport);
@@ -360,30 +484,52 @@ for (const viewport of [
       viewport.width,
     );
     await page.screenshot({
+      fullPage: false,
+      path: path.join(
+        "artifacts",
+        "v2-3",
+        "final",
+        `mosaic-top-${viewport.width}x${viewport.height}.png`,
+      ),
+      style: ".skip-link, .pwa-toast { display: none !important; }",
+    });
+    await page.screenshot({
       fullPage: true,
       path: path.join(
         "artifacts",
-        "v2-2-university",
+        "v2-3",
         "final",
-        `mosaic-${viewport.width}x${viewport.height}.png`,
+        `mosaic-full-${viewport.width}x${viewport.height}.png`,
       ),
       style: cleanFullPageCapture,
     });
 
-    await page.goto(campusStoryUrl);
-    await expect(page.getByRole("heading", { name: campusStoryHeadline })).toBeVisible();
+    await page.goto("/campus/story/acca-accelerate-programme-2026-briefing");
+    await expect(
+      page.getByRole("heading", { name: "ACCA briefing maps a faster route toward qualification" }),
+    ).toBeVisible();
     await settleLocalImages(page);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
       viewport.width,
     );
     await expect(page.locator(".v21-bottom-nav")).toHaveCount(0);
     await page.screenshot({
+      fullPage: false,
+      path: path.join(
+        "artifacts",
+        "v2-3",
+        "final",
+        `reader-top-${viewport.width}x${viewport.height}.png`,
+      ),
+      style: ".skip-link, .pwa-toast { display: none !important; }",
+    });
+    await page.screenshot({
       fullPage: true,
       path: path.join(
         "artifacts",
-        "v2-2-university",
+        "v2-3",
         "final",
-        `reader-${viewport.width}x${viewport.height}.png`,
+        `reader-full-${viewport.width}x${viewport.height}.png`,
       ),
       style: cleanFullPageCapture,
     });
