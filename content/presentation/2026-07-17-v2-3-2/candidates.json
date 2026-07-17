@@ -1,0 +1,1916 @@
+[
+  {
+    "id": "apu-image-acca-reader-hero-stored-focal",
+    "assetId": "apu-image-acca",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-acca-reader-hero-sharp-attention",
+    "assetId": "apu-image-acca",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-acca-reader-hero-sharp-entropy",
+    "assetId": "apu-image-acca",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-acca-reader-hero-manual",
+    "assetId": "apu-image-acca",
+    "role": "reader-hero",
+    "strategy": "manual",
+    "aspectRatio": "905 / 330",
+    "cropRect": {
+      "x": 0,
+      "y": 0,
+      "width": 905,
+      "height": 330
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 30.16
+    }
+  },
+  {
+    "id": "apu-image-11706-reader-hero-stored-focal",
+    "assetId": "apu-image-11706",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11706-reader-hero-sharp-attention",
+    "assetId": "apu-image-11706",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11706-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11706",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11706-reader-hero-center",
+    "assetId": "apu-image-11706",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11703-reader-hero-stored-focal",
+    "assetId": "apu-image-11703",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 131,
+      "y": 0,
+      "width": 1067,
+      "height": 800
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11703-reader-hero-sharp-attention",
+    "assetId": "apu-image-11703",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11703-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11703",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11703-reader-hero-center",
+    "assetId": "apu-image-11703",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 131,
+      "y": 0,
+      "width": 1067,
+      "height": 800
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11680-reader-hero-stored-focal",
+    "assetId": "apu-image-11680",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 176,
+      "y": 0,
+      "width": 1459,
+      "height": 1094
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11680-reader-hero-sharp-attention",
+    "assetId": "apu-image-11680",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11680-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11680",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11680-reader-hero-center",
+    "assetId": "apu-image-11680",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 176,
+      "y": 0,
+      "width": 1459,
+      "height": 1094
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11648-reader-hero-stored-focal",
+    "assetId": "apu-image-11648",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11648-reader-hero-sharp-attention",
+    "assetId": "apu-image-11648",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11648-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11648",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11648-reader-hero-center",
+    "assetId": "apu-image-11648",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11636-reader-hero-stored-focal",
+    "assetId": "apu-image-11636",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11636-reader-hero-sharp-attention",
+    "assetId": "apu-image-11636",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11636-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11636",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11636-reader-hero-center",
+    "assetId": "apu-image-11636",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11615-reader-hero-stored-focal",
+    "assetId": "apu-image-11615",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11615-reader-hero-sharp-attention",
+    "assetId": "apu-image-11615",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11615-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11615",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11615-reader-hero-center",
+    "assetId": "apu-image-11615",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11612-reader-hero-stored-focal",
+    "assetId": "apu-image-11612",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11612-reader-hero-sharp-attention",
+    "assetId": "apu-image-11612",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11612-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11612",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11612-reader-hero-center",
+    "assetId": "apu-image-11612",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11605-reader-hero-stored-focal",
+    "assetId": "apu-image-11605",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11605-reader-hero-sharp-attention",
+    "assetId": "apu-image-11605",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11605-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11605",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11605-reader-hero-center",
+    "assetId": "apu-image-11605",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11589-reader-hero-stored-focal",
+    "assetId": "apu-image-11589",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11589-reader-hero-sharp-attention",
+    "assetId": "apu-image-11589",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11589-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11589",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11589-reader-hero-center",
+    "assetId": "apu-image-11589",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11529-reader-hero-stored-focal",
+    "assetId": "apu-image-11529",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11529-reader-hero-sharp-attention",
+    "assetId": "apu-image-11529",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11529-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11529",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11529-reader-hero-center",
+    "assetId": "apu-image-11529",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11523-reader-hero-stored-focal",
+    "assetId": "apu-image-11523",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11523-reader-hero-sharp-attention",
+    "assetId": "apu-image-11523",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11523-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11523",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11523-reader-hero-center",
+    "assetId": "apu-image-11523",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11520-reader-hero-stored-focal",
+    "assetId": "apu-image-11520",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11520-reader-hero-sharp-attention",
+    "assetId": "apu-image-11520",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11520-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11520",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11520-reader-hero-center",
+    "assetId": "apu-image-11520",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11463-reader-hero-stored-focal",
+    "assetId": "apu-image-11463",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11463-reader-hero-sharp-attention",
+    "assetId": "apu-image-11463",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11463-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11463",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11463-reader-hero-center",
+    "assetId": "apu-image-11463",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11443-reader-hero-stored-focal",
+    "assetId": "apu-image-11443",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11443-reader-hero-sharp-attention",
+    "assetId": "apu-image-11443",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11443-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11443",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11443-reader-hero-center",
+    "assetId": "apu-image-11443",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11337-reader-hero-stored-focal",
+    "assetId": "apu-image-11337",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11337-reader-hero-sharp-attention",
+    "assetId": "apu-image-11337",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11337-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11337",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11337-reader-hero-center",
+    "assetId": "apu-image-11337",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11256-reader-hero-stored-focal",
+    "assetId": "apu-image-11256",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11256-reader-hero-sharp-attention",
+    "assetId": "apu-image-11256",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11256-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11256",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11256-reader-hero-center",
+    "assetId": "apu-image-11256",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11150-reader-hero-stored-focal",
+    "assetId": "apu-image-11150",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11150-reader-hero-sharp-attention",
+    "assetId": "apu-image-11150",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11150-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11150",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11150-reader-hero-center",
+    "assetId": "apu-image-11150",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11147-reader-hero-stored-focal",
+    "assetId": "apu-image-11147",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11147-reader-hero-sharp-attention",
+    "assetId": "apu-image-11147",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11147-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11147",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11147-reader-hero-center",
+    "assetId": "apu-image-11147",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11129-reader-hero-stored-focal",
+    "assetId": "apu-image-11129",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11129-reader-hero-sharp-attention",
+    "assetId": "apu-image-11129",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11129-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11129",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11129-reader-hero-center",
+    "assetId": "apu-image-11129",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11097-reader-hero-stored-focal",
+    "assetId": "apu-image-11097",
+    "role": "reader-hero",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11097-reader-hero-sharp-attention",
+    "assetId": "apu-image-11097",
+    "role": "reader-hero",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11097-reader-hero-sharp-entropy",
+    "assetId": "apu-image-11097",
+    "role": "reader-hero",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-11097-reader-hero-center",
+    "assetId": "apu-image-11097",
+    "role": "reader-hero",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-topic-cover-topic-cover-stored-focal",
+    "assetId": "apu-image-topic-cover",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-topic-cover-topic-cover-sharp-attention",
+    "assetId": "apu-image-topic-cover",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-topic-cover-topic-cover-sharp-entropy",
+    "assetId": "apu-image-topic-cover",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-image-topic-cover-topic-cover-manual",
+    "assetId": "apu-image-topic-cover",
+    "role": "topic-cover",
+    "strategy": "manual",
+    "aspectRatio": "330 / 547",
+    "cropRect": {
+      "x": 280,
+      "y": 0,
+      "width": 330,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 49.17,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-ai-digital-futures-topic-cover-stored-focal",
+    "assetId": "apu-topic-cover-ai-digital-futures",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-ai-digital-futures-topic-cover-sharp-attention",
+    "assetId": "apu-topic-cover-ai-digital-futures",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-ai-digital-futures-topic-cover-sharp-entropy",
+    "assetId": "apu-topic-cover-ai-digital-futures",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-ai-digital-futures-topic-cover-center",
+    "assetId": "apu-topic-cover-ai-digital-futures",
+    "role": "topic-cover",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-cybersecurity-technical-excellence-topic-cover-stored-focal",
+    "assetId": "apu-topic-cover-cybersecurity-technical-excellence",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-cybersecurity-technical-excellence-topic-cover-sharp-attention",
+    "assetId": "apu-topic-cover-cybersecurity-technical-excellence",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-cybersecurity-technical-excellence-topic-cover-sharp-entropy",
+    "assetId": "apu-topic-cover-cybersecurity-technical-excellence",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-cybersecurity-technical-excellence-topic-cover-center",
+    "assetId": "apu-topic-cover-cybersecurity-technical-excellence",
+    "role": "topic-cover",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-competitions-creative-challenges-topic-cover-stored-focal",
+    "assetId": "apu-topic-cover-competitions-creative-challenges",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-competitions-creative-challenges-topic-cover-sharp-attention",
+    "assetId": "apu-topic-cover-competitions-creative-challenges",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-competitions-creative-challenges-topic-cover-sharp-entropy",
+    "assetId": "apu-topic-cover-competitions-creative-challenges",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-competitions-creative-challenges-topic-cover-center",
+    "assetId": "apu-topic-cover-competitions-creative-challenges",
+    "role": "topic-cover",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-engineering-applied-innovation-topic-cover-stored-focal",
+    "assetId": "apu-topic-cover-engineering-applied-innovation",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-engineering-applied-innovation-topic-cover-sharp-attention",
+    "assetId": "apu-topic-cover-engineering-applied-innovation",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-engineering-applied-innovation-topic-cover-sharp-entropy",
+    "assetId": "apu-topic-cover-engineering-applied-innovation",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-engineering-applied-innovation-topic-cover-center",
+    "assetId": "apu-topic-cover-engineering-applied-innovation",
+    "role": "topic-cover",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-careers-credentials-global-skills-topic-cover-stored-focal",
+    "assetId": "apu-topic-cover-careers-credentials-global-skills",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-careers-credentials-global-skills-topic-cover-sharp-attention",
+    "assetId": "apu-topic-cover-careers-credentials-global-skills",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-careers-credentials-global-skills-topic-cover-sharp-entropy",
+    "assetId": "apu-topic-cover-careers-credentials-global-skills",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-careers-credentials-global-skills-topic-cover-center",
+    "assetId": "apu-topic-cover-careers-credentials-global-skills",
+    "role": "topic-cover",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-research-academic-leadership-topic-cover-stored-focal",
+    "assetId": "apu-topic-cover-research-academic-leadership",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-research-academic-leadership-topic-cover-sharp-attention",
+    "assetId": "apu-topic-cover-research-academic-leadership",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-research-academic-leadership-topic-cover-sharp-entropy",
+    "assetId": "apu-topic-cover-research-academic-leadership",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-research-academic-leadership-topic-cover-center",
+    "assetId": "apu-topic-cover-research-academic-leadership",
+    "role": "topic-cover",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-partnerships-global-pathways-topic-cover-stored-focal",
+    "assetId": "apu-topic-cover-partnerships-global-pathways",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-partnerships-global-pathways-topic-cover-sharp-attention",
+    "assetId": "apu-topic-cover-partnerships-global-pathways",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-partnerships-global-pathways-topic-cover-sharp-entropy",
+    "assetId": "apu-topic-cover-partnerships-global-pathways",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-partnerships-global-pathways-topic-cover-center",
+    "assetId": "apu-topic-cover-partnerships-global-pathways",
+    "role": "topic-cover",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-sustainability-community-topic-cover-stored-focal",
+    "assetId": "apu-topic-cover-sustainability-community",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-sustainability-community-topic-cover-sharp-attention",
+    "assetId": "apu-topic-cover-sustainability-community",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-sustainability-community-topic-cover-sharp-entropy",
+    "assetId": "apu-topic-cover-sustainability-community",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-sustainability-community-topic-cover-center",
+    "assetId": "apu-topic-cover-sustainability-community",
+    "role": "topic-cover",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-culture-sport-campus-life-topic-cover-stored-focal",
+    "assetId": "apu-topic-cover-culture-sport-campus-life",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-culture-sport-campus-life-topic-cover-sharp-attention",
+    "assetId": "apu-topic-cover-culture-sport-campus-life",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-culture-sport-campus-life-topic-cover-sharp-entropy",
+    "assetId": "apu-topic-cover-culture-sport-campus-life",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-culture-sport-campus-life-topic-cover-center",
+    "assetId": "apu-topic-cover-culture-sport-campus-life",
+    "role": "topic-cover",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-business-accounting-success-topic-cover-stored-focal",
+    "assetId": "apu-topic-cover-business-accounting-success",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-business-accounting-success-topic-cover-sharp-attention",
+    "assetId": "apu-topic-cover-business-accounting-success",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-business-accounting-success-topic-cover-sharp-entropy",
+    "assetId": "apu-topic-cover-business-accounting-success",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-business-accounting-success-topic-cover-center",
+    "assetId": "apu-topic-cover-business-accounting-success",
+    "role": "topic-cover",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-university-student-recognition-topic-cover-stored-focal",
+    "assetId": "apu-topic-cover-university-student-recognition",
+    "role": "topic-cover",
+    "strategy": "stored-focal",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-university-student-recognition-topic-cover-sharp-attention",
+    "assetId": "apu-topic-cover-university-student-recognition",
+    "role": "topic-cover",
+    "strategy": "sharp-attention",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-university-student-recognition-topic-cover-sharp-entropy",
+    "assetId": "apu-topic-cover-university-student-recognition",
+    "role": "topic-cover",
+    "strategy": "sharp-entropy",
+    "aspectRatio": "4 / 3",
+    "cropRect": null,
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  },
+  {
+    "id": "apu-topic-cover-university-student-recognition-topic-cover-center",
+    "assetId": "apu-topic-cover-university-student-recognition",
+    "role": "topic-cover",
+    "strategy": "center",
+    "aspectRatio": "4 / 3",
+    "cropRect": {
+      "x": 88,
+      "y": 0,
+      "width": 729,
+      "height": 547
+    },
+    "focalPoint": {
+      "x": 50,
+      "y": 50
+    }
+  }
+]

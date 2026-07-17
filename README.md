@@ -1,17 +1,17 @@
 # MoodBoard Editorial Folio
 
-## V2.3.1 visual remediation
+## V2.3.2 crop-aware remediation
 
-V2.3.1 refines the adaptive Campus presentation while preserving the V2.3 engine and immutable V2.2 content snapshot. The selected experience uses the existing `/campus` and `/campus/story/:slug` routes.
+V2.3.2 implements the human-selected Mosaic A+ and Reader B2 directions while preserving the adaptive engine and immutable V2.2 content snapshot. The selected experience uses the existing `/campus` and `/campus/story/:slug` routes.
 
-- Review routes: `/review/v2-3-1/mosaic/a`, `/review/v2-3-1/mosaic/b`, `/review/v2-3-1/reader/acca/a`, and `/review/v2-3-1/reader/acca/b`
-- Baseline, options, final screenshots, crop contact sheets, and comparison boards: `artifacts/v2-3-1/`
-- Baseline audit: `Docs/V2_3_1_BASELINE_AUDIT.md`
-- Option decision: `Docs/V2_3_1_VISUAL_OPTIONS.md`
-- Acceptance gate: `Docs/V2_3_1_VISUAL_ACCEPTANCE.md`
-- Build metadata: `npm run presentation:v2.3.1:build`
-- Validate metadata: `npm run presentation:v2.3.1:validate`
-- Refresh evidence: `npm run screenshots:v2.3.1`
+- Review routes: `/review/v2-3-2/mosaic/a-plus` and `/review/v2-3-2/reader/acca/b2`
+- Baseline, options, final screenshots, real contact sheets, states, reviews, and comparisons: `artifacts/v2-3-2/`
+- Baseline audit: `Docs/V2_3_2_BASELINE_AUDIT.md`
+- Crop contract: `Docs/V2_3_2_CROP_SYSTEM_SPECIFICATION.md`
+- Acceptance gate: `Docs/V2_3_2_VISUAL_ACCEPTANCE.md`
+- Build crop metadata and local derivatives: `npm run crops:v2.3.2:build`
+- Validate crops and evidence: `npm run crops:v2.3.2:validate && npm run screenshots:v2.3.2:check`
+- Full release gate: `npm run validate:v2.3.2`
 
 Campus remains publication-gated. Do not deploy until visual acceptance and explicit publication approval are recorded.
 
@@ -72,11 +72,16 @@ npm run presentation:validate
 npm run screenshots:check
 npm run textlint
 npm run validate:v2.3
+npm run crops:v2.3.2:build
+npm run crops:v2.3.2:validate
+npm run screenshots:v2.3.2
+npm run screenshots:v2.3.2:check
+npm run validate:v2.3.2
 ```
 
 `npm test` runs the unit/component and full production-browser suites. Coverage includes production and comparison routes, legacy URL compatibility, axe scans, seven responsive sizes, direct navigation, saved-state persistence, visual evidence, and offline reload coverage.
 
-See [Docs/V2_3_IMPLEMENTATION_REPORT.md](Docs/V2_3_IMPLEMENTATION_REPORT.md) for V2.3 results, visual evidence, accessibility notes, review gates, and rollback. The earlier V2.2 evidence remains in [Docs/PROTOTYPE_VALIDATION_REPORT.md](Docs/PROTOTYPE_VALIDATION_REPORT.md).
+See [Docs/V2_3_2_IMPLEMENTATION_REPORT.md](Docs/V2_3_2_IMPLEMENTATION_REPORT.md) for V2.3.2 results, visual evidence, accessibility notes, review gates, and rollback. The earlier V2.2 evidence remains in [Docs/PROTOTYPE_VALIDATION_REPORT.md](Docs/PROTOTYPE_VALIDATION_REPORT.md).
 
 ## Content workflow
 
@@ -117,6 +122,18 @@ npm run test:v2.3
 ```
 
 To add a layout variant safely, extend the Zod variant enum, resolver compatibility rules, shared card primitive, bounded CSS variant, and unit/Playwright matrices together. A variant may alter geometry and image weight; it must not alter factual content, route behavior, source semantics, control targets, or DOM reading order. Never hand-edit generated token or manifest files.
+
+### V2.3.2 crop workflow
+
+The crop-aware layer is versioned under `content/presentation/2026-07-17-v2-3-2/`. It classifies the source asset, creates role and breakpoint candidates, records a structured engineering review, generates local AVIF/WebP derivatives, and emits real contact sheets. Twenty high-risk event posters intentionally use text-first cards and Reader openings; their full original artwork remains later as evidence.
+
+```bash
+npm run crops:v2.3.2:build
+npm run crops:v2.3.2:validate
+npm run screenshots:v2.3.2
+```
+
+Do not hand-edit generated crop records or files under `public/assets/editorial/v2-3-2/`. Adjust the source override or generator, rebuild, review the contact sheet, and rerun validation. Engineering review does not replace human visual acceptance or publication approval.
 
 ## Image workflow
 

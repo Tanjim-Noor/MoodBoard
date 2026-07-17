@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import { EditorialImage } from "../../components/EditorialImage";
+import { CropAwareEditorialImage } from "../../components/CropAwareEditorialImage";
 import {
   BookmarkButton,
   CategoryLabel,
@@ -9,6 +10,7 @@ import {
 import type { FolioRepository } from "../../content/folio-repository";
 import type { ReferenceStory } from "../../content/reference-schema";
 import type { StoryVisualV231 } from "../../content/v2-3-1/visual-schema";
+import type { StoryCropPresentationV232 } from "../../content/v2-3-2/crop-schema";
 import { tokenPathToCssVariable } from "../../content/v2-3/data";
 import type { StoryPresentationV23 } from "../../content/v2-3/presentation-schema";
 
@@ -34,6 +36,7 @@ export function StoryCardV23({
   weight,
   onOpen,
   visual,
+  presentationVersion = "2.3.1",
 }: {
   story: ReferenceStory;
   presentation: StoryPresentationV23;
@@ -42,7 +45,8 @@ export function StoryCardV23({
   routeBase: string;
   weight: "primary" | "supporting";
   onOpen: () => void;
-  visual?: StoryVisualV231;
+  visual?: StoryVisualV231 | StoryCropPresentationV232;
+  presentationVersion?: "2.3.1" | "2.3.2";
 }) {
   const asset = repository.images.find((image) => image.id === presentation.storyCardAssetId);
   const style = {
@@ -55,6 +59,7 @@ export function StoryCardV23({
       data-image-treatment={presentation.imageTreatment}
       data-media-mode={visual?.cardMediaMode ?? "crop"}
       data-asset-class={visual?.assetClass ?? "documentary-photo"}
+      data-presentation-version={presentationVersion}
       style={style}
     >
       <div className="v23-story-card__copy">
@@ -74,21 +79,34 @@ export function StoryCardV23({
             {visual?.scanHeadline ?? story.headline}
           </Link>
         </h2>
-        <p>{story.scanSummary}</p>
+        {presentationVersion === "2.3.1" ||
+        (weight === "primary" && visual?.cardFamily === "cover") ? (
+          <p>{story.scanSummary}</p>
+        ) : null}
         <div className="v23-story-card__footer">
           <span>{story.readingMinutes} min</span>
           <BookmarkButton storyId={story.id} />
         </div>
       </div>
-      {asset && visual?.cardMediaMode !== "text-first" ? (
+      {asset &&
+      visual &&
+      visual?.cardMediaMode !== "text-first" &&
+      presentationVersion === "2.3.2" &&
+      "derivatives" in visual &&
+      visual.derivatives.storyCard ? (
+        <CropAwareEditorialImage
+          asset={visual.derivatives.storyCard}
+          className="v23-story-card__image"
+        />
+      ) : asset && visual?.cardMediaMode !== "text-first" ? (
         <EditorialImage
           asset={asset}
           className="v23-story-card__image"
           sizes="(min-width: 48rem) 26rem, 48vw"
-          objectPosition={`${visual?.cardCrop.focalPoint.x ?? presentation.focalPoint.x}% ${visual?.cardCrop.focalPoint.y ?? presentation.focalPoint.y}%`}
+          objectPosition={`${visual && "cardCrop" in visual ? visual.cardCrop.focalPoint.x : presentation.focalPoint.x}% ${visual && "cardCrop" in visual ? visual.cardCrop.focalPoint.y : presentation.focalPoint.y}%`}
           showCredit={false}
         />
-      ) : (
+      ) : presentationVersion === "2.3.1" ? (
         <div
           className="v23-story-card__missing-image"
           role="img"
@@ -96,8 +114,10 @@ export function StoryCardV23({
         >
           <span>Text-first edition</span>
         </div>
+      ) : null}
+      {presentationVersion === "2.3.1" && (
+        <span className="v23-story-card__motif" aria-hidden="true" />
       )}
-      <span className="v23-story-card__motif" aria-hidden="true" />
     </article>
   );
 }

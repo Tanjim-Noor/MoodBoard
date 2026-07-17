@@ -45,6 +45,16 @@ const V231ReaderReviewPage = lazy(() =>
     default: V231ReaderReviewPage,
   })),
 );
+const V232MosaicReviewPage = lazy(() =>
+  import("./pages/campus-v2-3/VisualReviewPages").then(({ V232MosaicReviewPage }) => ({
+    default: V232MosaicReviewPage,
+  })),
+);
+const V232ReaderReviewPage = lazy(() =>
+  import("./pages/campus-v2-3/VisualReviewPages").then(({ V232ReaderReviewPage }) => ({
+    default: V232ReaderReviewPage,
+  })),
+);
 
 function RouteFallback() {
   return (
@@ -78,6 +88,8 @@ export function App() {
           <Route path="/campus/story/:slug" element={<CampusStoryPage />} />
           <Route path="/review/v2-3-1/mosaic/:variant" element={<V231MosaicReviewPage />} />
           <Route path="/review/v2-3-1/reader/:story/:variant" element={<V231ReaderReviewPage />} />
+          <Route path="/review/v2-3-2/mosaic/a-plus" element={<V232MosaicReviewPage />} />
+          <Route path="/review/v2-3-2/reader/acca/b2" element={<V232ReaderReviewPage />} />
           <Route path="/reference/v2-1" element={<ReferenceMosaicPage />} />
           <Route path="/reference/v2-1/story/:slug" element={<ReferenceReaderPage />} />
           <Route path="/topics" element={<TopicsPage />} />

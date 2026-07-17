@@ -1,0 +1,827 @@
+[
+  {
+    "id": "review-apu-story-acca-accelerate",
+    "assetId": "apu-image-acca",
+    "ownerType": "story",
+    "ownerId": "apu-story-acca-accelerate",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "Generic poster presentation duplicated Reader copy and exposed QR and tiny event details.",
+      "Manual B2 top banner preserves the speaker, APU mark, ACCA identity and finance-blue field without exposing the QR code."
+    ],
+    "candidateIds": [
+      "apu-image-acca-reader-hero-stored-focal",
+      "apu-image-acca-reader-hero-sharp-attention",
+      "apu-image-acca-reader-hero-sharp-entropy",
+      "apu-image-acca-reader-hero-manual"
+    ],
+    "selectedCandidateId": "apu-image-acca-reader-hero-manual",
+    "decision": "manual-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-acca-accelerate.png"
+  },
+  {
+    "id": "review-apu-story-11706",
+    "assetId": "apu-image-11706",
+    "ownerType": "story",
+    "ownerId": "apu-story-11706",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11706-reader-hero-stored-focal",
+      "apu-image-11706-reader-hero-sharp-attention",
+      "apu-image-11706-reader-hero-sharp-entropy",
+      "apu-image-11706-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11706-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11706.png"
+  },
+  {
+    "id": "review-apu-story-11703",
+    "assetId": "apu-image-11703",
+    "ownerType": "story",
+    "ownerId": "apu-story-11703",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11703-reader-hero-stored-focal",
+      "apu-image-11703-reader-hero-sharp-attention",
+      "apu-image-11703-reader-hero-sharp-entropy",
+      "apu-image-11703-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11703-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11703.png"
+  },
+  {
+    "id": "review-apu-story-11680",
+    "assetId": "apu-image-11680",
+    "ownerType": "story",
+    "ownerId": "apu-story-11680",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11680-reader-hero-stored-focal",
+      "apu-image-11680-reader-hero-sharp-attention",
+      "apu-image-11680-reader-hero-sharp-entropy",
+      "apu-image-11680-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11680-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11680.png"
+  },
+  {
+    "id": "review-apu-story-11648",
+    "assetId": "apu-image-11648",
+    "ownerType": "story",
+    "ownerId": "apu-story-11648",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11648-reader-hero-stored-focal",
+      "apu-image-11648-reader-hero-sharp-attention",
+      "apu-image-11648-reader-hero-sharp-entropy",
+      "apu-image-11648-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11648-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11648.png"
+  },
+  {
+    "id": "review-apu-story-11636",
+    "assetId": "apu-image-11636",
+    "ownerType": "story",
+    "ownerId": "apu-story-11636",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11636-reader-hero-stored-focal",
+      "apu-image-11636-reader-hero-sharp-attention",
+      "apu-image-11636-reader-hero-sharp-entropy",
+      "apu-image-11636-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11636-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11636.png"
+  },
+  {
+    "id": "review-apu-story-11615",
+    "assetId": "apu-image-11615",
+    "ownerType": "story",
+    "ownerId": "apu-story-11615",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11615-reader-hero-stored-focal",
+      "apu-image-11615-reader-hero-sharp-attention",
+      "apu-image-11615-reader-hero-sharp-entropy",
+      "apu-image-11615-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11615-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11615.png"
+  },
+  {
+    "id": "review-apu-story-11612",
+    "assetId": "apu-image-11612",
+    "ownerType": "story",
+    "ownerId": "apu-story-11612",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11612-reader-hero-stored-focal",
+      "apu-image-11612-reader-hero-sharp-attention",
+      "apu-image-11612-reader-hero-sharp-entropy",
+      "apu-image-11612-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11612-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11612.png"
+  },
+  {
+    "id": "review-apu-story-11605",
+    "assetId": "apu-image-11605",
+    "ownerType": "story",
+    "ownerId": "apu-story-11605",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11605-reader-hero-stored-focal",
+      "apu-image-11605-reader-hero-sharp-attention",
+      "apu-image-11605-reader-hero-sharp-entropy",
+      "apu-image-11605-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11605-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11605.png"
+  },
+  {
+    "id": "review-apu-story-11589",
+    "assetId": "apu-image-11589",
+    "ownerType": "story",
+    "ownerId": "apu-story-11589",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11589-reader-hero-stored-focal",
+      "apu-image-11589-reader-hero-sharp-attention",
+      "apu-image-11589-reader-hero-sharp-entropy",
+      "apu-image-11589-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11589-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11589.png"
+  },
+  {
+    "id": "review-apu-story-11529",
+    "assetId": "apu-image-11529",
+    "ownerType": "story",
+    "ownerId": "apu-story-11529",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11529-reader-hero-stored-focal",
+      "apu-image-11529-reader-hero-sharp-attention",
+      "apu-image-11529-reader-hero-sharp-entropy",
+      "apu-image-11529-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11529-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11529.png"
+  },
+  {
+    "id": "review-apu-story-11523",
+    "assetId": "apu-image-11523",
+    "ownerType": "story",
+    "ownerId": "apu-story-11523",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11523-reader-hero-stored-focal",
+      "apu-image-11523-reader-hero-sharp-attention",
+      "apu-image-11523-reader-hero-sharp-entropy",
+      "apu-image-11523-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11523-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11523.png"
+  },
+  {
+    "id": "review-apu-story-11520",
+    "assetId": "apu-image-11520",
+    "ownerType": "story",
+    "ownerId": "apu-story-11520",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11520-reader-hero-stored-focal",
+      "apu-image-11520-reader-hero-sharp-attention",
+      "apu-image-11520-reader-hero-sharp-entropy",
+      "apu-image-11520-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11520-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11520.png"
+  },
+  {
+    "id": "review-apu-story-11463",
+    "assetId": "apu-image-11463",
+    "ownerType": "story",
+    "ownerId": "apu-story-11463",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11463-reader-hero-stored-focal",
+      "apu-image-11463-reader-hero-sharp-attention",
+      "apu-image-11463-reader-hero-sharp-entropy",
+      "apu-image-11463-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11463-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11463.png"
+  },
+  {
+    "id": "review-apu-story-11443",
+    "assetId": "apu-image-11443",
+    "ownerType": "story",
+    "ownerId": "apu-story-11443",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11443-reader-hero-stored-focal",
+      "apu-image-11443-reader-hero-sharp-attention",
+      "apu-image-11443-reader-hero-sharp-entropy",
+      "apu-image-11443-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11443-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11443.png"
+  },
+  {
+    "id": "review-apu-story-11337",
+    "assetId": "apu-image-11337",
+    "ownerType": "story",
+    "ownerId": "apu-story-11337",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11337-reader-hero-stored-focal",
+      "apu-image-11337-reader-hero-sharp-attention",
+      "apu-image-11337-reader-hero-sharp-entropy",
+      "apu-image-11337-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11337-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11337.png"
+  },
+  {
+    "id": "review-apu-story-11256",
+    "assetId": "apu-image-11256",
+    "ownerType": "story",
+    "ownerId": "apu-story-11256",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11256-reader-hero-stored-focal",
+      "apu-image-11256-reader-hero-sharp-attention",
+      "apu-image-11256-reader-hero-sharp-entropy",
+      "apu-image-11256-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11256-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11256.png"
+  },
+  {
+    "id": "review-apu-story-11150",
+    "assetId": "apu-image-11150",
+    "ownerType": "story",
+    "ownerId": "apu-story-11150",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11150-reader-hero-stored-focal",
+      "apu-image-11150-reader-hero-sharp-attention",
+      "apu-image-11150-reader-hero-sharp-entropy",
+      "apu-image-11150-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11150-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11150.png"
+  },
+  {
+    "id": "review-apu-story-11147",
+    "assetId": "apu-image-11147",
+    "ownerType": "story",
+    "ownerId": "apu-story-11147",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11147-reader-hero-stored-focal",
+      "apu-image-11147-reader-hero-sharp-attention",
+      "apu-image-11147-reader-hero-sharp-entropy",
+      "apu-image-11147-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11147-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11147.png"
+  },
+  {
+    "id": "review-apu-story-11129",
+    "assetId": "apu-image-11129",
+    "ownerType": "story",
+    "ownerId": "apu-story-11129",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11129-reader-hero-stored-focal",
+      "apu-image-11129-reader-hero-sharp-attention",
+      "apu-image-11129-reader-hero-sharp-entropy",
+      "apu-image-11129-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11129-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11129.png"
+  },
+  {
+    "id": "review-apu-story-11097",
+    "assetId": "apu-image-11097",
+    "ownerType": "story",
+    "ownerId": "apu-story-11097",
+    "assetClass": "event-poster",
+    "priority": "P0",
+    "findings": [
+      "The V2.3.1 detail crop was not human-approved and embedded text is high risk.",
+      "Text-first presentation prevents illegible or misleading poster cropping; the full original remains available."
+    ],
+    "candidateIds": [
+      "apu-image-11097-reader-hero-stored-focal",
+      "apu-image-11097-reader-hero-sharp-attention",
+      "apu-image-11097-reader-hero-sharp-entropy",
+      "apu-image-11097-reader-hero-center"
+    ],
+    "selectedCandidateId": "apu-image-11097-reader-hero-center",
+    "decision": "protected-text-first",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-story-11097.png"
+  },
+  {
+    "id": "review-apu-topic-opportunities-innovation",
+    "assetId": "apu-image-topic-cover",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-opportunities-innovation",
+    "assetClass": "ceremony-photo",
+    "priority": "P0",
+    "findings": [
+      "V2.3.1 compact crop removed the handshake and weakened the signing-ceremony meaning.",
+      "Manual A+ crops preserve both signing principals, the handshake and document folders."
+    ],
+    "candidateIds": [
+      "apu-image-topic-cover-topic-cover-stored-focal",
+      "apu-image-topic-cover-topic-cover-sharp-attention",
+      "apu-image-topic-cover-topic-cover-sharp-entropy",
+      "apu-image-topic-cover-topic-cover-manual"
+    ],
+    "selectedCandidateId": "apu-image-topic-cover-topic-cover-manual",
+    "decision": "manual-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-opportunities-innovation.png"
+  },
+  {
+    "id": "review-apu-topic-ai-digital-futures",
+    "assetId": "apu-topic-cover-ai-digital-futures",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-ai-digital-futures",
+    "assetClass": "documentary-photo",
+    "priority": "P1",
+    "findings": [
+      "V2.3.1 left this topic cover pending under conservative classification.",
+      "Role-specific compact and wide crops now have explicit engineering approval and evidence."
+    ],
+    "candidateIds": [
+      "apu-topic-cover-ai-digital-futures-topic-cover-stored-focal",
+      "apu-topic-cover-ai-digital-futures-topic-cover-sharp-attention",
+      "apu-topic-cover-ai-digital-futures-topic-cover-sharp-entropy",
+      "apu-topic-cover-ai-digital-futures-topic-cover-center"
+    ],
+    "selectedCandidateId": "apu-topic-cover-ai-digital-futures-topic-cover-center",
+    "decision": "automatic-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-ai-digital-futures.png"
+  },
+  {
+    "id": "review-apu-topic-cybersecurity-technical-excellence",
+    "assetId": "apu-topic-cover-cybersecurity-technical-excellence",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-cybersecurity-technical-excellence",
+    "assetClass": "documentary-photo",
+    "priority": "P1",
+    "findings": [
+      "V2.3.1 left this topic cover pending under conservative classification.",
+      "Role-specific compact and wide crops now have explicit engineering approval and evidence."
+    ],
+    "candidateIds": [
+      "apu-topic-cover-cybersecurity-technical-excellence-topic-cover-stored-focal",
+      "apu-topic-cover-cybersecurity-technical-excellence-topic-cover-sharp-attention",
+      "apu-topic-cover-cybersecurity-technical-excellence-topic-cover-sharp-entropy",
+      "apu-topic-cover-cybersecurity-technical-excellence-topic-cover-center"
+    ],
+    "selectedCandidateId": "apu-topic-cover-cybersecurity-technical-excellence-topic-cover-center",
+    "decision": "automatic-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-cybersecurity-technical-excellence.png"
+  },
+  {
+    "id": "review-apu-topic-competitions-creative-challenges",
+    "assetId": "apu-topic-cover-competitions-creative-challenges",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-competitions-creative-challenges",
+    "assetClass": "documentary-photo",
+    "priority": "P1",
+    "findings": [
+      "V2.3.1 left this topic cover pending under conservative classification.",
+      "Role-specific compact and wide crops now have explicit engineering approval and evidence."
+    ],
+    "candidateIds": [
+      "apu-topic-cover-competitions-creative-challenges-topic-cover-stored-focal",
+      "apu-topic-cover-competitions-creative-challenges-topic-cover-sharp-attention",
+      "apu-topic-cover-competitions-creative-challenges-topic-cover-sharp-entropy",
+      "apu-topic-cover-competitions-creative-challenges-topic-cover-center"
+    ],
+    "selectedCandidateId": "apu-topic-cover-competitions-creative-challenges-topic-cover-center",
+    "decision": "automatic-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-competitions-creative-challenges.png"
+  },
+  {
+    "id": "review-apu-topic-engineering-applied-innovation",
+    "assetId": "apu-topic-cover-engineering-applied-innovation",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-engineering-applied-innovation",
+    "assetClass": "documentary-photo",
+    "priority": "P1",
+    "findings": [
+      "V2.3.1 left this topic cover pending under conservative classification.",
+      "Role-specific compact and wide crops now have explicit engineering approval and evidence."
+    ],
+    "candidateIds": [
+      "apu-topic-cover-engineering-applied-innovation-topic-cover-stored-focal",
+      "apu-topic-cover-engineering-applied-innovation-topic-cover-sharp-attention",
+      "apu-topic-cover-engineering-applied-innovation-topic-cover-sharp-entropy",
+      "apu-topic-cover-engineering-applied-innovation-topic-cover-center"
+    ],
+    "selectedCandidateId": "apu-topic-cover-engineering-applied-innovation-topic-cover-center",
+    "decision": "automatic-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-engineering-applied-innovation.png"
+  },
+  {
+    "id": "review-apu-topic-careers-credentials-global-skills",
+    "assetId": "apu-topic-cover-careers-credentials-global-skills",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-careers-credentials-global-skills",
+    "assetClass": "documentary-photo",
+    "priority": "P1",
+    "findings": [
+      "V2.3.1 left this topic cover pending under conservative classification.",
+      "Role-specific compact and wide crops now have explicit engineering approval and evidence."
+    ],
+    "candidateIds": [
+      "apu-topic-cover-careers-credentials-global-skills-topic-cover-stored-focal",
+      "apu-topic-cover-careers-credentials-global-skills-topic-cover-sharp-attention",
+      "apu-topic-cover-careers-credentials-global-skills-topic-cover-sharp-entropy",
+      "apu-topic-cover-careers-credentials-global-skills-topic-cover-center"
+    ],
+    "selectedCandidateId": "apu-topic-cover-careers-credentials-global-skills-topic-cover-center",
+    "decision": "automatic-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-careers-credentials-global-skills.png"
+  },
+  {
+    "id": "review-apu-topic-research-academic-leadership",
+    "assetId": "apu-topic-cover-research-academic-leadership",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-research-academic-leadership",
+    "assetClass": "documentary-photo",
+    "priority": "P1",
+    "findings": [
+      "V2.3.1 left this topic cover pending under conservative classification.",
+      "Role-specific compact and wide crops now have explicit engineering approval and evidence."
+    ],
+    "candidateIds": [
+      "apu-topic-cover-research-academic-leadership-topic-cover-stored-focal",
+      "apu-topic-cover-research-academic-leadership-topic-cover-sharp-attention",
+      "apu-topic-cover-research-academic-leadership-topic-cover-sharp-entropy",
+      "apu-topic-cover-research-academic-leadership-topic-cover-center"
+    ],
+    "selectedCandidateId": "apu-topic-cover-research-academic-leadership-topic-cover-center",
+    "decision": "automatic-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-research-academic-leadership.png"
+  },
+  {
+    "id": "review-apu-topic-partnerships-global-pathways",
+    "assetId": "apu-topic-cover-partnerships-global-pathways",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-partnerships-global-pathways",
+    "assetClass": "documentary-photo",
+    "priority": "P1",
+    "findings": [
+      "V2.3.1 left this topic cover pending under conservative classification.",
+      "Role-specific compact and wide crops now have explicit engineering approval and evidence."
+    ],
+    "candidateIds": [
+      "apu-topic-cover-partnerships-global-pathways-topic-cover-stored-focal",
+      "apu-topic-cover-partnerships-global-pathways-topic-cover-sharp-attention",
+      "apu-topic-cover-partnerships-global-pathways-topic-cover-sharp-entropy",
+      "apu-topic-cover-partnerships-global-pathways-topic-cover-center"
+    ],
+    "selectedCandidateId": "apu-topic-cover-partnerships-global-pathways-topic-cover-center",
+    "decision": "automatic-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-partnerships-global-pathways.png"
+  },
+  {
+    "id": "review-apu-topic-sustainability-community",
+    "assetId": "apu-topic-cover-sustainability-community",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-sustainability-community",
+    "assetClass": "documentary-photo",
+    "priority": "P1",
+    "findings": [
+      "V2.3.1 left this topic cover pending under conservative classification.",
+      "Role-specific compact and wide crops now have explicit engineering approval and evidence."
+    ],
+    "candidateIds": [
+      "apu-topic-cover-sustainability-community-topic-cover-stored-focal",
+      "apu-topic-cover-sustainability-community-topic-cover-sharp-attention",
+      "apu-topic-cover-sustainability-community-topic-cover-sharp-entropy",
+      "apu-topic-cover-sustainability-community-topic-cover-center"
+    ],
+    "selectedCandidateId": "apu-topic-cover-sustainability-community-topic-cover-center",
+    "decision": "automatic-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-sustainability-community.png"
+  },
+  {
+    "id": "review-apu-topic-culture-sport-campus-life",
+    "assetId": "apu-topic-cover-culture-sport-campus-life",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-culture-sport-campus-life",
+    "assetClass": "documentary-photo",
+    "priority": "P1",
+    "findings": [
+      "V2.3.1 left this topic cover pending under conservative classification.",
+      "Role-specific compact and wide crops now have explicit engineering approval and evidence."
+    ],
+    "candidateIds": [
+      "apu-topic-cover-culture-sport-campus-life-topic-cover-stored-focal",
+      "apu-topic-cover-culture-sport-campus-life-topic-cover-sharp-attention",
+      "apu-topic-cover-culture-sport-campus-life-topic-cover-sharp-entropy",
+      "apu-topic-cover-culture-sport-campus-life-topic-cover-center"
+    ],
+    "selectedCandidateId": "apu-topic-cover-culture-sport-campus-life-topic-cover-center",
+    "decision": "automatic-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-culture-sport-campus-life.png"
+  },
+  {
+    "id": "review-apu-topic-business-accounting-success",
+    "assetId": "apu-topic-cover-business-accounting-success",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-business-accounting-success",
+    "assetClass": "documentary-photo",
+    "priority": "P1",
+    "findings": [
+      "V2.3.1 left this topic cover pending under conservative classification.",
+      "Role-specific compact and wide crops now have explicit engineering approval and evidence."
+    ],
+    "candidateIds": [
+      "apu-topic-cover-business-accounting-success-topic-cover-stored-focal",
+      "apu-topic-cover-business-accounting-success-topic-cover-sharp-attention",
+      "apu-topic-cover-business-accounting-success-topic-cover-sharp-entropy",
+      "apu-topic-cover-business-accounting-success-topic-cover-center"
+    ],
+    "selectedCandidateId": "apu-topic-cover-business-accounting-success-topic-cover-center",
+    "decision": "automatic-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-business-accounting-success.png"
+  },
+  {
+    "id": "review-apu-topic-university-student-recognition",
+    "assetId": "apu-topic-cover-university-student-recognition",
+    "ownerType": "topic",
+    "ownerId": "apu-topic-university-student-recognition",
+    "assetClass": "documentary-photo",
+    "priority": "P1",
+    "findings": [
+      "V2.3.1 left this topic cover pending under conservative classification.",
+      "Role-specific compact and wide crops now have explicit engineering approval and evidence."
+    ],
+    "candidateIds": [
+      "apu-topic-cover-university-student-recognition-topic-cover-stored-focal",
+      "apu-topic-cover-university-student-recognition-topic-cover-sharp-attention",
+      "apu-topic-cover-university-student-recognition-topic-cover-sharp-entropy",
+      "apu-topic-cover-university-student-recognition-topic-cover-center"
+    ],
+    "selectedCandidateId": "apu-topic-cover-university-student-recognition-topic-cover-center",
+    "decision": "automatic-crop",
+    "engineeringStatus": "resolved",
+    "publicationStatus": "human-pending",
+    "reviewer": "Codex engineering review",
+    "reviewedAt": "2026-07-17T09:00:00.000Z",
+    "contactSheet": "artifacts/v2-3-2/crop-contact-sheets/apu-topic-university-student-recognition.png"
+  }
+]

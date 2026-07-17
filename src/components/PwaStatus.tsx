@@ -18,7 +18,7 @@ export function PwaStatus() {
   if (!message) return null;
 
   return (
-    <aside className="pwa-toast" role="status">
+    <div className="pwa-toast" role="status">
       <div>
         {message === "offline-ready" ? (
           <WifiOff aria-hidden="true" size={18} />
@@ -44,7 +44,7 @@ export function PwaStatus() {
       >
         <X aria-hidden="true" size={17} />
       </button>
-    </aside>
+    </div>
   );
 }
 

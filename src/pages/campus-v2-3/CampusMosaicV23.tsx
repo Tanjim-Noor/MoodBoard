@@ -3,6 +3,7 @@ import { ChevronDown, Sparkles } from "lucide-react";
 import { useEffect, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import { EditorialImage } from "../../components/EditorialImage";
+import { CropAwareEditorialImage } from "../../components/CropAwareEditorialImage";
 import {
   CategoryLabel,
   ReferenceBottomNav,
@@ -16,6 +17,7 @@ import {
   v23ThemeByTopicId,
 } from "../../content/v2-3/data";
 import { v231StoryVisualById, v231TopicVisualById } from "../../content/v2-3-1/data";
+import { v232StoryVisualById, v232TopicVisualById } from "../../content/v2-3-2/data";
 import { getPreferences, updatePreferences } from "../../lib/preferences";
 import { StoryCardV23 } from "./StoryCardV23";
 import "../../styles/reference-v2-1.css";
@@ -23,7 +25,47 @@ import "../../styles/campus-v2-3.css";
 
 type EditionLink = { editionNumber: number; slug: string; title: string; path: string };
 
-function EditionInterludeV23({ repository }: { repository: FolioRepository }) {
+function EditionInterludeV23({
+  repository,
+  presentationVersion,
+}: {
+  repository: FolioRepository;
+  presentationVersion: "2.3.1" | "2.3.2";
+}) {
+  if (presentationVersion === "2.3.2") {
+    const maps = createFolioMaps(repository);
+    const categories = [
+      ...new Set(
+        [...repository.edition.primaryStoryIds, ...repository.edition.supportingStoryIds]
+          .map((storyId) => maps.storyById.get(storyId)?.category)
+          .filter((category) => category !== undefined),
+      ),
+    ];
+    return (
+      <section className="v23-interlude v232-context" aria-labelledby="v23-interlude-heading">
+        <header>
+          <CategoryLabel>Folio context</CategoryLabel>
+          <h2 id="v23-interlude-heading">A practical map of this topic</h2>
+        </header>
+        <div className="v23-interlude__positions">
+          <article>
+            <h3>Move from learning to opportunity.</h3>
+            <p>
+              This edition connects {categories.join(", ")} through workshops, credentials,
+              recognition, partnership and campus participation.
+            </p>
+          </article>
+          <article>
+            <h3>Use each Reader as the next step.</h3>
+            <p>
+              Open the story that matches your goal, then confirm its date, eligibility and official
+              action with the linked APU record.
+            </p>
+          </article>
+        </div>
+      </section>
+    );
+  }
   const sourceById = createFolioMaps(repository).sourceById;
   const interlude = repository.edition.interlude;
   const positions = interlude.type === "disagreement" ? interlude.positions : interlude.points;
@@ -54,19 +96,24 @@ export function CampusMosaicV23({
   editionLinks,
   activeEditionSlug,
   visualVariant = "selected",
+  presentationVersion = "2.3.2",
 }: {
   repository: FolioRepository;
   homePath: string;
   editionLinks: EditionLink[];
   activeEditionSlug: string;
   visualVariant?: "selected" | "a" | "b";
+  presentationVersion?: "2.3.1" | "2.3.2";
 }) {
   const maps = createFolioMaps(repository);
   const edition = repository.edition;
   const topic = maps.topicById.get(edition.featuredTopicId);
   const theme = v23ThemeByTopicId.get(edition.featuredTopicId);
   const composition = v23CompositionByEditionId.get(edition.id);
-  const topicVisual = v231TopicVisualById.get(edition.featuredTopicId);
+  const topicVisual =
+    presentationVersion === "2.3.2"
+      ? v232TopicVisualById.get(edition.featuredTopicId)
+      : v231TopicVisualById.get(edition.featuredTopicId);
   if (!topic || !theme || !composition || !topicVisual)
     throw new Error(`Incomplete V2.3.1 folio ${edition.id}.`);
   const cover = topic.heroImageId ? maps.imageById.get(topic.heroImageId) : undefined;
@@ -94,6 +141,7 @@ export function CampusMosaicV23({
       data-density={theme.decorativeDensity}
       data-rhythm={theme.rhythm}
       data-visual-variant={visualVariant}
+      data-presentation-version={presentationVersion}
       style={style}
     >
       <a className="skip-link" href="#main-content">
@@ -145,12 +193,27 @@ export function CampusMosaicV23({
         <section className="v23-topic-opener" aria-labelledby="v23-topic-title">
           <div className="v23-topic-opener__copy">
             <CategoryLabel>{topicVisual.kicker}</CategoryLabel>
-            <h1 id="v23-topic-title">{edition.title}</h1>
+            <h1 id="v23-topic-title">
+              {presentationVersion === "2.3.2" && edition.title.includes(" & ") ? (
+                <>
+                  <span>{edition.title.split(" & ")[0]}</span>
+                  <span>&amp; {edition.title.split(" & ")[1]}</span>
+                </>
+              ) : (
+                edition.title
+              )}
+            </h1>
             <h2>{edition.framingHeadline}</h2>
             <p>{topicVisual.shortCopy}</p>
           </div>
           <div className="v23-topic-opener__visual">
-            {cover ? (
+            {cover && presentationVersion === "2.3.2" && "derivative" in topicVisual ? (
+              <CropAwareEditorialImage
+                asset={topicVisual.derivative}
+                className="v23-topic-opener__image"
+                eager
+              />
+            ) : cover && "coverCrop" in topicVisual ? (
               <EditorialImage
                 asset={cover}
                 className="v23-topic-opener__image"
@@ -168,7 +231,9 @@ export function CampusMosaicV23({
                 MoodBoard Campus
               </div>
             )}
-            <span className="v23-topic-opener__motif" aria-hidden="true" />
+            {presentationVersion === "2.3.1" && (
+              <span className="v23-topic-opener__motif" aria-hidden="true" />
+            )}
           </div>
         </section>
 
@@ -176,7 +241,10 @@ export function CampusMosaicV23({
           {composition.slots.slice(0, 4).map((slot, index) => {
             const story = maps.storyById.get(slot.storyId);
             const presentation = v23PresentationByStoryId.get(slot.storyId);
-            const visual = v231StoryVisualById.get(slot.storyId);
+            const visual =
+              presentationVersion === "2.3.2"
+                ? v232StoryVisualById.get(slot.storyId)
+                : v231StoryVisualById.get(slot.storyId);
             if (!story || !presentation || !visual) return null;
             return (
               <StoryCardV23
@@ -189,18 +257,22 @@ export function CampusMosaicV23({
                 weight="primary"
                 onOpen={savePosition}
                 visual={visual}
+                presentationVersion={presentationVersion}
               />
             );
           })}
         </section>
 
-        <EditionInterludeV23 repository={repository} />
+        <EditionInterludeV23 repository={repository} presentationVersion={presentationVersion} />
 
         <section className="v23-supporting-sequence" aria-label="Supporting stories">
           {composition.slots.slice(4).map((slot, index) => {
             const story = maps.storyById.get(slot.storyId);
             const presentation = v23PresentationByStoryId.get(slot.storyId);
-            const visual = v231StoryVisualById.get(slot.storyId);
+            const visual =
+              presentationVersion === "2.3.2"
+                ? v232StoryVisualById.get(slot.storyId)
+                : v231StoryVisualById.get(slot.storyId);
             if (!story || !presentation || !visual) return null;
             return (
               <StoryCardV23
@@ -213,6 +285,7 @@ export function CampusMosaicV23({
                 weight="supporting"
                 onOpen={savePosition}
                 visual={visual}
+                presentationVersion={presentationVersion}
               />
             );
           })}

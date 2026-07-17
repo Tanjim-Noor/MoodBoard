@@ -2,6 +2,7 @@ import { ArrowLeft, ArrowUpRight, Bookmark, Check, Ellipsis, Share2 } from "luci
 import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import { EditorialImage } from "../../components/EditorialImage";
+import { CropAwareEditorialImage } from "../../components/CropAwareEditorialImage";
 import { CategoryLabel } from "../../components/v2-1/EditorialPrimitives";
 import { createFolioMaps, type FolioRepository } from "../../content/folio-repository";
 import {
@@ -11,6 +12,7 @@ import {
   v23ThemeByTopicId,
 } from "../../content/v2-3/data";
 import { v231StoryVisualById } from "../../content/v2-3-1/data";
+import { v232StoryVisualById } from "../../content/v2-3-2/data";
 import { formatAbsoluteDate, formatRelativeDate, formatSourceRole } from "../../lib/editorial";
 import { updatePreferences, usePreferences } from "../../lib/preferences";
 import { StoryBlocksV23 } from "./StoryBlocksV23";
@@ -22,11 +24,13 @@ export function CampusReaderV23({
   homePath,
   storySlug,
   visualVariant = "selected",
+  presentationVersion = "2.3.2",
 }: {
   repository: FolioRepository;
   homePath: string;
   storySlug?: string;
   visualVariant?: "selected" | "a" | "b";
+  presentationVersion?: "2.3.1" | "2.3.2";
 }) {
   const { slug: routeSlug = "" } = useParams();
   const slug = storySlug ?? routeSlug;
@@ -37,7 +41,11 @@ export function CampusReaderV23({
   const { savedStoryIds } = usePreferences();
   const [shareStatus, setShareStatus] = useState("");
   const presentation = story ? v23PresentationByStoryId.get(story.id) : undefined;
-  const visual = story ? v231StoryVisualById.get(story.id) : undefined;
+  const visual = story
+    ? presentationVersion === "2.3.2"
+      ? v232StoryVisualById.get(story.id)
+      : v231StoryVisualById.get(story.id)
+    : undefined;
   const blocks = story ? v23BlocksByStoryId.get(story.id) : undefined;
   const topic = story ? maps.topicById.get(story.topicIds[0] ?? "") : undefined;
   const theme = topic ? v23ThemeByTopicId.get(topic.id) : undefined;
@@ -119,6 +127,7 @@ export function CampusReaderV23({
       data-visual-variant={visualVariant}
       data-hero-mode={visual.heroMode}
       data-asset-class={visual.assetClass}
+      data-presentation-version={presentationVersion}
       style={style}
     >
       <a className="skip-link" href="#main-content">
@@ -192,55 +201,80 @@ export function CampusReaderV23({
             </p>
           </header>
 
-          <figure className="v23-reader-hero" data-treatment={presentation.imageTreatment}>
-            {visual.heroMode === "editorial-pathway" && visualVariant !== "b" ? (
-              <div
-                className="v231-pathway-hero"
-                role="img"
-                aria-label={`Editorial pathway for ${story.headline}`}
-              >
-                <span>Briefing</span>
-                <i aria-hidden="true" />
-                <span>Eligibility</span>
-                <i aria-hidden="true" />
-                <span>Action</span>
-              </div>
-            ) : asset ? (
-              <EditorialImage
-                asset={asset}
-                eager
-                sizes="(min-width: 52rem) 52rem, 100vw"
-                objectPosition={`${visual.readerCrop.focalPoint.x}% ${visual.readerCrop.focalPoint.y}%`}
-                showCredit={false}
-              />
-            ) : (
-              <div
-                className="v23-reader-hero__fallback"
-                role="img"
-                aria-label={`No licensed Reader image available for ${story.headline}`}
-              >
-                Text-first Reader
-              </div>
-            )}
-            {asset && (visual.heroMode !== "editorial-pathway" || visualVariant === "b") && (
-              <figcaption>
-                {asset.caption} <span>{asset.attribution}</span>
-              </figcaption>
-            )}
-          </figure>
-
-          <StoryBlocksV23 blocks={blocks} consolidated />
-
-          {asset && visual.originalRecordAssetId && visual.heroMode === "editorial-pathway" && (
-            <figure className="v231-original-record">
-              <EditorialImage
-                asset={asset}
-                sizes="(min-width: 52rem) 32rem, 88vw"
-                showCredit={false}
-              />
-              <figcaption>Original announcement artwork, retained as a record.</figcaption>
+          {(presentationVersion === "2.3.1" || visual.heroMode !== "text-first") && (
+            <figure className="v23-reader-hero" data-treatment={presentation.imageTreatment}>
+              {visual.heroMode === "editorial-pathway" && visualVariant !== "b" ? (
+                <div
+                  className="v231-pathway-hero"
+                  role="img"
+                  aria-label={`Editorial pathway for ${story.headline}`}
+                >
+                  <span>Briefing</span>
+                  <i aria-hidden="true" />
+                  <span>Eligibility</span>
+                  <i aria-hidden="true" />
+                  <span>Action</span>
+                </div>
+              ) : asset &&
+                presentationVersion === "2.3.2" &&
+                "derivatives" in visual &&
+                visual.derivatives.readerHero ? (
+                <CropAwareEditorialImage
+                  asset={visual.derivatives.readerHero}
+                  className="v232-reader-hero-image"
+                  eager
+                />
+              ) : asset ? (
+                <EditorialImage
+                  asset={asset}
+                  eager
+                  sizes="(min-width: 52rem) 52rem, 100vw"
+                  objectPosition={`${"readerCrop" in visual ? visual.readerCrop.focalPoint.x : 50}% ${"readerCrop" in visual ? visual.readerCrop.focalPoint.y : 50}%`}
+                  showCredit={false}
+                />
+              ) : (
+                <div
+                  className="v23-reader-hero__fallback"
+                  role="img"
+                  aria-label={`No licensed Reader image available for ${story.headline}`}
+                >
+                  Text-first Reader
+                </div>
+              )}
+              {asset && (visual.heroMode !== "editorial-pathway" || visualVariant === "b") && (
+                <figcaption>
+                  {presentationVersion === "2.3.2" && story.id === "apu-story-acca-accelerate"
+                    ? "Editorial crop from the original APU and ACCA announcement."
+                    : asset.caption}{" "}
+                  <span>{asset.attribution}</span>
+                </figcaption>
+              )}
             </figure>
           )}
+
+          <StoryBlocksV23
+            blocks={blocks}
+            consolidated
+            compactPathway={
+              presentationVersion === "2.3.2" && story.id === "apu-story-acca-accelerate"
+            }
+          />
+
+          {asset &&
+            visual.originalRecordAssetId &&
+            (presentationVersion === "2.3.2" || visual.heroMode === "editorial-pathway") && (
+              <figure className="v231-original-record">
+                <EditorialImage
+                  asset={asset}
+                  sizes="(min-width: 52rem) 32rem, 88vw"
+                  showCredit={false}
+                />
+                <figcaption>
+                  <strong>Original APU announcement</strong>
+                  <span>Full source artwork retained as the evidence record.</span>
+                </figcaption>
+              </figure>
+            )}
 
           <section
             className="v23-reader-sources"
