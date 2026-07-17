@@ -1,0 +1,2367 @@
+{
+  "schemaVersion": "2.3.1",
+  "generatedFrom": "2026-07-17-v2-3",
+  "generatedAt": "2026-07-17T00:00:00.000Z",
+  "stories": [
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-prompt-to-pipeline",
+      "scanHeadline": "Build an agentic data workflow with Google Cloud",
+      "assetClass": "event-poster",
+      "cardFamily": "cover",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-prompt",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "manual",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-muba-hackathon",
+      "scanHeadline": "A USD 7,000 blockchain challenge opens",
+      "assetClass": "event-poster",
+      "cardFamily": "brief",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-muba",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "manual",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-acca-accelerate",
+      "scanHeadline": "A faster route toward ACCA qualification",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-acca",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "manual",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11747",
+      "scanHeadline": "Power of Love Crowned Champion at AlphaSights Asia Case Competition 2026",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11744",
+      "scanHeadline": "Ready to Build the Future? Your AI x Blockchain Journey Starts Here",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-tedx-room-to-breathe",
+      "scanHeadline": "TEDxAsia Pacific U makes room for new ideas",
+      "assetClass": "event-poster",
+      "cardFamily": "cover",
+      "cardMediaMode": "detail",
+      "heroMode": "cropped-image",
+      "originalRecordAssetId": "apu-image-tedx",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "manual",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-national-ai-champions",
+      "scanHeadline": "SentinAI wins the national engineering AI title",
+      "assetClass": "award-graphic",
+      "cardFamily": "record",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "originalRecordAssetId": "apu-image-champions",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "embeddedTextRisk": "low",
+      "reviewStatus": "manual",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11718",
+      "scanHeadline": "APU Academic’s Global Sustainability Recognition Strengthens University’s Standing on the…",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-jet-partnership",
+      "scanHeadline": "APU and JET back an AI-driven SCADA project",
+      "assetClass": "ceremony-photo",
+      "cardFamily": "record",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "embeddedTextRisk": "low",
+      "reviewStatus": "manual",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11706",
+      "scanHeadline": "A Meaningful Debut for Rentak Tari at FESCO 2026",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11706",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11703",
+      "scanHeadline": "Unlock New Opportunities with Japanese Language Skills",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11703",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11699",
+      "scanHeadline": "Instrumental Guide to the Chinese Orchestra",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11680",
+      "scanHeadline": "Ready to elevate your cybersecurity skills?",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11680",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11677",
+      "scanHeadline": "Explore the Future of AI-Powered Design with Figma Sandbox",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11674",
+      "scanHeadline": "AutoPilot Asia Hackathon",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11671",
+      "scanHeadline": "APU Psychology Students Shine at Inaugural Malaysia Cyberpsychology Symposium 2026",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11651",
+      "scanHeadline": "APU and Cyberview Strengthen ESG Partnership to Shape a Greener Cyberjaya",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11648",
+      "scanHeadline": "Cultivating Innovation with Compassion",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11648",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11643",
+      "scanHeadline": "Every Grain Matters — The Lost Food Project",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11636",
+      "scanHeadline": "Exploring Malaysia’s Heritage and Tourism Landscape at MaTiC",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11636",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11631",
+      "scanHeadline": "Career Exploration Programme- Penang Edition 2026",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11628",
+      "scanHeadline": "Cyber Trihack Challenge 2026",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11615",
+      "scanHeadline": "APU Sustainability Hackathon 2026 Empowers Students to Innovate for a Greener Future",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11615",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11612",
+      "scanHeadline": "APU Accounting Team Sweeps National Audit Competition with Four Major Wins",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11612",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11608",
+      "scanHeadline": "AIICHA 2026 opens its audit analytics challenge",
+      "assetClass": "event-poster",
+      "cardFamily": "brief",
+      "cardMediaMode": "text-first",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11608",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "manual",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11605",
+      "scanHeadline": "APU Secured Hat-Trick of Podium Finishes at Hack@10 CTF 2026",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11605",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11598",
+      "scanHeadline": "APU and PMI Malaysia Strengthen Alliance to Shape Future-Ready Project Leaders",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11595",
+      "scanHeadline": "APU Academics Appointed to UNODC Integrity Engine Working Group",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11592",
+      "scanHeadline": "APU FinTech Student Shines Through Teamwork and Innovation at Huawei Sales Elite Challenge…",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11589",
+      "scanHeadline": "APU Accounting & Finance Students Rise to the Challenge at National Accountancy Competition",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11589",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11572",
+      "scanHeadline": "Advancing Sustainable Agriculture through Innovation at the Third International Conference…",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11561",
+      "scanHeadline": "APU National Gymnast, Ng Chun Chen Won Gold at FIG World Challenge Cup 2026",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11529",
+      "scanHeadline": "APU Artificial Intelligence Students Strike Gold with Sustainable Farming Innovation at…",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11529",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11531",
+      "scanHeadline": "APU and JM Hockey Academy Forge Partnership to Advance Hockey Development and Sports…",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11526",
+      "scanHeadline": "APU Lecturer receives Readers’ Choice Recognition at PNM Book Award 2025/2026",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11523",
+      "scanHeadline": "APU Teams Excel at Malaysia–Japan International Conference 2026",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11523",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11520",
+      "scanHeadline": "APU Jiu-Jitsu Club Secures Four Medals at ADCC Malaysia Open 2026",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11520",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11510",
+      "scanHeadline": "Malaysian Team Achieves 2nd Place at Eschaton CTF 2026",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11500",
+      "scanHeadline": "APU Student Engineers Earn International Recognition for Advancing Engineering with Purpose",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11472",
+      "scanHeadline": "APU Students driving Positive Community Impact",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11463",
+      "scanHeadline": "1st Batch of APU & Asianhotelier.Org Professional Certificate Graduates Celebrated",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11463",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11460",
+      "scanHeadline": "APU’s Student-Led AI Rover Wins Global Gold While Training the Next Generation of Innovators",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11457",
+      "scanHeadline": "Elevates Digital Marketing Education with Globally Recognised Certified Digital Marketing…",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11454",
+      "scanHeadline": "A Lifelong Mission in Education Culminates in National Recognition for Datuk Parmjit Singh",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11443",
+      "scanHeadline": "APU’s Bright Minds Excel in National Mathematics Quest with Championship Win",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11443",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11440",
+      "scanHeadline": "Gold Medal Glory and Presidential Honour",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11437",
+      "scanHeadline": "TEDxAsia Pacific U 2026 IS BACK",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11427",
+      "scanHeadline": "Raif Izudin, APU’s First National Student Council",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11401",
+      "scanHeadline": "APU Won the Employers’ Choice of University 2026 for Delivering Future-Ready Graduates",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11372",
+      "scanHeadline": "APU’s Professor Ts Dr Murali Raman is recognised as a winner of the SoftwareVerdict ITL…",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11369",
+      "scanHeadline": "APU Advances Regional Higher Education Recognition Through EU–ASEAN Policy Initiative",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11337",
+      "scanHeadline": "Students Win Big at Indie Jam 2026, Heading to Hong Kong Next",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11337",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11301",
+      "scanHeadline": "APU Strengthens US Partnership with UCM to Expand Global Pathways for Students",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11298",
+      "scanHeadline": "APU Celebrates a Remarkable Triple Triumph at MIFF Furniture Design Competition 2026",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11256",
+      "scanHeadline": "APU Student Receives APU ACCA Accelerate Student Excellence Award as He Advances Toward…",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11256",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11233",
+      "scanHeadline": "APU Strengthened Global Alumni Bonds with First Singapore Alumni Gathering",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11227",
+      "scanHeadline": "APU Research Breakthrough Drives Autonomous Robotics Innovation into Industry",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11210",
+      "scanHeadline": "APU Ignites Malaysia’s AI Future with Launch of Google for Education Centre of Excellence…",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11207",
+      "scanHeadline": "Engineering Undergraduates at APU Transform Classroom Ideas into Award-Winning Innovations…",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11199",
+      "scanHeadline": "APU Students Explore Regional Career Pathways Through Singapore Industry Immersion",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11184",
+      "scanHeadline": "APU Students Lead Malaysia’s Smart Identity Future with National Hackathon Victory",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11162",
+      "scanHeadline": "APU Roars onto the International Stage with Robotics and AI Triumph at RoboRoarZ Singapore…",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11150",
+      "scanHeadline": "APU Community Champions Compassion Through Meaningful Pet Care Volunteering",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11150",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11147",
+      "scanHeadline": "APU’s Cyber Champs Take 1st and 2nd Place at Intervarsity Cyber Forensics Challenge 2025",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11147",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11134",
+      "scanHeadline": "APU Pioneers CSSC-Accredited Lean Six Sigma Green Belt Certification",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11129",
+      "scanHeadline": "APU’s SoE Makes History with First IADC WSU Driller’s Certification",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11129",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11126",
+      "scanHeadline": "APU Claims 1st and 2nd Runner-Up at Curtin Malaysia’s National CTF Hackathon 2025",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11107",
+      "scanHeadline": "Unlock a world of knowledge with ICE Publishing e-Journals!",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-11097",
+      "scanHeadline": "Forged in Competition: How APU Engineers Are Built for the Real World",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "originalRecordAssetId": "apu-image-11097",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "embeddedTextRisk": "high",
+      "reviewStatus": "pending",
+      "reviewNotes": [
+        "Confirm detail crop preserves essential poster meaning."
+      ]
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "storyId": "apu-story-259",
+      "scanHeadline": "Champion of Sustainable Design",
+      "assetClass": "documentary-photo",
+      "cardFamily": "cover",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "cardCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "readerCrop": {
+        "aspectRatio": "16 / 9",
+        "focalPoint": {
+          "x": 50,
+          "y": 50
+        },
+        "fit": "cover",
+        "reviewStatus": "automatic"
+      },
+      "embeddedTextRisk": "unknown",
+      "reviewStatus": "automatic",
+      "reviewNotes": []
+    }
+  ],
+  "topics": [
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-opportunities-innovation",
+      "kicker": "Campus",
+      "shortCopy": "Six verified announcements connect practical learning, recognition, partnership, competition, and campus culture.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 68,
+          "y": 46
+        },
+        "fit": "cover",
+        "reviewStatus": "manual"
+      },
+      "reviewStatus": "manual"
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-ai-digital-futures",
+      "kicker": "Technology",
+      "shortCopy": "This folio follows the university's practical digital work, from skills programmes and education partnerships to student-built systems and robotics results.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-cybersecurity-technical-excellence",
+      "kicker": "Cybersecurity",
+      "shortCopy": "Six announcements show how APU students practise defensive thinking, competitive problem-solving and technical investigation across regional cyber events.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-competitions-creative-challenges",
+      "kicker": "Competitions",
+      "shortCopy": "This selection groups competitions where business reasoning, technology and design are tested through briefs, judging and public results.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-engineering-applied-innovation",
+      "kicker": "Engineering",
+      "shortCopy": "The stories connect engineering education with farming, smart identity, international showcases and the professional habits developed through competition.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-careers-credentials-global-skills",
+      "kicker": "Careers",
+      "shortCopy": "This folio brings together career exploration, professional credentials, global language learning, alumni connections and regional industry immersion.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-research-academic-leadership",
+      "kicker": "Academic",
+      "shortCopy": "The six records cover academic recognition, working groups, sustainable agriculture, higher-education policy, robotics research and access to scholarly resources.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-partnerships-global-pathways",
+      "kicker": "Partnerships",
+      "shortCopy": "This folio examines the university's partnership announcements as starting points for placements, projects, professional networks and mobility.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-sustainability-community",
+      "kicker": "Community",
+      "shortCopy": "Food rescue, volunteering, sustainability challenges and compassionate innovation show how campus activity reaches beyond academic assessment.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-culture-sport-campus-life",
+      "kicker": "Culture",
+      "shortCopy": "This selection moves across dance, orchestra, Malaysian heritage, public ideas and student athletes without flattening them into one generic events feed.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-business-accounting-success",
+      "kicker": "Business",
+      "shortCopy": "National competitions and professional certifications show how business-facing programmes are tested through analysis, teamwork and external standards.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "schemaVersion": "2.3.1",
+      "topicId": "apu-topic-university-student-recognition",
+      "kicker": "Recognition",
+      "shortCopy": "This folio keeps recognition stories in context: each result is presented as APU reported it, with the original record available for verification.",
+      "coverCrop": {
+        "aspectRatio": "4 / 3",
+        "focalPoint": {
+          "x": 50,
+          "y": 42
+        },
+        "fit": "cover",
+        "reviewStatus": "pending"
+      },
+      "reviewStatus": "pending"
+    }
+  ]
+}

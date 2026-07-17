@@ -10,6 +10,7 @@ import {
   v23PresentationByStoryId,
   v23ThemeByTopicId,
 } from "../../content/v2-3/data";
+import { v231StoryVisualById } from "../../content/v2-3-1/data";
 import { formatAbsoluteDate, formatRelativeDate, formatSourceRole } from "../../lib/editorial";
 import { updatePreferences, usePreferences } from "../../lib/preferences";
 import { StoryBlocksV23 } from "./StoryBlocksV23";
@@ -19,11 +20,16 @@ import "../../styles/campus-v2-3.css";
 export function CampusReaderV23({
   repository,
   homePath,
+  storySlug,
+  visualVariant = "selected",
 }: {
   repository: FolioRepository;
   homePath: string;
+  storySlug?: string;
+  visualVariant?: "selected" | "a" | "b";
 }) {
-  const { slug = "" } = useParams();
+  const { slug: routeSlug = "" } = useParams();
+  const slug = storySlug ?? routeSlug;
   const maps = useMemo(() => createFolioMaps(repository), [repository]);
   const story = maps.storyBySlug.get(slug);
   const navigate = useNavigate();
@@ -31,6 +37,7 @@ export function CampusReaderV23({
   const { savedStoryIds } = usePreferences();
   const [shareStatus, setShareStatus] = useState("");
   const presentation = story ? v23PresentationByStoryId.get(story.id) : undefined;
+  const visual = story ? v231StoryVisualById.get(story.id) : undefined;
   const blocks = story ? v23BlocksByStoryId.get(story.id) : undefined;
   const topic = story ? maps.topicById.get(story.topicIds[0] ?? "") : undefined;
   const theme = topic ? v23ThemeByTopicId.get(topic.id) : undefined;
@@ -61,7 +68,7 @@ export function CampusReaderV23({
     return () => window.removeEventListener("scroll", updateProgress);
   }, []);
 
-  if (!story || !presentation || !blocks || !theme) {
+  if (!story || !presentation || !visual || !blocks || !theme) {
     return (
       <main id="main-content" className="v23-reader-not-found">
         <CategoryLabel>Story not found</CategoryLabel>
@@ -109,6 +116,9 @@ export function CampusReaderV23({
       className="v23-reader-shell"
       data-atmosphere={theme.atmosphere}
       data-variant={presentation.layoutVariant}
+      data-visual-variant={visualVariant}
+      data-hero-mode={visual.heroMode}
+      data-asset-class={visual.assetClass}
       style={style}
     >
       <a className="skip-link" href="#main-content">
@@ -174,43 +184,33 @@ export function CampusReaderV23({
                 {formatAbsoluteDate(story.publishedAt)}
               </time>
             </div>
-            <h1>{story.headline}</h1>
+            <h1>{visual.scanHeadline}</h1>
             <p className="v23-reader-standfirst">{story.standfirst}</p>
-            <div className="v23-reader-trust">
-              <p>
-                <strong>MoodBoard synthesis</strong>
-                <span>
-                  Based on {sources.length} verified {sources.length === 1 ? "source" : "sources"}
-                </span>
-              </p>
-              <p>
-                <strong>
-                  {presentation.manuallyReviewed
-                    ? "Editorial metadata reviewed"
-                    : "Conservative presentation fallback"}
-                </strong>
-                <span>Original reporting remains linked below</span>
-              </p>
-            </div>
-            {presentation.reviewRequired && (
-              <aside className="v23-review-flag">
-                <strong>Publication review required</strong>
-                <ul>
-                  {presentation.reviewReasons.map((reason) => (
-                    <li key={reason}>{reason}</li>
-                  ))}
-                </ul>
-              </aside>
-            )}
+            <p className="v23-reader-trust v231-trust-line">
+              MoodBoard synthesis · {sources.length} verified{" "}
+              {sources.length === 1 ? "source" : "sources"} · Original record linked below
+            </p>
           </header>
 
           <figure className="v23-reader-hero" data-treatment={presentation.imageTreatment}>
-            {asset ? (
+            {visual.heroMode === "editorial-pathway" && visualVariant !== "b" ? (
+              <div
+                className="v231-pathway-hero"
+                role="img"
+                aria-label={`Editorial pathway for ${story.headline}`}
+              >
+                <span>Briefing</span>
+                <i aria-hidden="true" />
+                <span>Eligibility</span>
+                <i aria-hidden="true" />
+                <span>Action</span>
+              </div>
+            ) : asset ? (
               <EditorialImage
                 asset={asset}
                 eager
                 sizes="(min-width: 52rem) 52rem, 100vw"
-                objectPosition={`${presentation.focalPoint.x}% ${presentation.focalPoint.y}%`}
+                objectPosition={`${visual.readerCrop.focalPoint.x}% ${visual.readerCrop.focalPoint.y}%`}
                 showCredit={false}
               />
             ) : (
@@ -222,14 +222,25 @@ export function CampusReaderV23({
                 Text-first Reader
               </div>
             )}
-            {asset && (
+            {asset && (visual.heroMode !== "editorial-pathway" || visualVariant === "b") && (
               <figcaption>
                 {asset.caption} <span>{asset.attribution}</span>
               </figcaption>
             )}
           </figure>
 
-          <StoryBlocksV23 blocks={blocks} />
+          <StoryBlocksV23 blocks={blocks} consolidated />
+
+          {asset && visual.originalRecordAssetId && visual.heroMode === "editorial-pathway" && (
+            <figure className="v231-original-record">
+              <EditorialImage
+                asset={asset}
+                sizes="(min-width: 52rem) 32rem, 88vw"
+                showCredit={false}
+              />
+              <figcaption>Original announcement artwork, retained as a record.</figcaption>
+            </figure>
+          )}
 
           <section
             className="v23-reader-sources"
@@ -238,10 +249,7 @@ export function CampusReaderV23({
           >
             <header>
               <CategoryLabel>Source transparency</CategoryLabel>
-              <h2 id="v23-sources-heading">Read the record yourself.</h2>
-              <span className="v23-reader-sources__count">
-                {String(sources.length).padStart(2, "0")}
-              </span>
+              <h2 id="v23-sources-heading">Sources ({sources.length})</h2>
             </header>
             <div>
               {sources.map((source, index) =>

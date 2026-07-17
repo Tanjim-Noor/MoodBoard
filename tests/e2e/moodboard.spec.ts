@@ -151,7 +151,7 @@ test("Reader, source, save, share, scroll restoration, persistence, and offline 
     "href",
     /^https:\/\/youthos\.org/,
   );
-  await expect(page.getByRole("heading", { name: "Read the record yourself." })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /^Sources \(\d+\)$/ })).toBeVisible();
   const source = page.getByRole("link", { name: /^Open source:/ }).first();
   await expect(source).toHaveAttribute("href", /^https:\/\//);
   await expect(source).toHaveAttribute("target", "_blank");
@@ -216,7 +216,7 @@ test("all six university cards route to event and non-event Readers", async ({ p
   for (const slug of routes) {
     await page.goto(`/campus/story/${slug}`);
     await expect(page.locator("h1")).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Read the record yourself." })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /^Sources \(\d+\)$/ })).toBeVisible();
   }
   await page.goto("/campus/story/apu-jet-engineering-smart-partnership-seed-grant");
   await expect(page.locator(".v23-block--event")).toHaveCount(0);
@@ -297,6 +297,38 @@ for (const viewport of [
   });
 }
 
+test("V2.3.1 selected phone composition reaches the first story in one viewport", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto("/campus");
+  await expect(page.locator(".v23-shell")).toHaveAttribute("data-visual-variant", "selected");
+  await expect(page.getByRole("link", { name: "Topics", exact: true })).toHaveCount(1);
+  await expect(page.getByRole("link", { name: "Saved", exact: true })).toHaveCount(1);
+  await expect(page.getByText("Visual rhythm")).toHaveCount(0);
+  const firstStory = await page.locator(".v23-story-card").first().boundingBox();
+  expect(firstStory?.y).toBeLessThan(800);
+});
+
+test("V2.3.1 Reader uses compact pathway and consolidated practical action", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 });
+  await page.goto("/campus/story/acca-accelerate-programme-2026-briefing");
+  await expect(page.locator(".v231-pathway-hero")).toBeVisible();
+  await expect(page.locator(".v23-block--eligibility")).toHaveCount(0);
+  await expect(page.locator(".v23-block--registration")).toHaveCount(0);
+  await expect(page.locator(".v231-practical-action")).toHaveCount(1);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+});
+
+test("V2.3.1 protected A and B review routes remain available", async ({ page }) => {
+  for (const option of ["a", "b"]) {
+    await page.goto(`/review/v2-3-1/mosaic/${option}`);
+    await expect(page.locator(".v23-shell")).toHaveAttribute("data-visual-variant", option);
+    await page.goto(`/review/v2-3-1/reader/acca/${option}`);
+    await expect(page.locator(".v23-reader-shell")).toHaveAttribute("data-visual-variant", option);
+  }
+});
+
 const v23RepresentativeReaders = [
   ["opportunity", "prompt-to-pipeline-agentic-data-science-google-cloud", "text-led-coverline"],
   ["career guidance", "acca-accelerate-programme-2026-briefing", "blueprint-plate"],
@@ -311,7 +343,7 @@ for (const [kind, slug, variant] of v23RepresentativeReaders) {
     await page.goto(`/campus/story/${slug}`);
     await expect(page.locator(".v23-reader-shell")).toHaveAttribute("data-variant", variant);
     await expect(page.locator("h1")).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Read the record yourself." })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /^Sources \(\d+\)$/ })).toBeVisible();
     await expect(page.locator(".v21-bottom-nav")).toHaveCount(0);
   });
 }
@@ -506,7 +538,7 @@ for (const viewport of [
 
     await page.goto("/campus/story/acca-accelerate-programme-2026-briefing");
     await expect(
-      page.getByRole("heading", { name: "ACCA briefing maps a faster route toward qualification" }),
+      page.getByRole("heading", { name: "A faster route toward ACCA qualification" }),
     ).toBeVisible();
     await settleLocalImages(page);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(

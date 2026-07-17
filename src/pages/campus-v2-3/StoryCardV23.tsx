@@ -8,6 +8,7 @@ import {
 } from "../../components/v2-1/EditorialPrimitives";
 import type { FolioRepository } from "../../content/folio-repository";
 import type { ReferenceStory } from "../../content/reference-schema";
+import type { StoryVisualV231 } from "../../content/v2-3-1/visual-schema";
 import { tokenPathToCssVariable } from "../../content/v2-3/data";
 import type { StoryPresentationV23 } from "../../content/v2-3/presentation-schema";
 
@@ -32,6 +33,7 @@ export function StoryCardV23({
   routeBase,
   weight,
   onOpen,
+  visual,
 }: {
   story: ReferenceStory;
   presentation: StoryPresentationV23;
@@ -40,6 +42,7 @@ export function StoryCardV23({
   routeBase: string;
   weight: "primary" | "supporting";
   onOpen: () => void;
+  visual?: StoryVisualV231;
 }) {
   const asset = repository.images.find((image) => image.id === presentation.storyCardAssetId);
   const style = {
@@ -48,8 +51,10 @@ export function StoryCardV23({
   } as CSSProperties;
   return (
     <article
-      className={`v23-story-card v23-story-card--${presentation.layoutVariant} v23-story-card--${weight}`}
+      className={`v23-story-card v23-story-card--${presentation.layoutVariant} v23-story-card--${weight} v231-card--${visual?.cardFamily ?? "cover"}`}
       data-image-treatment={presentation.imageTreatment}
+      data-media-mode={visual?.cardMediaMode ?? "crop"}
+      data-asset-class={visual?.assetClass ?? "documentary-photo"}
       style={style}
     >
       <div className="v23-story-card__copy">
@@ -66,7 +71,7 @@ export function StoryCardV23({
             state={{ fromV23Mosaic: true }}
             onClick={onOpen}
           >
-            {story.headline}
+            {visual?.scanHeadline ?? story.headline}
           </Link>
         </h2>
         <p>{story.scanSummary}</p>
@@ -75,12 +80,12 @@ export function StoryCardV23({
           <BookmarkButton storyId={story.id} />
         </div>
       </div>
-      {asset ? (
+      {asset && visual?.cardMediaMode !== "text-first" ? (
         <EditorialImage
           asset={asset}
           className="v23-story-card__image"
           sizes="(min-width: 48rem) 26rem, 48vw"
-          objectPosition={`${presentation.focalPoint.x}% ${presentation.focalPoint.y}%`}
+          objectPosition={`${visual?.cardCrop.focalPoint.x ?? presentation.focalPoint.x}% ${visual?.cardCrop.focalPoint.y ?? presentation.focalPoint.y}%`}
           showCredit={false}
         />
       ) : (

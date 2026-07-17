@@ -15,6 +15,7 @@ import {
   v23PresentationByStoryId,
   v23ThemeByTopicId,
 } from "../../content/v2-3/data";
+import { v231StoryVisualById, v231TopicVisualById } from "../../content/v2-3-1/data";
 import { getPreferences, updatePreferences } from "../../lib/preferences";
 import { StoryCardV23 } from "./StoryCardV23";
 import "../../styles/reference-v2-1.css";
@@ -29,10 +30,8 @@ function EditionInterludeV23({ repository }: { repository: FolioRepository }) {
   return (
     <section className="v23-interlude" aria-labelledby="v23-interlude-heading">
       <header>
-        <CategoryLabel>
-          {interlude.type === "disagreement" ? "Perspectives" : "Editorial context"}
-        </CategoryLabel>
-        <h2 id="v23-interlude-heading">{interlude.label}</h2>
+        <CategoryLabel>Why these stories belong together</CategoryLabel>
+        <h2 id="v23-interlude-heading">{repository.edition.framingHeadline}</h2>
       </header>
       <div className="v23-interlude__positions">
         {positions.map((position) => (
@@ -54,18 +53,22 @@ export function CampusMosaicV23({
   homePath,
   editionLinks,
   activeEditionSlug,
+  visualVariant = "selected",
 }: {
   repository: FolioRepository;
   homePath: string;
   editionLinks: EditionLink[];
   activeEditionSlug: string;
+  visualVariant?: "selected" | "a" | "b";
 }) {
   const maps = createFolioMaps(repository);
   const edition = repository.edition;
   const topic = maps.topicById.get(edition.featuredTopicId);
   const theme = v23ThemeByTopicId.get(edition.featuredTopicId);
   const composition = v23CompositionByEditionId.get(edition.id);
-  if (!topic || !theme || !composition) throw new Error(`Incomplete V2.3 folio ${edition.id}.`);
+  const topicVisual = v231TopicVisualById.get(edition.featuredTopicId);
+  if (!topic || !theme || !composition || !topicVisual)
+    throw new Error(`Incomplete V2.3.1 folio ${edition.id}.`);
   const cover = topic.heroImageId ? maps.imageById.get(topic.heroImageId) : undefined;
   const style = {
     "--v23-canvas": tokenPathToCssVariable(theme.canvasToken),
@@ -90,6 +93,7 @@ export function CampusMosaicV23({
       data-motif={theme.motifFamily}
       data-density={theme.decorativeDensity}
       data-rhythm={theme.rhythm}
+      data-visual-variant={visualVariant}
       style={style}
     >
       <a className="skip-link" href="#main-content">
@@ -102,8 +106,7 @@ export function CampusMosaicV23({
             Campus
           </Link>
           <Link to="/">For You</Link>
-          <Link to="/topics">Topics</Link>
-          <Link to="/saved">Saved</Link>
+          {visualVariant === "b" && <span>{topic.category}</span>}
         </nav>
 
         <details className="v23-edition-index">
@@ -141,20 +144,10 @@ export function CampusMosaicV23({
 
         <section className="v23-topic-opener" aria-labelledby="v23-topic-title">
           <div className="v23-topic-opener__copy">
-            <CategoryLabel>{theme.atmosphere.replaceAll("-", " ")}</CategoryLabel>
+            <CategoryLabel>{topicVisual.kicker}</CategoryLabel>
             <h1 id="v23-topic-title">{edition.title}</h1>
             <h2>{edition.framingHeadline}</h2>
-            <p>{topic.description}</p>
-            <dl>
-              <div>
-                <dt>Visual rhythm</dt>
-                <dd>{theme.rhythm}</dd>
-              </div>
-              <div>
-                <dt>Editorial mode</dt>
-                <dd>{theme.motifFamily.replaceAll("-", " ")}</dd>
-              </div>
-            </dl>
+            <p>{topicVisual.shortCopy}</p>
           </div>
           <div className="v23-topic-opener__visual">
             {cover ? (
@@ -163,7 +156,7 @@ export function CampusMosaicV23({
                 className="v23-topic-opener__image"
                 eager
                 sizes="(min-width: 48rem) 34rem, 52vw"
-                objectPosition={`${cover.focalPoint.x}% ${cover.focalPoint.y}%`}
+                objectPosition={`${topicVisual.coverCrop.focalPoint.x}% ${topicVisual.coverCrop.focalPoint.y}%`}
                 showCredit={false}
               />
             ) : (
@@ -183,7 +176,8 @@ export function CampusMosaicV23({
           {composition.slots.slice(0, 4).map((slot, index) => {
             const story = maps.storyById.get(slot.storyId);
             const presentation = v23PresentationByStoryId.get(slot.storyId);
-            if (!story || !presentation) return null;
+            const visual = v231StoryVisualById.get(slot.storyId);
+            if (!story || !presentation || !visual) return null;
             return (
               <StoryCardV23
                 key={slot.storyId}
@@ -194,6 +188,7 @@ export function CampusMosaicV23({
                 routeBase="/campus"
                 weight="primary"
                 onOpen={savePosition}
+                visual={visual}
               />
             );
           })}
@@ -205,7 +200,8 @@ export function CampusMosaicV23({
           {composition.slots.slice(4).map((slot, index) => {
             const story = maps.storyById.get(slot.storyId);
             const presentation = v23PresentationByStoryId.get(slot.storyId);
-            if (!story || !presentation) return null;
+            const visual = v231StoryVisualById.get(slot.storyId);
+            if (!story || !presentation || !visual) return null;
             return (
               <StoryCardV23
                 key={slot.storyId}
@@ -216,6 +212,7 @@ export function CampusMosaicV23({
                 routeBase="/campus"
                 weight="supporting"
                 onOpen={savePosition}
+                visual={visual}
               />
             );
           })}

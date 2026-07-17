@@ -1,5 +1,20 @@
 # MoodBoard Editorial Folio
 
+## V2.3.1 visual remediation
+
+V2.3.1 refines the adaptive Campus presentation while preserving the V2.3 engine and immutable V2.2 content snapshot. The selected experience uses the existing `/campus` and `/campus/story/:slug` routes.
+
+- Review routes: `/review/v2-3-1/mosaic/a`, `/review/v2-3-1/mosaic/b`, `/review/v2-3-1/reader/acca/a`, and `/review/v2-3-1/reader/acca/b`
+- Baseline, options, final screenshots, crop contact sheets, and comparison boards: `artifacts/v2-3-1/`
+- Baseline audit: `Docs/V2_3_1_BASELINE_AUDIT.md`
+- Option decision: `Docs/V2_3_1_VISUAL_OPTIONS.md`
+- Acceptance gate: `Docs/V2_3_1_VISUAL_ACCEPTANCE.md`
+- Build metadata: `npm run presentation:v2.3.1:build`
+- Validate metadata: `npm run presentation:v2.3.1:validate`
+- Refresh evidence: `npm run screenshots:v2.3.1`
+
+Campus remains publication-gated. Do not deploy until visual acceptance and explicit publication approval are recorded.
+
 MoodBoard V2.3 is a mobile-first, installable visual-news prototype. It turns a finite dated snapshot into two primary experiences: a context-led Mosaic and a focused Reader with retained sources, event facts, uncertainty, next steps, and correction history. Campus now uses a deterministic adaptive presentation layer: bounded topic atmospheres, ten story variants, semantic Reader blocks, and whole-folio composition are generated and reviewed before the browser renders them.
 
 The active root snapshot remains **2026-07-16-v2-1**, with its original 42-story corpus and Edition 021 experience unchanged. A separate immutable university snapshot, **2026-07-16-university-v2-2**, powers 12 finite Campus folios covering all 70 extracted APSpace announcements. It is a prototype, not a live publisher or automated news feed.

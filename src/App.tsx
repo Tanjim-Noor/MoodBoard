@@ -35,6 +35,16 @@ const CampusMosaicPage = lazy(() =>
 const CampusStoryPage = lazy(() =>
   import("./pages/CampusPages").then(({ CampusStoryPage }) => ({ default: CampusStoryPage })),
 );
+const V231MosaicReviewPage = lazy(() =>
+  import("./pages/campus-v2-3/VisualReviewPages").then(({ V231MosaicReviewPage }) => ({
+    default: V231MosaicReviewPage,
+  })),
+);
+const V231ReaderReviewPage = lazy(() =>
+  import("./pages/campus-v2-3/VisualReviewPages").then(({ V231ReaderReviewPage }) => ({
+    default: V231ReaderReviewPage,
+  })),
+);
 
 function RouteFallback() {
   return (
@@ -66,6 +76,8 @@ export function App() {
           <Route path="/campus" element={<CampusMosaicPage />} />
           <Route path="/campus/:topicSlug" element={<CampusMosaicPage />} />
           <Route path="/campus/story/:slug" element={<CampusStoryPage />} />
+          <Route path="/review/v2-3-1/mosaic/:variant" element={<V231MosaicReviewPage />} />
+          <Route path="/review/v2-3-1/reader/:story/:variant" element={<V231ReaderReviewPage />} />
           <Route path="/reference/v2-1" element={<ReferenceMosaicPage />} />
           <Route path="/reference/v2-1/story/:slug" element={<ReferenceReaderPage />} />
           <Route path="/topics" element={<TopicsPage />} />

@@ -14,7 +14,15 @@ const listClass: Partial<Record<StoryBlock["type"], string>> = {
   "next-step": "next-step",
 };
 
-export function StoryBlocksV23({ blocks }: { blocks: StoryBlock[] }) {
+export function StoryBlocksV23({
+  blocks,
+  consolidated = false,
+}: {
+  blocks: StoryBlock[];
+  consolidated?: boolean;
+}) {
+  const eligibility = blocks.find((block) => block.type === "eligibility");
+  const registration = blocks.find((block) => block.type === "registration");
   return (
     <div className="v23-reader-blocks">
       {blocks.map((block) => {
@@ -72,9 +80,29 @@ export function StoryBlocksV23({ blocks }: { blocks: StoryBlock[] }) {
                     </div>
                   ))}
                 </dl>
+                {consolidated && eligibility?.type === "eligibility" && (
+                  <div className="v231-practical-note">
+                    <h3>Eligibility</h3>
+                    <p>{eligibility.text}</p>
+                  </div>
+                )}
+                {consolidated && registration?.type === "registration" && (
+                  <a
+                    className="v231-practical-action"
+                    href={registration.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {registration.deadline
+                      ? `Register by ${registration.deadline}`
+                      : "Open registration"}
+                    <ArrowUpRight aria-hidden="true" size={18} />
+                  </a>
+                )}
               </section>
             );
           case "eligibility":
+            if (consolidated && blocks.some((item) => item.type === "event-details")) return null;
             return (
               <section className="v23-block v23-block--compact" key={block.id}>
                 <h2>Eligibility</h2>
@@ -82,6 +110,7 @@ export function StoryBlocksV23({ blocks }: { blocks: StoryBlock[] }) {
               </section>
             );
           case "registration":
+            if (consolidated && blocks.some((item) => item.type === "event-details")) return null;
             return (
               <section className="v23-block v23-block--registration" key={block.id}>
                 <h2>Registration</h2>

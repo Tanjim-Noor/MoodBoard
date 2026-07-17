@@ -1,0 +1,66 @@
+{
+  "stories": {
+    "apu-story-prompt-to-pipeline": {
+      "scanHeadline": "Build an agentic data workflow with Google Cloud",
+      "assetClass": "event-poster",
+      "cardFamily": "cover",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "embeddedTextRisk": "high"
+    },
+    "apu-story-acca-accelerate": {
+      "scanHeadline": "A faster route toward ACCA qualification",
+      "assetClass": "event-poster",
+      "cardFamily": "document",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "embeddedTextRisk": "high"
+    },
+    "apu-story-national-ai-champions": {
+      "scanHeadline": "SentinAI wins the national engineering AI title",
+      "assetClass": "award-graphic",
+      "cardFamily": "record",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "embeddedTextRisk": "low"
+    },
+    "apu-story-jet-partnership": {
+      "scanHeadline": "APU and JET back an AI-driven SCADA project",
+      "assetClass": "ceremony-photo",
+      "cardFamily": "record",
+      "cardMediaMode": "crop",
+      "heroMode": "documentary",
+      "embeddedTextRisk": "low"
+    },
+    "apu-story-muba-hackathon": {
+      "scanHeadline": "A USD 7,000 blockchain challenge opens",
+      "assetClass": "event-poster",
+      "cardFamily": "brief",
+      "cardMediaMode": "detail",
+      "heroMode": "editorial-pathway",
+      "embeddedTextRisk": "high"
+    },
+    "apu-story-tedx-room-to-breathe": {
+      "scanHeadline": "TEDxAsia Pacific U makes room for new ideas",
+      "assetClass": "event-poster",
+      "cardFamily": "cover",
+      "cardMediaMode": "detail",
+      "heroMode": "cropped-image",
+      "embeddedTextRisk": "high"
+    },
+    "apu-story-11608": {
+      "scanHeadline": "AIICHA 2026 opens its audit analytics challenge",
+      "assetClass": "event-poster",
+      "cardFamily": "brief",
+      "cardMediaMode": "text-first",
+      "heroMode": "editorial-pathway",
+      "embeddedTextRisk": "high"
+    }
+  },
+  "topics": {
+    "apu-topic-opportunities-innovation": {
+      "shortCopy": "Six verified announcements connect practical learning, recognition, partnership, competition, and campus culture.",
+      "coverFocalPoint": { "x": 68, "y": 46 }
+    }
+  }
+}
