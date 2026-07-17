@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "2.3.4",
+  "selectedOption": "balanced",
+  "publicationApproval": "human-pending",
+  "families": [
+    "documentary-statement",
+    "portrait-led-profile",
+    "achievement-record",
+    "qualification-pathway",
+    "deadline-opportunity",
+    "culture-poster",
+    "technical-blueprint",
+    "evidence-document"
+  ],
+  "composerRules": {
+    "maximumRepeatedPrimarySilhouettes": 2,
+    "allImagesAtTopForbidden": true,
+    "adjacentSilhouettesDiffer": true,
+    "adjacentDensePostersForbidden": true,
+    "oneHighImpactMomentPerFolio": true,
+    "expressiveFollowedByCalm": true,
+    "readerCalmerThanMosaic": true,
+    "rawSourceFragmentsForbidden": true,
+    "noveltyBudget": {
+      "primary": 3,
+      "supporting": 2
+    }
+  },
+  "review": "codex-rendered-human-pending"
+}

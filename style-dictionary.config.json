@@ -1,0 +1,43 @@
+{
+  "source": ["tokens/v2-3.json"],
+  "platforms": {
+    "css": {
+      "transformGroup": "css",
+      "buildPath": "src/styles/generated/",
+      "files": [
+        {
+          "destination": "v2-3-tokens.css",
+          "format": "css/variables",
+          "options": { "outputReferences": true, "showFileHeader": false }
+        }
+      ]
+    },
+    "javascript": {
+      "transformGroup": "js",
+      "buildPath": "src/generated/",
+      "files": [
+        {
+          "destination": "v2-3-tokens.js",
+          "format": "javascript/esm",
+          "options": { "showFileHeader": false }
+        },
+        {
+          "destination": "v2-3-tokens.d.ts",
+          "format": "typescript/es6-declarations",
+          "options": { "showFileHeader": false }
+        }
+      ]
+    },
+    "manifest": {
+      "transformGroup": "js",
+      "buildPath": "content/presentation/2026-07-17-v2-3/generated/",
+      "files": [
+        {
+          "destination": "tokens.json",
+          "format": "json/nested",
+          "options": { "showFileHeader": false }
+        }
+      ]
+    }
+  }
+}

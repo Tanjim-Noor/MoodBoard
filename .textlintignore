@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dev-dist/
+build/
+artifacts/
+playwright-report/
+test-results/
+src/generated/
+src/styles/generated/
+content/presentation/2026-07-17-v2-3/generated/
+package-lock.json

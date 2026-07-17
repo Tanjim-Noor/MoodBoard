@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "2.3.3",
+  "stories": {
+    "apu-story-prompt-to-pipeline": {
+      "sourceFormat": "event-poster",
+      "visualContent": "speaker-photo",
+      "cardCompactRatio": "4 / 5",
+      "cardWideRatio": "3 / 2",
+      "readerRatio": "4 / 5",
+      "cardCompactRect": { "x": 600, "y": 0, "width": 305, "height": 381 },
+      "cardWideRect": { "x": 500, "y": 90, "width": 405, "height": 270 },
+      "readerRect": { "x": 560, "y": 0, "width": 345, "height": 431 },
+      "rationale": "Speaker-led crops preserve Christine Tee, APU identity and the workshop's visual language while excluding the registration QR code and small logistics."
+    },
+    "apu-story-acca-accelerate": {
+      "sourceFormat": "event-poster",
+      "visualContent": "speaker-photo",
+      "cardCompactRatio": "4 / 5",
+      "cardWideRatio": "3 / 2",
+      "readerRatio": "4 / 5",
+      "cardCompactRect": { "x": 540, "y": 0, "width": 365, "height": 456 },
+      "cardWideRect": { "x": 405, "y": 0, "width": 500, "height": 333 },
+      "readerRect": { "x": 525, "y": 0, "width": 380, "height": 475 },
+      "alternateReaderRect": { "x": 0, "y": 0, "width": 580, "height": 326 },
+      "rationale": "B2-Human retains Ng Pui Nyinn's complete face and shoulders plus the APU mark; the QR code is outside the crop. B2-Identity remains as the comparison candidate."
+    },
+    "apu-story-muba-hackathon": {
+      "sourceFormat": "event-poster",
+      "visualContent": "object-detail",
+      "cardCompactRatio": "4 / 3",
+      "cardWideRatio": "3 / 2",
+      "readerRatio": "16 / 9",
+      "cardCompactRect": { "x": 0, "y": 70, "width": 640, "height": 480 },
+      "cardWideRect": { "x": 0, "y": 55, "width": 650, "height": 433 },
+      "readerRect": { "x": 0, "y": 45, "width": 650, "height": 366 },
+      "rationale": "The selected crops preserve the MUBA identity, blockchain emblem and prize signal while excluding the registration QR code."
+    },
+    "apu-story-tedx-room-to-breathe": {
+      "sourceFormat": "event-poster",
+      "visualContent": "mixed-photo-and-text",
+      "cardCompactRatio": "4 / 3",
+      "cardWideRatio": "3 / 2",
+      "readerRatio": "16 / 9",
+      "cardCompactRect": { "x": 0, "y": 35, "width": 610, "height": 458 },
+      "cardWideRect": { "x": 0, "y": 30, "width": 680, "height": 453 },
+      "readerRect": { "x": 0, "y": 25, "width": 700, "height": 394 },
+      "rationale": "The speaker-grid crop keeps TEDx and APU identity with recognisable people while excluding the QR code and dense booking copy."
+    },
+    "apu-story-11706": { "sourceFormat": "social-card", "visualContent": "group-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "16 / 9", "cardFocal": { "x": 50, "y": 58 }, "readerFocal": { "x": 50, "y": 56 }, "rationale": "The ensemble is the dominant truthful subject; landscape crops retain the dancers and cultural dress." },
+    "apu-story-11703": { "sourceFormat": "event-poster", "visualContent": "mixed-photo-and-text", "cardCompactRatio": "4 / 5", "cardWideRatio": "4 / 3", "readerRatio": "3 / 2", "cardFocal": { "x": 54, "y": 50 }, "readerFocal": { "x": 52, "y": 48 }, "rationale": "Portrait-aware crops retain the presenter and Japanese-language identity without depending on the full promotional layout." },
+    "apu-story-11680": { "sourceFormat": "event-poster", "visualContent": "text-dominant-graphic", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 49, "y": 48 }, "readerFocal": { "x": 49, "y": 48 }, "rationale": "The cyber-event identity and terminal motif remain legible as a graphic detail; peripheral copy is removed." },
+    "apu-story-11648": { "sourceFormat": "announcement-graphic", "visualContent": "award-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 42, "y": 61 }, "readerFocal": { "x": 44, "y": 58 }, "rationale": "The crop prioritises the certificate recipients and award moment instead of the surrounding congratulations frame." },
+    "apu-story-11636": { "sourceFormat": "photograph", "visualContent": "group-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "16 / 9", "cardFocal": { "x": 50, "y": 64 }, "readerFocal": { "x": 50, "y": 60 }, "rationale": "The heritage-building context and visiting group remain together in a documentary landscape crop." },
+    "apu-story-11615": { "sourceFormat": "photograph", "visualContent": "group-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "16 / 9", "cardFocal": { "x": 50, "y": 62 }, "readerFocal": { "x": 50, "y": 58 }, "rationale": "The student team and hackathon context stay visible without the empty upper background dominating." },
+    "apu-story-11612": { "sourceFormat": "announcement-graphic", "visualContent": "award-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 48, "y": 62 }, "readerFocal": { "x": 48, "y": 58 }, "rationale": "The national audit competitors and awards become the visual subject; small footer copy is cropped away." },
+    "apu-story-11608": { "sourceFormat": "announcement-graphic", "visualContent": "award-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 50, "y": 60 }, "readerFocal": { "x": 50, "y": 57 }, "rationale": "The award recipients and result identity are retained as the story signal instead of removing the image." },
+    "apu-story-11605": { "sourceFormat": "announcement-graphic", "visualContent": "group-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 50, "y": 62 }, "readerFocal": { "x": 50, "y": 58 }, "rationale": "The podium teams are prioritised while the dense congratulations border is reduced." },
+    "apu-story-11589": { "sourceFormat": "announcement-graphic", "visualContent": "award-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 50, "y": 58 }, "readerFocal": { "x": 50, "y": 56 }, "rationale": "The accountancy team remains large enough for card recognition; decorative text becomes secondary." },
+    "apu-story-11529": { "sourceFormat": "announcement-graphic", "visualContent": "award-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 50, "y": 58 }, "readerFocal": { "x": 50, "y": 56 }, "rationale": "The student innovators and prototype result are the selected visual subject." },
+    "apu-story-11523": { "sourceFormat": "announcement-graphic", "visualContent": "group-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 50, "y": 61 }, "readerFocal": { "x": 50, "y": 58 }, "rationale": "The conference teams are retained as a recognisable group rather than a tiny full announcement." },
+    "apu-story-11520": { "sourceFormat": "social-card", "visualContent": "mixed-photo-and-text", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 47, "y": 50 }, "readerFocal": { "x": 47, "y": 50 }, "rationale": "The medal-winning athletes remain prominent while the competition frame supplies context." },
+    "apu-story-11463": { "sourceFormat": "photograph", "visualContent": "group-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "16 / 9", "cardFocal": { "x": 50, "y": 58 }, "readerFocal": { "x": 50, "y": 55 }, "rationale": "The graduation group and certificates form a complete documentary scene." },
+    "apu-story-11443": { "sourceFormat": "announcement-graphic", "visualContent": "award-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 50, "y": 57 }, "readerFocal": { "x": 50, "y": 55 }, "rationale": "The mathematics champions are large enough to recognise; the full award graphic remains as the original record." },
+    "apu-story-11337": { "sourceFormat": "social-card", "visualContent": "mixed-photo-and-text", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 52, "y": 55 }, "readerFocal": { "x": 52, "y": 52 }, "rationale": "The Indie Jam participants and colourful event scene provide the story's visual memory." },
+    "apu-story-11256": { "sourceFormat": "announcement-graphic", "visualContent": "award-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 50, "y": 60 }, "readerFocal": { "x": 50, "y": 56 }, "rationale": "The ACCA award recipient and certificate are prioritised over small congratulatory copy." },
+    "apu-story-11150": { "sourceFormat": "photograph", "visualContent": "group-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "16 / 9", "cardFocal": { "x": 50, "y": 61 }, "readerFocal": { "x": 50, "y": 57 }, "rationale": "The volunteers, animals and outdoor context remain together in a human documentary crop." },
+    "apu-story-11147": { "sourceFormat": "announcement-graphic", "visualContent": "award-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 50, "y": 58 }, "readerFocal": { "x": 50, "y": 55 }, "rationale": "The cyber-forensics winners and certificates carry the achievement meaning without showing the entire graphic." },
+    "apu-story-11129": { "sourceFormat": "photograph", "visualContent": "group-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "16 / 9", "cardFocal": { "x": 50, "y": 50 }, "readerFocal": { "x": 50, "y": 50 }, "rationale": "The certification group remains intact across card and Reader landscape crops." },
+    "apu-story-11097": { "sourceFormat": "announcement-graphic", "visualContent": "award-photo", "cardCompactRatio": "4 / 3", "cardWideRatio": "3 / 2", "readerRatio": "3 / 2", "cardFocal": { "x": 50, "y": 58 }, "readerFocal": { "x": 50, "y": 55 }, "rationale": "The engineering winners and trophy moment become the crop focus while the full original remains available later."
+    }
+  }
+}

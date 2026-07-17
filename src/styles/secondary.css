@@ -82,6 +82,17 @@
   gap: 0.7rem;
   flex-wrap: wrap;
 }
+.saved-card--v23 {
+  padding: 0.65rem;
+  border-block-start: 0.45rem solid var(--saved-v23-accent);
+  background: var(--saved-v23-surface);
+}
+.saved-card--v23 .saved-card__image {
+  background: color-mix(in oklab, var(--saved-v23-accent) 12%, var(--saved-v23-surface));
+}
+.saved-card--v23[data-image-treatment="monochrome"] .saved-card__image img {
+  filter: grayscale(1) contrast(1.05);
+}
 .topic-index-card__actions a,
 .topic-index-card__actions button,
 .saved-card__copy a,

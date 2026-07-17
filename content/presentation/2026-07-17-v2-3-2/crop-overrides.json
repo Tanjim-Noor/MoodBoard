@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "2.3.2",
+  "stories": {
+    "apu-story-acca-accelerate": {
+      "cardMediaMode": "text-first",
+      "heroMode": "cropped-image",
+      "readerHeroCrop": {
+        "x": 0,
+        "y": 0,
+        "width": 905,
+        "height": 330
+      },
+      "reviewNotes": [
+        "B2 crop preserves the speaker, APU mark, ACCA programme identity and blue finance field.",
+        "The shallow top banner keeps the source title intact while excluding the QR code and tiny event details.",
+        "The full source poster remains later as the Original APU announcement."
+      ]
+    }
+  },
+  "topics": {
+    "apu-topic-opportunities-innovation": {
+      "compactCrop": {
+        "x": 280,
+        "y": 0,
+        "width": 330,
+        "height": 547
+      },
+      "wideCrop": {
+        "x": 250,
+        "y": 0,
+        "width": 455,
+        "height": 547
+      },
+      "reviewNotes": [
+        "A+ compact and wide crops preserve the handshake, both document folders and the two signing principals.",
+        "The decorative grid is removed from the human image."
+      ]
+    }
+  }
+}

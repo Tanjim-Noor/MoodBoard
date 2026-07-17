@@ -1,10 +1,38 @@
 # MoodBoard Editorial Folio
 
-MoodBoard V2.2 is a mobile-first, installable visual-news prototype. It turns a finite dated snapshot into two primary experiences: a context-led Mosaic and a focused Reader with retained sources, event facts, uncertainty, next steps, and correction history.
+## Campus V2 — V2.3.4 artistic edition
+
+V2.3.4 adds the artistic adaptive editorial layer requested by the V2.2-to-V2.3.3 human review: explicit story briefs, eight art-direction families, separate crop/treatment/composition decisions, three bounded options, and whole-folio novelty control. The balanced treatment is published additively under `/campus-v2`; the original `/campus` experience remains V2.3.3.
+
+- Public V2 routes: `/campus-v2`, `/campus-v2/:topicSlug`, and `/campus-v2/story/:slug`
+- Reference routes: `/review/v2-3-4/reference/:family`
+- Option routes: `/review/v2-3-4/folio/:option`
+- Reader routes: `/review/v2-3-4/reader/:storySlug/:option`
+- Artifacts: `artifacts/v2-3-4/`
+- Specification: `Docs/05_MoodBoard_V2.3.4_Design_Specification.md`
+- Implementation report: `Docs/V2_3_4_IMPLEMENTATION_REPORT.md`
+- Build and validate: `npm run art-direction:v2.3.4:build && npm run validate:v2.3.4`
+
+## V2.3.3 mandatory-image restoration
+
+V2.3.3 keeps the crop-aware system and removes `text-first` from production. Every Campus story card and every Reader opening now uses an approved local, role-specific image treatment. The selected experience uses the existing `/campus` and `/campus/story/:slug` routes.
+
+- Review routes: `/review/v2-3-3/mosaic/mandatory-image` and `/review/v2-3-3/reader/acca/b2-human`
+- Baseline, final screenshots, crop sheets, states, reviews, and comparisons: `artifacts/v2-3-3/`
+- Baseline audit: `Docs/V2_3_3_BASELINE_AUDIT.md`
+- Story-by-story decisions: `Docs/V2_3_3_MANDATORY_IMAGE_REVIEW.md`
+- Acceptance gate: `Docs/V2_3_3_VISUAL_ACCEPTANCE.md`
+- Build mandatory media and derivatives: `npm run images:v2.3.3:build`
+- Validate media and evidence: `npm run images:v2.3.3:validate && npm run screenshots:v2.3.3:check`
+- Full release gate: `npm run validate:v2.3.3`
+
+Campus remains publication-gated. Do not deploy until visual acceptance and explicit publication approval are recorded.
+
+MoodBoard V2.3 is a mobile-first, installable visual-news prototype. It turns a finite dated snapshot into two primary experiences: a context-led Mosaic and a focused Reader with retained sources, event facts, uncertainty, next steps, and correction history. Campus now uses a deterministic adaptive presentation layer: bounded topic atmospheres, ten story variants, semantic Reader blocks, and whole-folio composition are generated and reviewed before the browser renders them.
 
 The active root snapshot remains **2026-07-16-v2-1**, with its original 42-story corpus and Edition 021 experience unchanged. A separate immutable university snapshot, **2026-07-16-university-v2-2**, powers 12 finite Campus folios covering all 70 extracted APSpace announcements. It is a prototype, not a live publisher or automated news feed.
 
-Edition 021 remains at `/` and `/story/:slug`, with an additive Campus navigation link. Campus Edition 022 starts at `/campus`, additional finite topics use `/campus/:topicSlug`, and all 70 Readers use `/campus/story/:slug`. The protected `/reference/v2-1` routes remain stable comparison aliases, and legacy story URLs continue to resolve through the compatibility Reader. Public deployment remains gated by visual acceptance and explicit publication approval.
+Edition 021 remains at `/` and `/story/:slug`, with additive Campus navigation links. Campus Edition 022 remains at `/campus`, while the balanced V2.3.4 edition is available separately at `/campus-v2`; both expose the same 12 finite folios and 70 direct Readers without replacing one another. The protected `/reference/v2-1` routes remain stable comparison aliases, and legacy story URLs continue to resolve through the compatibility Reader.
 
 ## Product shape
 
@@ -16,7 +44,7 @@ Edition 021 remains at `/` and `/story/:slug`, with an additive Campus navigatio
 
 ## Stack
 
-React 19, strict TypeScript, Vite, React Router, Zod, date-fns, Lucide, Vitest, Playwright, axe, `vite-plugin-pwa`, Workbox, Sharp, and OpenAI Sites.
+React 19, strict TypeScript, Vite, React Router, Zod, date-fns, Lucide, Vitest, Playwright, axe, Style Dictionary, textlint, `vite-plugin-pwa`, Workbox, Sharp, and OpenAI Sites.
 
 The browser build is emitted to `dist/`. Sites-specific output includes:
 
@@ -52,11 +80,31 @@ npm run test:unit
 npm run test:e2e
 npm run test:a11y
 npm run test:visual
+npm run tokens:check
+npm run presentation:validate
+npm run screenshots:check
+npm run textlint
+npm run validate:v2.3
+npm run crops:v2.3.2:build
+npm run crops:v2.3.2:validate
+npm run screenshots:v2.3.2
+npm run screenshots:v2.3.2:check
+npm run validate:v2.3.2
+npm run images:v2.3.3:build
+npm run images:v2.3.3:validate
+npm run screenshots:v2.3.3
+npm run screenshots:v2.3.3:check
+npm run validate:v2.3.3
+npm run art-direction:v2.3.4:build
+npm run art-direction:v2.3.4:validate
+npm run screenshots:v2.3.4
+npm run screenshots:v2.3.4:check
+npm run validate:v2.3.4
 ```
 
 `npm test` runs the unit/component and full production-browser suites. Coverage includes production and comparison routes, legacy URL compatibility, axe scans, seven responsive sizes, direct navigation, saved-state persistence, visual evidence, and offline reload coverage.
 
-See [Docs/PROTOTYPE_VALIDATION_REPORT.md](Docs/PROTOTYPE_VALIDATION_REPORT.md) for exact results, visual deviations, accessibility notes, bundle findings, and remaining manual checks.
+See [Docs/V2_3_4_IMPLEMENTATION_REPORT.md](Docs/V2_3_4_IMPLEMENTATION_REPORT.md) for the current review candidate, evidence, accessibility notes, and gates. V2.3.3 remains the production Campus presentation; earlier evidence remains versioned and unchanged.
 
 ## Content workflow
 
@@ -82,6 +130,33 @@ npm run news:build-edition
 The reusable repo-local workflow is documented as `$news-to-moodboard-folio` in `.agents/skills/news-to-moodboard-folio/`.
 
 The source presentation package remains in `content/reference-v2-1/`. Its promoted content is copied into `content/snapshots/2026-07-16-v2-1/`; the base `2026-07-16` snapshot remains byte-unchanged.
+
+### V2.3 presentation workflow
+
+The immutable Campus editorial snapshot remains the source of factual truth. Presentation truth is versioned separately under `content/presentation/2026-07-17-v2-3/`.
+
+To add a topic, add its Editorial Folio to a new immutable snapshot, then add a reviewed topic override with an approved atmosphere, semantic token paths, motif, density, and rhythm. To add a story, preserve its source, rights, image, correction, and factual fields; regenerate image signals and the presentation manifest; then review confidence and any quality-gate reasons.
+
+```bash
+npm run tokens:check
+npm run presentation:build
+npm run presentation:validate
+npm run test:v2.3
+```
+
+To add a layout variant safely, extend the Zod variant enum, resolver compatibility rules, shared card primitive, bounded CSS variant, and unit/Playwright matrices together. A variant may alter geometry and image weight; it must not alter factual content, route behavior, source semantics, control targets, or DOM reading order. Never hand-edit generated token or manifest files.
+
+### V2.3.3 mandatory-image workflow
+
+The mandatory-image layer is versioned under `content/presentation/2026-07-17-v2-3-3/`. It keeps the V2.3.2 crop architecture, separates source format from visual content, generates role and breakpoint candidates, records story-by-story engineering review, and creates local AVIF/WebP derivatives plus contact sheets. Every story card and Reader opening must resolve approved media; full source artwork remains later as evidence where relevant.
+
+```bash
+npm run images:v2.3.3:build
+npm run images:v2.3.3:validate
+npm run screenshots:v2.3.3
+```
+
+Do not hand-edit generated crop records or files under `public/assets/editorial/v2-3-3/`. Adjust the source override or generator, rebuild, review the role-specific page output and contact sheet, and rerun validation. A story without acceptable media is blocked; it never becomes text-first. Engineering review does not replace human visual acceptance or publication approval.
 
 ## Image workflow
 
